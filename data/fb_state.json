@@ -2273,6 +2273,9 @@
   ],
   "cholera-fcta-activates-emergency-operations-centre-in-abuja": [
    "2026-11-28T14:13:38.084472+00:00"
+  ],
+  "uefa-begins-probe-into-marseille-besiktas-fans-clash": [
+   "2026-11-28T14:13:38.084472+00:00"
   ]
  },
  "days": {
@@ -2288,12 +2291,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 5
+  "2026-11-28": 6
  },
  "last_ts": "2026-11-28T14:13:38.084472+00:00",
  "nogood": 0,
  "img_hashes": [
-  "773d955e7125c0f6ed79818c22bd78be",
   "df5160d8e059090ef4586afbf197035f",
   "efbe97176271efcdf0999ac15a472a69",
   "a1456bd21298f8c308f64b5446a66fa1",
@@ -2352,6 +2354,7 @@
   "97526c38c3de531c0a7362c28fb3a5ee",
   "eaf29529a7bef9114801f8a771c98d5f",
   "69d05da8b6668ac1d0c5746a5389908e",
-  "3db428d5b607c262c956d2c54f585db2"
+  "3db428d5b607c262c956d2c54f585db2",
+  "67f86ad4ea15ae581581d8f944769762"
  ]
 }
