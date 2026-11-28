@@ -2414,6 +2414,9 @@
   ],
   "cross-river-police-confirm-three-deaths-properties-destroyed-as-festival-turns-v": [
    "2026-11-28T18:14:44.978825+00:00"
+  ],
+  "referee-faces-suspension-after-punching-goalkeeper-in-post-match-rawl": [
+   "2026-11-28T18:25:13.055747+00:00"
   ]
  },
  "days": {
@@ -2429,12 +2432,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 52
+  "2026-11-28": 53
  },
- "last_ts": "2026-11-28T18:14:44.978825+00:00",
+ "last_ts": "2026-11-28T18:25:13.055747+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dadbae0c416060c683e9552eb4cfd3ed",
   "21454fa0d179d0873bf5ea7da8de4692",
   "d8b0e579105c0742f2dce288d25069e8",
   "8b4c1c6d555a90410cc9938dad0ebed0",
@@ -2493,6 +2495,7 @@
   "35dd7b5fddb81420a114c618ec609e85",
   "3db8a3bea157fda54b6de0c4579974b6",
   "8803f12548cf08e06f07d0daaad1a483",
-  "ef7d70d9f94690adac036dd73ec33f7f"
+  "ef7d70d9f94690adac036dd73ec33f7f",
+  "c3db50cfe16a25ff1424769174d95063"
  ]
 }
