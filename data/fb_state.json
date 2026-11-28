@@ -2390,6 +2390,9 @@
   ],
   "inec-security-agencies-addressing-security-concerns-ahead-of-2027-polls-amupitan": [
    "2026-11-28T17:32:44.208504+00:00"
+  ],
+  "inec-mock-election-borno-polling-unit-records-zero-turnout-after-three-hours": [
+   "2026-11-28T17:43:11.905346+00:00"
   ]
  },
  "days": {
@@ -2405,9 +2408,9 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 44
+  "2026-11-28": 45
  },
- "last_ts": "2026-11-28T17:32:44.208504+00:00",
+ "last_ts": "2026-11-28T17:43:11.905346+00:00",
  "nogood": 0,
  "img_hashes": [
   "ebaf4855086989d11b37ce4f90c69159",
