@@ -2276,6 +2276,9 @@
   ],
   "uefa-begins-probe-into-marseille-besiktas-fans-clash": [
    "2026-11-28T14:13:38.084472+00:00"
+  ],
+  "security-inec-s-presence-seen-as-voters-trickle-to-polling-units-in-imo": [
+   "2026-11-28T14:24:18.099150+00:00"
   ]
  },
  "days": {
@@ -2291,12 +2294,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 6
+  "2026-11-28": 7
  },
- "last_ts": "2026-11-28T14:13:38.084472+00:00",
+ "last_ts": "2026-11-28T14:24:18.099150+00:00",
  "nogood": 0,
  "img_hashes": [
-  "df5160d8e059090ef4586afbf197035f",
   "efbe97176271efcdf0999ac15a472a69",
   "a1456bd21298f8c308f64b5446a66fa1",
   "e46f1b516c692849d5bba9f28da477e3",
@@ -2355,6 +2357,7 @@
   "eaf29529a7bef9114801f8a771c98d5f",
   "69d05da8b6668ac1d0c5746a5389908e",
   "3db428d5b607c262c956d2c54f585db2",
-  "67f86ad4ea15ae581581d8f944769762"
+  "67f86ad4ea15ae581581d8f944769762",
+  "25c7037b3e53540fee05c59adc71fcf9"
  ]
 }
