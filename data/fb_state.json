@@ -2354,6 +2354,9 @@
   ],
   "the-lesson-from-american-midterm-elections-that-nigerians-are-ignoring-by-isyaku": [
    "2026-11-28T16:29:54.110153+00:00"
+  ],
+  "low-turnout-mars-inec-mock-accreditation-exercise-in-katsina": [
+   "2026-11-28T16:40:22.105952+00:00"
   ]
  },
  "days": {
@@ -2369,12 +2372,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 32
+  "2026-11-28": 33
  },
- "last_ts": "2026-11-28T16:29:54.110153+00:00",
+ "last_ts": "2026-11-28T16:40:22.105952+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dc10ce597296f71db2980bb88217e8c9",
   "0d2b23e19268a9ae13ff70f4951ef08c",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "d6dfe02432ef1f55438d687f2bc99533",
@@ -2433,6 +2435,7 @@
   "cca344120b36c9f9c579c01327a3c9c1",
   "1aafd8dced5fed859e20401fc94730d6",
   "976356cd04c859567e9ce8b454b724d4",
-  "bd5f761474104ce0501349e0de6cb09e"
+  "bd5f761474104ce0501349e0de6cb09e",
+  "1c7f51e86c6e6cf4be3e04645190a741"
  ]
 }
