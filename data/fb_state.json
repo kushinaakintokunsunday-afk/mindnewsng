@@ -2360,6 +2360,9 @@
   ],
   "holyhill-church-gives-free-education-to-many-school-children-expands": [
    "2026-11-28T16:40:22.105952+00:00"
+  ],
+  "2027-low-turnout-mars-inec-mock-accreditation-in-lagos": [
+   "2026-11-28T16:50:47.999094+00:00"
   ]
  },
  "days": {
@@ -2375,12 +2378,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 34
+  "2026-11-28": 35
  },
- "last_ts": "2026-11-28T16:40:22.105952+00:00",
+ "last_ts": "2026-11-28T16:50:47.999094+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0d2b23e19268a9ae13ff70f4951ef08c",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "d6dfe02432ef1f55438d687f2bc99533",
   "2e985fb650130f2d946b2577bdd69c74",
@@ -2439,6 +2441,7 @@
   "1aafd8dced5fed859e20401fc94730d6",
   "976356cd04c859567e9ce8b454b724d4",
   "bd5f761474104ce0501349e0de6cb09e",
-  "1c7f51e86c6e6cf4be3e04645190a741"
+  "1c7f51e86c6e6cf4be3e04645190a741",
+  "fa8f4395679cc8a68dafc4cc24bfb7e0"
  ]
 }
