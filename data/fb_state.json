@@ -2318,6 +2318,9 @@
   ],
   "low-turnout-mars-inec-mock-accreditation-in-kogi-anambra-jigawa": [
    "2026-11-28T15:27:07.505559+00:00"
+  ],
+  "albania-police-protesters-clash-as-thousands-rally-against-the-government": [
+   "2026-11-28T15:37:36.624823+00:00"
   ]
  },
  "days": {
@@ -2333,9 +2336,9 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 20
+  "2026-11-28": 21
  },
- "last_ts": "2026-11-28T15:27:07.505559+00:00",
+ "last_ts": "2026-11-28T15:37:36.624823+00:00",
  "nogood": 0,
  "img_hashes": [
   "a1456bd21298f8c308f64b5446a66fa1",
