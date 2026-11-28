@@ -2336,6 +2336,9 @@
   ],
   "gynaecologists-advocate-ai-powered-tools-to-reduce-maternal-deaths": [
    "2026-11-28T15:58:33.379600+00:00"
+  ],
+  "navy-links-operational-successes-to-troops-physical-fitness": [
+   "2026-11-28T16:08:59.424264+00:00"
   ]
  },
  "days": {
@@ -2351,12 +2354,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 26
+  "2026-11-28": 27
  },
- "last_ts": "2026-11-28T15:58:33.379600+00:00",
+ "last_ts": "2026-11-28T16:08:59.424264+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d2067485adadd4dff8509b7117c46167",
   "e8c174c4349c603eec320acd4b5e3fdf",
   "f42560946d346a9b8bc248d8fb0c1e23",
   "6e5aa70bf7c0ad9ca01ee6b25ef59c62",
@@ -2415,6 +2417,7 @@
   "25c7037b3e53540fee05c59adc71fcf9",
   "de1734a3ddf5a56ddf4fb841606dfe25",
   "c6b4baa75b62eb38a8972f089eb117c5",
-  "5008bc263d4afbe165e9d0d38853762d"
+  "5008bc263d4afbe165e9d0d38853762d",
+  "8fbf38c3e9b6faf933408affa1032ef9"
  ]
 }
