@@ -2468,6 +2468,9 @@
   ],
   "ae-funai-convocation-tinubu-others-charge-graduates-on-character-nation-building": [
    "2026-11-28T19:48:58.689705+00:00"
+  ],
+  "2027-elections-shettima-reduced-to-tinubu-s-campaign-mascot-adc": [
+   "2026-11-28T19:59:23.553202+00:00"
   ]
  },
  "days": {
@@ -2483,12 +2486,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 70
+  "2026-11-28": 71
  },
- "last_ts": "2026-11-28T19:48:58.689705+00:00",
+ "last_ts": "2026-11-28T19:59:23.553202+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d2c0d5aeb44e3a4266dd444d4db0d5b6",
   "43c747acad3e690a0d725f9d9da524a4",
   "7c4fa837026d172fb02cde2c6d3e6cd5",
   "5397501139dbf2d81089d14f990d5dac",
@@ -2547,6 +2549,7 @@
   "cd17cb4569765ea797e5df7a38d290e8",
   "b30ad89df922bf5b85ca8bf85424c5e7",
   "5f5503b9c8eacea076f2fd3a03af9cbf",
-  "35d4930610b5bf4ffc250ba029cfce3d"
+  "35d4930610b5bf4ffc250ba029cfce3d",
+  "b46af0cc3e1de98d29d66c411d7fc95a"
  ]
 }
