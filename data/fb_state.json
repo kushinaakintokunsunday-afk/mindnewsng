@@ -2450,6 +2450,9 @@
   ],
   "lagos-apc-devastated-mourns-late-former-deputy-governor-senator-adebule": [
    "2026-11-28T19:17:31.524269+00:00"
+  ],
+  "netanyahu-offers-to-rotate-israeli-premiership-with-eisenkot": [
+   "2026-11-28T19:27:54.565024+00:00"
   ]
  },
  "days": {
@@ -2465,12 +2468,11 @@
   "2026-11-25": 8,
   "2026-11-26": 80,
   "2026-11-27": 80,
-  "2026-11-28": 64
+  "2026-11-28": 65
  },
- "last_ts": "2026-11-28T19:17:31.524269+00:00",
+ "last_ts": "2026-11-28T19:27:54.565024+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0f2a1320818afcf1ca24344da4827545",
   "d2c0d5aeb44e3a4266dd444d4db0d5b6",
   "43c747acad3e690a0d725f9d9da524a4",
   "7c4fa837026d172fb02cde2c6d3e6cd5",
@@ -2529,6 +2531,7 @@
   "c3db50cfe16a25ff1424769174d95063",
   "cd17cb4569765ea797e5df7a38d290e8",
   "b30ad89df922bf5b85ca8bf85424c5e7",
-  "5f5503b9c8eacea076f2fd3a03af9cbf"
+  "5f5503b9c8eacea076f2fd3a03af9cbf",
+  "35d4930610b5bf4ffc250ba029cfce3d"
  ]
 }
