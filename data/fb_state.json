@@ -2633,6 +2633,9 @@
   ],
   "voters-commend-inec-for-hitch-free-mock-accreditation-in-akwa-ibom": [
    "2026-11-29T16:55:20.467673+00:00"
+  ],
+  "liverpool-lose-points-to-error-as-merseyside-derby-ends-in-draw": [
+   "2026-11-29T16:55:20.467673+00:00"
   ]
  },
  "days": {
@@ -2649,12 +2652,11 @@
   "2026-11-26": 80,
   "2026-11-27": 80,
   "2026-11-28": 90,
-  "2026-11-29": 35
+  "2026-11-29": 36
  },
  "last_ts": "2026-11-29T16:55:20.467673+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b552bd69c9831ef7e38ee280e58a8d61",
   "51501ba4b2a43055e13ac24dd95db3b2",
   "ae1e3d5c2cabaeb3110d29342aa1aeee",
   "cc5d731370ff5f57eb222dd9ce2694a4",
@@ -2713,6 +2715,7 @@
   "5e6feb11b2f0ca60977ce87097e0c5ba",
   "ec99f37eeaef6e127edd0aa9b7a6a243",
   "b04352dabf9067070c23d7c5d7d6d1b1",
-  "f1b7425c529842e619df1dc62d4ba060"
+  "f1b7425c529842e619df1dc62d4ba060",
+  "6cde851602ba0aec24be8e760dd07bf6"
  ]
 }
