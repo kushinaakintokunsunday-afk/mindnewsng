@@ -2543,6 +2543,9 @@
   ],
   "2027-elections-ai-generated-images-can-t-pass-voter-accreditation-inec": [
    "2026-11-29T14:18:02.384120+00:00"
+  ],
+  "google-halts-ai-data-centre-construction-in-belgium": [
+   "2026-11-29T14:18:02.384120+00:00"
   ]
  },
  "days": {
@@ -2559,7 +2562,7 @@
   "2026-11-26": 80,
   "2026-11-27": 80,
   "2026-11-28": 90,
-  "2026-11-29": 5
+  "2026-11-29": 6
  },
  "last_ts": "2026-11-29T14:18:02.384120+00:00",
  "nogood": 0,
