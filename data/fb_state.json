@@ -2585,6 +2585,9 @@
   ],
   "abiodun-plans-n40m-support-for-ogun-traders": [
    "2026-11-29T15:31:14.764193+00:00"
+  ],
+  "movie-review-eight-episodes-later-the-covenant-still-owes-viewers-answers": [
+   "2026-11-29T15:31:14.764193+00:00"
   ]
  },
  "days": {
@@ -2601,12 +2604,11 @@
   "2026-11-26": 80,
   "2026-11-27": 80,
   "2026-11-28": 90,
-  "2026-11-29": 19
+  "2026-11-29": 20
  },
  "last_ts": "2026-11-29T15:31:14.764193+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dcb1a94c8676d6637a4ddd087267885d",
   "b86124605c64e5ea37d2470643bc317e",
   "558fc6ac7ca85ce12b4134f7b5ddf450",
   "b552bd69c9831ef7e38ee280e58a8d61",
@@ -2665,6 +2667,7 @@
   "419c4ee5a396b73d4b65469cf1795efa",
   "972e97bf1d7f910f4042011742d6e537",
   "e26a626ad3902c8668a4ab844df42bf8",
-  "5e6feb11b2f0ca60977ce87097e0c5ba"
+  "5e6feb11b2f0ca60977ce87097e0c5ba",
+  "ec99f37eeaef6e127edd0aa9b7a6a243"
  ]
 }
