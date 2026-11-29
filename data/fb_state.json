@@ -2720,6 +2720,9 @@
   ],
   "ndlea-arrests-uk-deported-ex-convict-over-alleged-colorado-production-nab-two-el": [
    "2026-11-29T19:22:23.822104+00:00"
+  ],
+  "lagos-police-apprehend-three-with-fake-naira-dollars-euros": [
+   "2026-11-29T19:32:59.914970+00:00"
   ]
  },
  "days": {
@@ -2736,9 +2739,9 @@
   "2026-11-26": 80,
   "2026-11-27": 80,
   "2026-11-28": 90,
-  "2026-11-29": 64
+  "2026-11-29": 65
  },
- "last_ts": "2026-11-29T19:22:23.822104+00:00",
+ "last_ts": "2026-11-29T19:32:59.914970+00:00",
  "nogood": 0,
  "img_hashes": [
   "11abcd70ee8892ef48846c2f0f98d983",
