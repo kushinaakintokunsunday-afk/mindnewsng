@@ -2765,6 +2765,9 @@
   ],
   "who-chief-urges-us-to-lift-sanctions-on-cuba": [
    "2026-11-29T20:46:31.747399+00:00"
+  ],
+  "whatsapp-to-offer-esim-service-for-people-travelling-abroad": [
+   "2026-11-29T20:46:31.747399+00:00"
   ]
  },
  "days": {
@@ -2781,12 +2784,11 @@
   "2026-11-26": 80,
   "2026-11-27": 80,
   "2026-11-28": 90,
-  "2026-11-29": 79
+  "2026-11-29": 80
  },
  "last_ts": "2026-11-29T20:46:31.747399+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c878c51dea6e06228b3b78fe73f1d9ea",
   "dce5c224ca7cfd6492dc23eb888c112b",
   "6631316cd7b56c4e53ae8a5daad911d8",
   "fcdee1efd06d624cd1856bb8ae8a59e2",
@@ -2845,6 +2847,7 @@
   "88251c4b6d508d3d3c9136f95f04a289",
   "6f3e1b4a4c0fc3529f2a0a695c842eeb",
   "c91b870ca9dc04ee3c4ea9753e0b2c1d",
-  "d8b9e3a0603d3cb76acf2e6fc5b2f72d"
+  "d8b9e3a0603d3cb76acf2e6fc5b2f72d",
+  "39725483acf69daaef00711153139353"
  ]
 }
