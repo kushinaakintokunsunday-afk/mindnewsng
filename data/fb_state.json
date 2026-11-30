@@ -2918,6 +2918,9 @@
   ],
   "trump-to-gaza-how-will-spain-s-right-wing-win-change-its-foreign-policy": [
    "2026-11-30T19:54:35.616378+00:00"
+  ],
+  "why-senegal-s-president-is-threatening-to-dissolve-parliament": [
+   "2026-11-30T20:05:11.844344+00:00"
   ]
  },
  "days": {
@@ -2935,12 +2938,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 40
+  "2026-11-30": 41
  },
- "last_ts": "2026-11-30T19:54:35.616378+00:00",
+ "last_ts": "2026-11-30T20:05:11.844344+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8fbf38c3e9b6faf933408affa1032ef9",
   "cca344120b36c9f9c579c01327a3c9c1",
   "1aafd8dced5fed859e20401fc94730d6",
   "976356cd04c859567e9ce8b454b724d4",
@@ -2999,6 +3001,7 @@
   "0f9d5c4d4ea4c0298c952463e8bd8c3d",
   "7407bb5598928e5dfde872b990a76332",
   "ca3797b6eef88da198e45f82fcedb50b",
-  "e38cec206e80633f8f58b79f573adf7c"
+  "e38cec206e80633f8f58b79f573adf7c",
+  "db7bf7a9fd62c4dd2b9eb823d639db60"
  ]
 }
