@@ -2831,6 +2831,9 @@
   ],
   "2027-support-tinubu-s-re-election-kwara-apc-chieftain-urges-youths": [
    "2026-11-30T17:27:02.895947+00:00"
+  ],
+  "police-rescue-two-kidnap-victims-arrest-kidnappers": [
+   "2026-11-30T17:27:02.895947+00:00"
   ]
  },
  "days": {
@@ -2848,12 +2851,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 11
+  "2026-11-30": 12
  },
  "last_ts": "2026-11-30T17:27:02.895947+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b096d567bd4f1b0b7370a3dc70e63445",
   "49ffad5652f0242c5a32f754ff55c194",
   "ca600c0875e50864cd6eecaae51167af",
   "97526c38c3de531c0a7362c28fb3a5ee",
@@ -2912,6 +2914,7 @@
   "b6d6a8f3072f498e4f2655c295a4abb2",
   "3fd677cf4546912636279b3467011531",
   "32f2cd63e0aa5ef1fac522b5a941d25e",
-  "e8a7f10e8878cb4b719e5f8e099e51e1"
+  "e8a7f10e8878cb4b719e5f8e099e51e1",
+  "5fee4fac488654f2a3d546ecd94ce363"
  ]
 }
