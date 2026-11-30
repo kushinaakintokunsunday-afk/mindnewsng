@@ -2810,6 +2810,9 @@
   ],
   "unfpa-warns-nigeria-s-family-planning-progress-remains-slow-calls-for-increased-": [
    "2026-11-30T16:44:57.561635+00:00"
+  ],
+  "ghana-limits-bank-withdrawals-over-cyber-attack-targeting-financial-system": [
+   "2026-11-30T16:55:27.177512+00:00"
   ]
  },
  "days": {
@@ -2827,12 +2830,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 4
+  "2026-11-30": 5
  },
- "last_ts": "2026-11-30T16:44:57.561635+00:00",
+ "last_ts": "2026-11-30T16:55:27.177512+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5131a7cb567df916de3aeae8102092aa",
   "5590857426ebc8a0134756ac017e7046",
   "ef3ee28ed221e2ef3fc9420adb1f04e5",
   "b096d567bd4f1b0b7370a3dc70e63445",
@@ -2891,6 +2893,7 @@
   "82662ea309d9ed200c93c0a5a14f3a03",
   "d0201377bb643c8652ed9ffe8221363f",
   "50390a0838642b98d19e786ecf8765ea",
-  "b6d6a8f3072f498e4f2655c295a4abb2"
+  "b6d6a8f3072f498e4f2655c295a4abb2",
+  "3fd677cf4546912636279b3467011531"
  ]
 }
