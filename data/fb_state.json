@@ -2906,6 +2906,9 @@
   ],
   "pakistan-s-first-astronaut-in-orbit-returns-to-earth": [
    "2026-11-30T19:33:34.877162+00:00"
+  ],
+  "2027-radda-masari-reconcile-ahead-of-tinubu-s-katsina-campaign": [
+   "2026-11-30T19:44:07.035989+00:00"
   ]
  },
  "days": {
@@ -2923,12 +2926,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 36
+  "2026-11-30": 37
  },
- "last_ts": "2026-11-30T19:33:34.877162+00:00",
+ "last_ts": "2026-11-30T19:44:07.035989+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5008bc263d4afbe165e9d0d38853762d",
   "8fbf38c3e9b6faf933408affa1032ef9",
   "cca344120b36c9f9c579c01327a3c9c1",
   "1aafd8dced5fed859e20401fc94730d6",
@@ -2987,6 +2989,7 @@
   "165407f25a55d1933424b9be2cbf8973",
   "0f9d5c4d4ea4c0298c952463e8bd8c3d",
   "7407bb5598928e5dfde872b990a76332",
-  "ca3797b6eef88da198e45f82fcedb50b"
+  "ca3797b6eef88da198e45f82fcedb50b",
+  "e38cec206e80633f8f58b79f573adf7c"
  ]
 }
