@@ -2813,6 +2813,9 @@
   ],
   "ghana-limits-bank-withdrawals-over-cyber-attack-targeting-financial-system": [
    "2026-11-30T16:55:27.177512+00:00"
+  ],
+  "asuu-faults-zamfara-over-non-implementation-of-2025-agreement": [
+   "2026-11-30T16:55:27.177512+00:00"
   ]
  },
  "days": {
@@ -2830,7 +2833,7 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 5
+  "2026-11-30": 6
  },
  "last_ts": "2026-11-30T16:55:27.177512+00:00",
  "nogood": 0,
