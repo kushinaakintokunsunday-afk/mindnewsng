@@ -2834,6 +2834,9 @@
   ],
   "police-rescue-two-kidnap-victims-arrest-kidnappers": [
    "2026-11-30T17:27:02.895947+00:00"
+  ],
+  "let-tinubu-carry-his-own-cross-dele-momodu-to-igboho": [
+   "2026-11-30T17:37:34.265424+00:00"
   ]
  },
  "days": {
@@ -2851,12 +2854,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 12
+  "2026-11-30": 13
  },
- "last_ts": "2026-11-30T17:27:02.895947+00:00",
+ "last_ts": "2026-11-30T17:37:34.265424+00:00",
  "nogood": 0,
  "img_hashes": [
-  "49ffad5652f0242c5a32f754ff55c194",
   "ca600c0875e50864cd6eecaae51167af",
   "97526c38c3de531c0a7362c28fb3a5ee",
   "eaf29529a7bef9114801f8a771c98d5f",
@@ -2915,6 +2917,7 @@
   "3fd677cf4546912636279b3467011531",
   "32f2cd63e0aa5ef1fac522b5a941d25e",
   "e8a7f10e8878cb4b719e5f8e099e51e1",
-  "5fee4fac488654f2a3d546ecd94ce363"
+  "5fee4fac488654f2a3d546ecd94ce363",
+  "dadf43e8b79f81aa24f7933251b506ae"
  ]
 }
