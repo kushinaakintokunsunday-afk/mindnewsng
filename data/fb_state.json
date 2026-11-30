@@ -2960,6 +2960,9 @@
   ],
   "arteta-set-for-touchline-ban-in-arsenal-s-trip-to-brentford": [
    "2026-11-30T21:37:48.888559+00:00"
+  ],
+  "special-report-nigeria-2050-are-we-preparing-for-359-million-people": [
+   "2026-11-30T22:18:22.537198+00:00"
   ]
  },
  "days": {
@@ -2977,12 +2980,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 54
+  "2026-11-30": 55
  },
- "last_ts": "2026-11-30T21:37:48.888559+00:00",
+ "last_ts": "2026-11-30T22:18:22.537198+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bd5f761474104ce0501349e0de6cb09e",
   "1c7f51e86c6e6cf4be3e04645190a741",
   "fa8f4395679cc8a68dafc4cc24bfb7e0",
   "d1a065de1e2d282cd44d7ef497475db1",
@@ -3041,6 +3043,7 @@
   "db7bf7a9fd62c4dd2b9eb823d639db60",
   "5fa52db583de881458584e9385e5eeee",
   "ec8d0d58a4d6590f5ca758ca675f46c7",
-  "e58f42b2ca7275fd09319fb13ff41768"
+  "e58f42b2ca7275fd09319fb13ff41768",
+  "bcbac56f1db913034f4656b2dc7599c2"
  ]
 }
