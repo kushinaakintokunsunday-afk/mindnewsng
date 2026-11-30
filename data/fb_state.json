@@ -2876,6 +2876,9 @@
   ],
   "lawyers-declare-five-day-boycott-of-magistrate-courts-in-cross-river": [
    "2026-11-30T18:40:42.393889+00:00"
+  ],
+  "obasanjo-jonathan-osinbajo-attend-plateau-christmas-carols-finale": [
+   "2026-11-30T18:51:26.057357+00:00"
   ]
  },
  "days": {
@@ -2893,12 +2896,11 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 26
+  "2026-11-30": 27
  },
- "last_ts": "2026-11-30T18:40:42.393889+00:00",
+ "last_ts": "2026-11-30T18:51:26.057357+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3db428d5b607c262c956d2c54f585db2",
   "67f86ad4ea15ae581581d8f944769762",
   "25c7037b3e53540fee05c59adc71fcf9",
   "de1734a3ddf5a56ddf4fb841606dfe25",
@@ -2957,6 +2959,7 @@
   "03bd62b118e5912d315ba986a6fae7a2",
   "ea45328086fe07f3d774e6ba73f90693",
   "6b98a76b5aa68d701fb532f1b9bd96ab",
-  "c43da8a05196272354582789f72ad22a"
+  "c43da8a05196272354582789f72ad22a",
+  "450e41a5bc38f01f3d936b102855869a"
  ]
 }
