@@ -3146,6 +3146,9 @@
   ],
   "banks-urged-to-upgrade-systems-to-curb-transaction-failures": [
    "2026-12-01T12:02:56.087193+00:00"
+  ],
+  "substandard-cables-threaten-network-infrastructure-experts-warn": [
+   "2026-12-01T12:13:31.711365+00:00"
   ]
  },
  "days": {
@@ -3164,9 +3167,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 56
+  "2026-12-01": 57
  },
- "last_ts": "2026-12-01T12:02:56.087193+00:00",
+ "last_ts": "2026-12-01T12:13:31.711365+00:00",
  "nogood": 0,
  "img_hashes": [
   "cd17cb4569765ea797e5df7a38d290e8",
