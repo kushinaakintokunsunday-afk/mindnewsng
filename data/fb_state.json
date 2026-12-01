@@ -3152,6 +3152,9 @@
   ],
   "fg-targets-december-for-90-000km-fibre-rollout": [
    "2026-12-01T12:13:31.711365+00:00"
+  ],
+  "ebonyi-screens-1-024-men-for-prostate-ailments-operates-on-eight-free": [
+   "2026-12-01T12:24:06.166858+00:00"
   ]
  },
  "days": {
@@ -3170,12 +3173,11 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 58
+  "2026-12-01": 59
  },
- "last_ts": "2026-12-01T12:13:31.711365+00:00",
+ "last_ts": "2026-12-01T12:24:06.166858+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cd17cb4569765ea797e5df7a38d290e8",
   "b30ad89df922bf5b85ca8bf85424c5e7",
   "5f5503b9c8eacea076f2fd3a03af9cbf",
   "35d4930610b5bf4ffc250ba029cfce3d",
@@ -3234,6 +3236,7 @@
   "d1dd42cb91786c003213f6a41eaea943",
   "e5a849f342b1f6d3ca0c24a5c037b7a0",
   "283422eaa675ee3ff0efa51e27ae6437",
-  "5f2f84cbc5e74ea6f170039dae5aaaca"
+  "5f2f84cbc5e74ea6f170039dae5aaaca",
+  "18596a843c5d501bbea8185f684e05e6"
  ]
 }
