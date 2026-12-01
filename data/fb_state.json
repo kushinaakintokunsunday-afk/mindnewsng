@@ -3170,6 +3170,9 @@
   ],
   "us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan": [
    "2026-12-01T12:45:13.907491+00:00"
+  ],
+  "nigerians-consuming-food-laced-with-invisible-toxins-don-warns": [
+   "2026-12-01T12:55:45.352786+00:00"
   ]
  },
  "days": {
@@ -3188,9 +3191,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 64
+  "2026-12-01": 65
  },
- "last_ts": "2026-12-01T12:45:13.907491+00:00",
+ "last_ts": "2026-12-01T12:55:45.352786+00:00",
  "nogood": 0,
  "img_hashes": [
   "b30ad89df922bf5b85ca8bf85424c5e7",
