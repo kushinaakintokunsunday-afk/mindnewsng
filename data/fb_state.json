@@ -3044,6 +3044,9 @@
   ],
   "nsib-faults-valuejet-landing-technique-high-speed": [
    "2026-12-01T09:03:49.615863+00:00"
+  ],
+  "lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister": [
+   "2026-12-01T09:14:23.642581+00:00"
   ]
  },
  "days": {
@@ -3062,9 +3065,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 22
+  "2026-12-01": 23
  },
- "last_ts": "2026-12-01T09:03:49.615863+00:00",
+ "last_ts": "2026-12-01T09:14:23.642581+00:00",
  "nogood": 0,
  "img_hashes": [
   "ef7d70d9f94690adac036dd73ec33f7f",
