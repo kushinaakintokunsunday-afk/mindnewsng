@@ -3236,6 +3236,9 @@
   ],
   "akubudike-fc-threaten-nnl-withdrawal-demand-3-points-over-alleged-biased-officia": [
    "2026-12-01T14:41:10.891455+00:00"
+  ],
+  "judge-halts-execution-of-us-military-base-shooter": [
+   "2026-12-01T14:51:37.832879+00:00"
   ]
  },
  "days": {
@@ -3254,12 +3257,11 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 86
+  "2026-12-01": 87
  },
- "last_ts": "2026-12-01T14:41:10.891455+00:00",
+ "last_ts": "2026-12-01T14:51:37.832879+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5f5503b9c8eacea076f2fd3a03af9cbf",
   "35d4930610b5bf4ffc250ba029cfce3d",
   "b46af0cc3e1de98d29d66c411d7fc95a",
   "e27b57d5d4b58f82ced339a64dfd067f",
@@ -3318,6 +3320,7 @@
   "283422eaa675ee3ff0efa51e27ae6437",
   "5f2f84cbc5e74ea6f170039dae5aaaca",
   "18596a843c5d501bbea8185f684e05e6",
-  "f948c1af037b1248fddd3592477a9e17"
+  "f948c1af037b1248fddd3592477a9e17",
+  "fd465015edf51f200ebb7a9cb8957909"
  ]
 }
