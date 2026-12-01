@@ -3293,6 +3293,9 @@
   ],
   "nine-nations-sign-charter-for-world-s-first-global-defence-bank": [
    "2026-12-01T16:26:31.095870+00:00"
+  ],
+  "2027-pdp-mocks-opposition-summit-calls-coalition-gathering-of-power-hungry-polit": [
+   "2026-12-01T16:26:31.095870+00:00"
   ]
  },
  "days": {
@@ -3311,12 +3314,11 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 105
+  "2026-12-01": 106
  },
  "last_ts": "2026-12-01T16:26:31.095870+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e27b57d5d4b58f82ced339a64dfd067f",
   "36c1f266666d5edcdb4db666e7135ab2",
   "ebcee3c2e7aa9825d811f490ef212377",
   "419c4ee5a396b73d4b65469cf1795efa",
@@ -3375,6 +3377,7 @@
   "f948c1af037b1248fddd3592477a9e17",
   "fd465015edf51f200ebb7a9cb8957909",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
-  "5ffdb9dd1ea80a0b0e101dfb10ec4071"
+  "5ffdb9dd1ea80a0b0e101dfb10ec4071",
+  "92f6bdc9b999fed58d78597587ac26d4"
  ]
 }
