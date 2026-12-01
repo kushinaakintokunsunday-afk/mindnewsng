@@ -3056,6 +3056,9 @@
   ],
   "17-000-patients-treated-as-ifc-nsia-partner-to-expand-cancer-care": [
    "2026-12-01T09:25:05.447454+00:00"
+  ],
+  "foundation-targets-2-000-men-for-free-prostate-cancer-screening": [
+   "2026-12-01T09:35:37.370045+00:00"
   ]
  },
  "days": {
@@ -3074,9 +3077,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 26
+  "2026-12-01": 27
  },
- "last_ts": "2026-12-01T09:25:05.447454+00:00",
+ "last_ts": "2026-12-01T09:35:37.370045+00:00",
  "nogood": 0,
  "img_hashes": [
   "ef7d70d9f94690adac036dd73ec33f7f",
