@@ -3368,6 +3368,9 @@
   ],
   "nasu-declares-three-day-warning-strike-in-yobe-over-welfare-demands": [
    "2026-12-01T18:33:31.522415+00:00"
+  ],
+  "oyo-state-gets-new-commissioner-of-police": [
+   "2026-12-01T18:43:59.380003+00:00"
   ]
  },
  "days": {
@@ -3386,12 +3389,11 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 130
+  "2026-12-01": 131
  },
- "last_ts": "2026-12-01T18:33:31.522415+00:00",
+ "last_ts": "2026-12-01T18:43:59.380003+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e26a626ad3902c8668a4ab844df42bf8",
   "5e6feb11b2f0ca60977ce87097e0c5ba",
   "ec99f37eeaef6e127edd0aa9b7a6a243",
   "b04352dabf9067070c23d7c5d7d6d1b1",
@@ -3450,6 +3452,7 @@
   "42fe2bf2cd98e754615f0099e327f418",
   "9bc37654fb9b9a7d349620a21fc3c6e4",
   "5dad5500e17ce8c3785a841cc9873ff5",
-  "56776c0939ed1969c0acd86c9f0173e7"
+  "56776c0939ed1969c0acd86c9f0173e7",
+  "77dd4cfc77b192d6d4eac47a2a651316"
  ]
 }
