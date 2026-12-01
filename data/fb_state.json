@@ -2978,6 +2978,9 @@
   ],
   "inec-rejects-peter-obi-s-master-rigger-remark-against-amupitan": [
    "2026-11-30T23:39:21.115886+00:00"
+  ],
+  "mrs-soludo-honoured-for-commitment-to-advancing-sexual-reproductive-rights": [
+   "2026-12-01T07:18:20.034761+00:00"
   ]
  },
  "days": {
@@ -2995,12 +2998,12 @@
   "2026-11-27": 80,
   "2026-11-28": 90,
   "2026-11-29": 90,
-  "2026-11-30": 60
+  "2026-11-30": 60,
+  "2026-12-01": 1
  },
- "last_ts": "2026-11-30T23:39:21.115886+00:00",
+ "last_ts": "2026-12-01T07:18:20.034761+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d1a065de1e2d282cd44d7ef497475db1",
   "35dd7b5fddb81420a114c618ec609e85",
   "3db8a3bea157fda54b6de0c4579974b6",
   "8803f12548cf08e06f07d0daaad1a483",
@@ -3059,6 +3062,7 @@
   "e58f42b2ca7275fd09319fb13ff41768",
   "bcbac56f1db913034f4656b2dc7599c2",
   "93c8b506d8206c30eaaaacd7418f45d3",
-  "e5d353781ec9e4e6e3f86e1a51adc9b8"
+  "e5d353781ec9e4e6e3f86e1a51adc9b8",
+  "c2ed087846be9d58287adc474f055aab"
  ]
 }
