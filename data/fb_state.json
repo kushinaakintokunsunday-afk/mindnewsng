@@ -3053,6 +3053,9 @@
   ],
   "brain-injury-victims-stranded-as-nigeria-has-only-120-neurosurgeons": [
    "2026-12-01T09:25:05.447454+00:00"
+  ],
+  "17-000-patients-treated-as-ifc-nsia-partner-to-expand-cancer-care": [
+   "2026-12-01T09:25:05.447454+00:00"
   ]
  },
  "days": {
@@ -3071,7 +3074,7 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 25
+  "2026-12-01": 26
  },
  "last_ts": "2026-12-01T09:25:05.447454+00:00",
  "nogood": 0,
