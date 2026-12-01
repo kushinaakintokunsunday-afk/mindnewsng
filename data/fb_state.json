@@ -3284,6 +3284,9 @@
   ],
   "master-rigger-obi-crossed-the-line-of-decency-inec": [
    "2026-12-01T16:05:25.835095+00:00"
+  ],
+  "inec-promises-to-make-metadata-from-nationwide-mock-exercise-public": [
+   "2026-12-01T16:15:58.543653+00:00"
   ]
  },
  "days": {
@@ -3302,9 +3305,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 102
+  "2026-12-01": 103
  },
- "last_ts": "2026-12-01T16:05:25.835095+00:00",
+ "last_ts": "2026-12-01T16:15:58.543653+00:00",
  "nogood": 0,
  "img_hashes": [
   "e27b57d5d4b58f82ced339a64dfd067f",
