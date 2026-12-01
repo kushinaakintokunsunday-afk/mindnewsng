@@ -3083,6 +3083,9 @@
   ],
   "bauchi-prp-gov-ship-candidate-inaugurates-1-000-member-campaign-council": [
    "2026-12-01T10:17:37.588068+00:00"
+  ],
+  "sokoto-lp-gov-ship-candidate-rejects-aliyu-s-endorsement": [
+   "2026-12-01T10:17:37.588068+00:00"
   ]
  },
  "days": {
@@ -3101,7 +3104,7 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 35
+  "2026-12-01": 36
  },
  "last_ts": "2026-12-01T10:17:37.588068+00:00",
  "nogood": 0,
