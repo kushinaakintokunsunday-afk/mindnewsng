@@ -3452,6 +3452,9 @@
   ],
   "los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm": [
    "2026-12-01T21:31:34.639709+00:00"
+  ],
+  "colleges-of-education-to-introduce-five-year-nce-degree-programme-nationwide": [
+   "2026-12-01T22:12:09.242549+00:00"
   ]
  },
  "days": {
@@ -3470,12 +3473,11 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 158
+  "2026-12-01": 159
  },
- "last_ts": "2026-12-01T21:31:34.639709+00:00",
+ "last_ts": "2026-12-01T22:12:09.242549+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6cde851602ba0aec24be8e760dd07bf6",
   "72435f74f5d75937a4c52c25c635b42f",
   "e3d49827021f9f7d2291d3e5aa948c62",
   "ed1d146b6bfb8aa66ad7011541a28b86",
@@ -3534,6 +3536,7 @@
   "665c645005038057134b28cc57423bb3",
   "98bb50500ae4d705a1ae091dd042cfd7",
   "d1014e90996beb6b034aec265ae23eb8",
-  "7728e8bd1d66dbdc8514465ef1cc3e44"
+  "7728e8bd1d66dbdc8514465ef1cc3e44",
+  "80bb8eac91a1dedf9dcf3c187724ea5d"
  ]
 }
