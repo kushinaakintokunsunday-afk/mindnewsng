@@ -3362,6 +3362,9 @@
   ],
   "2027-bayelsa-voters-ask-court-to-stop-lokpobiri-from-intimidating-electorate-wit": [
    "2026-12-01T18:22:47.202083+00:00"
+  ],
+  "2027-election-is-referendum-between-apc-nigerians-makinde": [
+   "2026-12-01T18:33:31.522415+00:00"
   ]
  },
  "days": {
@@ -3380,9 +3383,9 @@
   "2026-11-28": 90,
   "2026-11-29": 90,
   "2026-11-30": 60,
-  "2026-12-01": 128
+  "2026-12-01": 129
  },
- "last_ts": "2026-12-01T18:22:47.202083+00:00",
+ "last_ts": "2026-12-01T18:33:31.522415+00:00",
  "nogood": 0,
  "img_hashes": [
   "e26a626ad3902c8668a4ab844df42bf8",
