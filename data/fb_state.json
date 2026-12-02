@@ -3614,6 +3614,9 @@
   ],
   "2027-mock-election-ipac-scolds-inec-for-inadequate-stakeholder-engagement": [
    "2026-12-02T09:03:55.146655+00:00"
+  ],
+  "women-s-healthcare-must-go-beyond-pregnancy-childbirth-tinubu": [
+   "2026-12-02T09:14:23.790951+00:00"
   ]
  },
  "days": {
@@ -3633,12 +3636,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 48
+  "2026-12-02": 49
  },
- "last_ts": "2026-12-02T09:03:55.146655+00:00",
+ "last_ts": "2026-12-02T09:14:23.790951+00:00",
  "nogood": 0,
  "img_hashes": [
-  "50390a0838642b98d19e786ecf8765ea",
   "b6d6a8f3072f498e4f2655c295a4abb2",
   "3fd677cf4546912636279b3467011531",
   "32f2cd63e0aa5ef1fac522b5a941d25e",
@@ -3697,6 +3699,7 @@
   "01ddab9f76a30d912b3675661d9d09c8",
   "da3f1819d94b5c0d38e11c31909e9e8d",
   "54d891d761c1366eecef4ab29104de26",
-  "1071b7ced49efe61502e22456a30b7e9"
+  "1071b7ced49efe61502e22456a30b7e9",
+  "f369b1e88a585e90dd6d466287a4713b"
  ]
 }
