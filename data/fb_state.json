@@ -3632,6 +3632,9 @@
   ],
   "2027-tinubu-assures-foreign-diplomats-of-peaceful-elections": [
    "2026-12-02T09:35:42.920739+00:00"
+  ],
+  "artificial-intelligence-ethical-journalism-take-centre-stage-as-ipi-nigeria-hold": [
+   "2026-12-02T09:46:28.284156+00:00"
   ]
  },
  "days": {
@@ -3651,12 +3654,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 54
+  "2026-12-02": 55
  },
- "last_ts": "2026-12-02T09:35:42.920739+00:00",
+ "last_ts": "2026-12-02T09:46:28.284156+00:00",
  "nogood": 1,
  "img_hashes": [
-  "e8a7f10e8878cb4b719e5f8e099e51e1",
   "5fee4fac488654f2a3d546ecd94ce363",
   "dadf43e8b79f81aa24f7933251b506ae",
   "03bd62b118e5912d315ba986a6fae7a2",
@@ -3715,6 +3717,7 @@
   "f369b1e88a585e90dd6d466287a4713b",
   "35dd7b5fddb81420a114c618ec609e85",
   "a01c7c62710318fff6ada5856db78995",
-  "334a21633fed9a998f02e9edad7319b0"
+  "334a21633fed9a998f02e9edad7319b0",
+  "69b4302b536a25c0413ecdf5a751120b"
  ]
 }
