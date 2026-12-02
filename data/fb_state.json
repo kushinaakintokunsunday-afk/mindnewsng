@@ -3698,6 +3698,9 @@
   ],
   "nscdc-decorates-300-newly-promoted-officers-in-kano": [
    "2026-12-02T11:32:50.003200+00:00"
+  ],
+  "2027-ndc-demands-inec-audit-voter-register-fix-mock-election-errors": [
+   "2026-12-02T11:43:22.490152+00:00"
   ]
  },
  "days": {
@@ -3717,12 +3720,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 76
+  "2026-12-02": 77
  },
- "last_ts": "2026-12-02T11:32:50.003200+00:00",
+ "last_ts": "2026-12-02T11:43:22.490152+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ca3797b6eef88da198e45f82fcedb50b",
   "e38cec206e80633f8f58b79f573adf7c",
   "db7bf7a9fd62c4dd2b9eb823d639db60",
   "5fa52db583de881458584e9385e5eeee",
@@ -3781,6 +3783,7 @@
   "2ab368235255f3e6b3e226d7c4d907d0",
   "7ef3679f329383f0ef97d0fd8a99b0d2",
   "a1eda7a9929bc9e29841ec8a7750f9d3",
-  "ae353c7d310a3cfdb3a6d63a131800c6"
+  "ae353c7d310a3cfdb3a6d63a131800c6",
+  "9bc291ab2198b15e6d6388b3e2511d05"
  ]
 }
