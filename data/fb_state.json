@@ -3926,6 +3926,9 @@
   ],
   "suspected-political-thugs-vandalise-apc-campaign-office-in-oyo-police-warn-again": [
    "2026-12-02T18:17:38.764685+00:00"
+  ],
+  "bird-strikes-threaten-airline-operations-finances-ncaa": [
+   "2026-12-02T18:28:12.397323+00:00"
   ]
  },
  "days": {
@@ -3945,12 +3948,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 152
+  "2026-12-02": 153
  },
- "last_ts": "2026-12-02T18:17:38.764685+00:00",
+ "last_ts": "2026-12-02T18:28:12.397323+00:00",
  "nogood": 0,
  "img_hashes": [
-  "455007b2117a4bfc4b55dfe8b5cc9868",
   "575d088839b37c50d0fc347cb7a379cd",
   "987518017e591b3c37ec448a94242624",
   "a2e7e0b60a1d9ceb78944f9e6c2d73f2",
@@ -4009,6 +4011,7 @@
   "c8ab548eee2b7f490de57d56a516f5d2",
   "7bfaddc556c4c190f40f1d83c1f25a15",
   "822909779ff7074bfe3a4f4b73cb829d",
-  "378b68523a8daab44bd25d50429c4428"
+  "378b68523a8daab44bd25d50429c4428",
+  "c6637f3a0b15b8953b9479ff008bdd3b"
  ]
 }
