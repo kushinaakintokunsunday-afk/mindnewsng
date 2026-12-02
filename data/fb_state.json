@@ -3782,6 +3782,9 @@
   ],
   "campaign-violence-call-your-candidates-youth-wings-spokespersons-to-order-inec-t": [
    "2026-12-02T14:00:58.067870+00:00"
+  ],
+  "court-fines-atiku-s-lawyer-for-frustrating-proceedings-in-suit-against-tinubu-ap": [
+   "2026-12-02T14:12:06.374796+00:00"
   ]
  },
  "days": {
@@ -3801,12 +3804,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 104
+  "2026-12-02": 105
  },
- "last_ts": "2026-12-02T14:00:58.067870+00:00",
+ "last_ts": "2026-12-02T14:12:06.374796+00:00",
  "nogood": 1,
  "img_hashes": [
-  "5ffdb9dd1ea80a0b0e101dfb10ec4071",
   "92f6bdc9b999fed58d78597587ac26d4",
   "42fe2bf2cd98e754615f0099e327f418",
   "9bc37654fb9b9a7d349620a21fc3c6e4",
@@ -3865,6 +3867,7 @@
   "ff5448b48e450c261ff58e4ee8485e03",
   "312ef132dd24927c034946ea54452d1b",
   "8f10c72ac7ab6966d2e3c476af4f60f6",
-  "2cc8982a7ad271d9500b605b46a78e1c"
+  "2cc8982a7ad271d9500b605b46a78e1c",
+  "ffa64ec9fcf5d461ff48684e4a4918a8"
  ]
 }
