@@ -3920,6 +3920,9 @@
   ],
   "ango-northern-elders-helped-el-rufai-secure-n200m-bail": [
    "2026-12-02T18:06:23.105275+00:00"
+  ],
+  "why-trading-algorithms-behave-differently-in-live-crypto-markets": [
+   "2026-12-02T18:17:38.764685+00:00"
   ]
  },
  "days": {
@@ -3939,12 +3942,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 150
+  "2026-12-02": 151
  },
- "last_ts": "2026-12-02T18:06:23.105275+00:00",
+ "last_ts": "2026-12-02T18:17:38.764685+00:00",
  "nogood": 1,
  "img_hashes": [
-  "9bcfa0283d0e1e54c9ea2e86875a592a",
   "cfbbd58f2dde8788fa9410fbc0dae966",
   "455007b2117a4bfc4b55dfe8b5cc9868",
   "575d088839b37c50d0fc347cb7a379cd",
@@ -4003,6 +4005,7 @@
   "be57c8a6bc8c2f7a6a7cf7eaa710ad5c",
   "985c738d137cc30c5b70446d64bd1b8d",
   "c8ab548eee2b7f490de57d56a516f5d2",
-  "7bfaddc556c4c190f40f1d83c1f25a15"
+  "7bfaddc556c4c190f40f1d83c1f25a15",
+  "822909779ff7074bfe3a4f4b73cb829d"
  ]
 }
