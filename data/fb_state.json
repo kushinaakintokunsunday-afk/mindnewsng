@@ -3482,6 +3482,9 @@
   ],
   "el-nino-charged-storm-drenches-los-angeles-region": [
    "2026-12-02T05:11:09.095710+00:00"
+  ],
+  "us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions": [
+   "2026-12-02T05:21:44.305383+00:00"
   ]
  },
  "days": {
@@ -3501,9 +3504,9 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 4
+  "2026-12-02": 5
  },
- "last_ts": "2026-12-02T05:11:09.095710+00:00",
+ "last_ts": "2026-12-02T05:21:44.305383+00:00",
  "nogood": 0,
  "img_hashes": [
   "c432d1cda31900a69efb14d400541f6e",
