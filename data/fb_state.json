@@ -3980,6 +3980,9 @@
   ],
   "disu-pledges-to-protect-journalists-acknowledges-police-linked-to-118-rights-vio": [
    "2026-12-02T19:53:08.216986+00:00"
+  ],
+  "minister-urges-nigerian-media-organisations-to-establish-clear-standards-for-ai-": [
+   "2026-12-02T20:04:01.732449+00:00"
   ]
  },
  "days": {
@@ -3999,12 +4002,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 170
+  "2026-12-02": 171
  },
- "last_ts": "2026-12-02T19:53:08.216986+00:00",
+ "last_ts": "2026-12-02T20:04:01.732449+00:00",
  "nogood": 1,
  "img_hashes": [
-  "01ddab9f76a30d912b3675661d9d09c8",
   "da3f1819d94b5c0d38e11c31909e9e8d",
   "54d891d761c1366eecef4ab29104de26",
   "1071b7ced49efe61502e22456a30b7e9",
@@ -4063,6 +4065,7 @@
   "bff4c209d7d344b6c16c76666f39ef9e",
   "57de30c5651ec2a4a4ab9eb1fd12080c",
   "1d00a259866f41c1a10998dc6a8662e0",
-  "dbab14b8e13dfa6e56a1db7a46fa02c1"
+  "dbab14b8e13dfa6e56a1db7a46fa02c1",
+  "ed52e34eb4c96dfe14e68107a53e4f56"
  ]
 }
