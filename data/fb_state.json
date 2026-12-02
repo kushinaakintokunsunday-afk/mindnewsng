@@ -3749,6 +3749,9 @@
   ],
   "2027-i-remain-authentic-adc-candidate-in-oyo-adegoke-insists": [
    "2026-12-02T13:08:19.067058+00:00"
+  ],
+  "apm-faction-pledges-peaceful-2027-campaigns-accuses-inec-of-bias": [
+   "2026-12-02T13:08:19.067058+00:00"
   ]
  },
  "days": {
@@ -3768,12 +3771,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 93
+  "2026-12-02": 94
  },
  "last_ts": "2026-12-02T13:08:19.067058+00:00",
  "nogood": 2,
  "img_hashes": [
-  "57de30c5651ec2a4a4ab9eb1fd12080c",
   "d1dd42cb91786c003213f6a41eaea943",
   "e5a849f342b1f6d3ca0c24a5c037b7a0",
   "283422eaa675ee3ff0efa51e27ae6437",
@@ -3832,6 +3834,7 @@
   "19de8546186f1a3638891c7b7e6bf5c9",
   "08efb48cd0f743f06f7991e927a55958",
   "2d0622de431d1905e84972f246cd0a1d",
-  "6c61cc0faf571ce9fbd3b4e10d8906b6"
+  "6c61cc0faf571ce9fbd3b4e10d8906b6",
+  "25fcd4dd395f1c3161ffb1a2c277c207"
  ]
 }
