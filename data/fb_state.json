@@ -3824,6 +3824,9 @@
   ],
   "al-nassr-plan-3-year-professional-contract-for-cristiano-ronaldo-jr": [
    "2026-12-02T15:16:07.010452+00:00"
+  ],
+  "financially-distressed-media-vulnerable-to-political-influence-minister": [
+   "2026-12-02T15:27:01.157130+00:00"
   ]
  },
  "days": {
@@ -3843,12 +3846,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 118
+  "2026-12-02": 119
  },
- "last_ts": "2026-12-02T15:16:07.010452+00:00",
+ "last_ts": "2026-12-02T15:27:01.157130+00:00",
  "nogood": 1,
  "img_hashes": [
-  "77dd4cfc77b192d6d4eac47a2a651316",
   "665c645005038057134b28cc57423bb3",
   "98bb50500ae4d705a1ae091dd042cfd7",
   "d1014e90996beb6b034aec265ae23eb8",
@@ -3907,6 +3909,7 @@
   "de4f24f7a4690ce050f1323bbb6e7a04",
   "370ba9c5bd4dcb3ec6d95dc59d128434",
   "9198ba3eb71ac763d57988711fef26e1",
-  "81036488bda01e4c7cfe3e2552b69a85"
+  "81036488bda01e4c7cfe3e2552b69a85",
+  "299c21fb07f15208ac8287caf3997e48"
  ]
 }
