@@ -3515,6 +3515,9 @@
   ],
   "south-east-youth-leaders-pass-vote-of-confidence-on-nigerian-correctional-servic": [
    "2026-12-02T06:14:30.095109+00:00"
+  ],
+  "abia-jumps-from-33rd-to-5th-in-ease-of-doing-business-ranking": [
+   "2026-12-02T06:14:30.095109+00:00"
   ]
  },
  "days": {
@@ -3534,12 +3537,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 15
+  "2026-12-02": 16
  },
  "last_ts": "2026-12-02T06:14:30.095109+00:00",
  "nogood": 0,
  "img_hashes": [
-  "41dee7c2c4dec7ef8944908dd50816af",
   "a1ec2696d2d992fd37b807be99df34ae",
   "4fc852b93842f0f327264417f0223ebe",
   "88251c4b6d508d3d3c9136f95f04a289",
@@ -3598,6 +3600,7 @@
   "9d15bf3d2a1c3ffaf30f37044ebe5303",
   "7783a949079a16e8c5850c21d5997816",
   "9bcfa0283d0e1e54c9ea2e86875a592a",
-  "cfbbd58f2dde8788fa9410fbc0dae966"
+  "cfbbd58f2dde8788fa9410fbc0dae966",
+  "455007b2117a4bfc4b55dfe8b5cc9868"
  ]
 }
