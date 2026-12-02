@@ -4019,6 +4019,9 @@
   ],
   "rubio-warns-of-growing-russia-ukraine-war-spillover-threats": [
    "2026-12-02T21:37:02.438274+00:00"
+  ],
+  "n70-000-transport-intervention-nlc-gives-fg-friday-deadline-over-workers-entitle": [
+   "2026-12-02T21:37:02.438274+00:00"
   ]
  },
  "days": {
@@ -4038,12 +4041,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 183
+  "2026-12-02": 184
  },
  "last_ts": "2026-12-02T21:37:02.438274+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a01c7c62710318fff6ada5856db78995",
   "334a21633fed9a998f02e9edad7319b0",
   "69b4302b536a25c0413ecdf5a751120b",
   "111985f49bcf3c902f3e83f7f56aece1",
@@ -4102,6 +4104,7 @@
   "01cfff56ed7e2027278d17f94cdd9dda",
   "bd4c44c4c3dcafcc08110fffe3c80f7e",
   "84d07ffb9b0d904529810dc049b86aa8",
-  "b2ae798bff0c493ad1e705e45a18d987"
+  "b2ae798bff0c493ad1e705e45a18d987",
+  "b8c2226b0e1df9fbc43fd89487579f88"
  ]
 }
