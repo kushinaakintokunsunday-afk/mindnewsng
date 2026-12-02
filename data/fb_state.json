@@ -3593,6 +3593,9 @@
   ],
   "2027-opposition-can-defeat-tinubu-without-consensus-candidate-utomi": [
    "2026-12-02T08:32:25.284807+00:00"
+  ],
+  "2027-apm-candidate-accuses-yayi-of-intimidating-ogun-opposition": [
+   "2026-12-02T08:32:25.284807+00:00"
   ]
  },
  "days": {
@@ -3612,12 +3615,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 41
+  "2026-12-02": 42
  },
  "last_ts": "2026-12-02T08:32:25.284807+00:00",
  "nogood": 0,
  "img_hashes": [
-  "39725483acf69daaef00711153139353",
   "82662ea309d9ed200c93c0a5a14f3a03",
   "d0201377bb643c8652ed9ffe8221363f",
   "50390a0838642b98d19e786ecf8765ea",
@@ -3676,6 +3678,7 @@
   "a2e7e0b60a1d9ceb78944f9e6c2d73f2",
   "002edd7184febfdfd98bb48c21588a84",
   "7ec068303f789f75f133a5773283982b",
-  "01ddab9f76a30d912b3675661d9d09c8"
+  "01ddab9f76a30d912b3675661d9d09c8",
+  "da3f1819d94b5c0d38e11c31909e9e8d"
  ]
 }
