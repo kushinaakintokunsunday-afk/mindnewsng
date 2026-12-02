@@ -3866,6 +3866,9 @@
   ],
   "inec-urges-voter-mobilisation-as-649-841-pvcs-remain-uncollected-in-oyo": [
    "2026-12-02T16:30:36.122230+00:00"
+  ],
+  "gas-explosion-injures-two-damages-residential-building-in-bayelsa": [
+   "2026-12-02T16:41:06.500328+00:00"
   ]
  },
  "days": {
@@ -3885,9 +3888,9 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 132
+  "2026-12-02": 133
  },
- "last_ts": "2026-12-02T16:30:36.122230+00:00",
+ "last_ts": "2026-12-02T16:41:06.500328+00:00",
  "nogood": 0,
  "img_hashes": [
   "80bb8eac91a1dedf9dcf3c187724ea5d",
