@@ -427,6 +427,16 @@ function sanitizeHtml(html) {
 
 // Falls back to a short "read more" call-to-action if no body was captured.
 
+
+function scrubBannedAttribution(html) {
+  let out = String(html || '');
+  out = out.replace(/<a\s+[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (m, href, text) => {
+    return isBannedExternalUrl(href) ? text : m;
+  });
+  out = out.replace(/\bLegit\.ng\b/gi, 'Mindnewsng');
+  out = out.replace(/\bLegitng\b/gi, 'Mindnewsng');
+  return out;
+}
 function articleBody(article) {
 
   const raw = article.content || article.body || '';
@@ -437,9 +447,11 @@ function articleBody(article) {
 
   if (!hasRealBody) {
 
-    const sourceUrl = article.url && article.url !== '#' ? article.url : null;
+    const banned = isBannedSourceName(article.source) || isBannedExternalUrl(article.url);
+    const sourceUrl = (!banned && article.url && article.url !== '#') ? article.url : null;
+    const sourceName = banned ? SITE.name : (article.source || 'the original source');
 
-    return `<p><em>This summary was compiled from <strong>${esc(article.source || 'the original source')}</strong>. ${sourceUrl ? `Read the full story <a href="${esc(sourceUrl)}" target="_blank" rel="noopener nofollow">here</a> for complete coverage.` : ''}</em></p>`;
+    return `<p><em>This summary was compiled from <strong>${esc(sourceName)}</strong>. ${sourceUrl ? `Read the full story <a href="${esc(sourceUrl)}" target="_blank" rel="noopener nofollow">here</a> for complete coverage.` : ''}</em></p>`;
 
   }
 
@@ -463,6 +475,7 @@ function articleBody(article) {
 
   }
 
+  body = scrubBannedAttribution(body);
   return body;
 
 }
@@ -606,7 +619,7 @@ function newsArticleSchema(article, cat) {
 
     publisher: { '@id': `${SITE.url}/#org` },
 
-    sourceOrganization: { '@type': 'Organization', name: article.source },
+    sourceOrganization: { '@type': 'Organization', name: (isBannedSourceName(article.source) ? SITE.name : (article.source || SITE.name)) },
 
   };
 
@@ -682,15 +695,24 @@ function sortNewest(articles) {
 
 // Normalize messy feed bylines into clean journalist names (mirrors fetch-rss).
 
-// Byline policy: feed-fetched stories credit their original source; our own articles use the Mindnewsng byline.
+// Byline policy: our own articles use the Mindnewsng byline.
+// Never attribute or link to banned external sources (Legit.ng).
+const BANNED_SOURCE_RE = /legit\.ng|legitng/i;
+function isBannedSourceName(name) {
+  return BANNED_SOURCE_RE.test(String(name || ''));
+}
+function isBannedExternalUrl(url) {
+  try { return BANNED_SOURCE_RE.test(new URL(String(url || '')).hostname); }
+  catch { return BANNED_SOURCE_RE.test(String(url || '')); }
+}
 
 function cleanAuthorName(article) {
 
-  if (article && article.manual) return 'Mindnewsng';
+  if (article && article.manual) return 'Mindnewsng Desk';
 
   const src = String((article && (article.source || article.author)) || '').trim();
 
-  if (!src || /google news/i.test(src)) return 'Mindnewsng Desk';
+  if (!src || /google news/i.test(src) || isBannedSourceName(src)) return 'Mindnewsng Desk';
 
   return src;
 
@@ -2146,7 +2168,7 @@ function buildArticlePage(article, allArticles) {
 
                     <span class="meta-author">By <a href="../authors/${slugify(cleanAuthorName(article))}.html" class="author-link">${esc(cleanAuthorName(article))}</a></span>
 
-                    <span class="meta-source">${esc(article.source)}</span>
+                    ${(!isBannedSourceName(article.source) && article.source) ? `<span class="meta-source">${esc(article.source)}</span>` : ''}
 
                     <span class="meta-date">${formatDate(article.date)}</span>
 
