@@ -4022,6 +4022,9 @@
   ],
   "n70-000-transport-intervention-nlc-gives-fg-friday-deadline-over-workers-entitle": [
    "2026-12-02T21:37:02.438274+00:00"
+  ],
+  "video-funaab-students-protest-persistent-power-outage": [
+   "2026-12-02T22:18:19.756308+00:00"
   ]
  },
  "days": {
@@ -4041,12 +4044,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 184
+  "2026-12-02": 185
  },
- "last_ts": "2026-12-02T21:37:02.438274+00:00",
+ "last_ts": "2026-12-02T22:18:19.756308+00:00",
  "nogood": 1,
  "img_hashes": [
-  "334a21633fed9a998f02e9edad7319b0",
   "69b4302b536a25c0413ecdf5a751120b",
   "111985f49bcf3c902f3e83f7f56aece1",
   "3d91998cb39c3c50bf37c0ed2e424292",
@@ -4105,6 +4107,7 @@
   "bd4c44c4c3dcafcc08110fffe3c80f7e",
   "84d07ffb9b0d904529810dc049b86aa8",
   "b2ae798bff0c493ad1e705e45a18d987",
-  "b8c2226b0e1df9fbc43fd89487579f88"
+  "b8c2226b0e1df9fbc43fd89487579f88",
+  "8b0484d1f117c74f340c843a98323ba0"
  ]
 }
