@@ -3473,6 +3473,9 @@
   ],
   "epl-arteta-wants-five-yellow-cards-before-managers-face-touchline-bans": [
    "2026-12-02T05:00:28.990348+00:00"
+  ],
+  "iselu-chiefs-beg-gov-abiodun-to-lift-eselu-s-suspension": [
+   "2026-12-02T05:00:28.990348+00:00"
   ]
  },
  "days": {
@@ -3492,12 +3495,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "last_ts": "2026-12-02T05:00:28.990348+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e3d49827021f9f7d2291d3e5aa948c62",
   "ed1d146b6bfb8aa66ad7011541a28b86",
   "c432d1cda31900a69efb14d400541f6e",
   "41dee7c2c4dec7ef8944908dd50816af",
@@ -3556,6 +3558,7 @@
   "d1014e90996beb6b034aec265ae23eb8",
   "7728e8bd1d66dbdc8514465ef1cc3e44",
   "80bb8eac91a1dedf9dcf3c187724ea5d",
-  "9d15bf3d2a1c3ffaf30f37044ebe5303"
+  "9d15bf3d2a1c3ffaf30f37044ebe5303",
+  "7783a949079a16e8c5850c21d5997816"
  ]
 }
