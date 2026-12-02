@@ -4025,6 +4025,9 @@
   ],
   "video-funaab-students-protest-persistent-power-outage": [
    "2026-12-02T22:18:19.756308+00:00"
+  ],
+  "2027-pbat-elders-challenge-atiku-others-on-subsidy-return": [
+   "2026-12-02T22:18:19.756308+00:00"
   ]
  },
  "days": {
@@ -4044,12 +4047,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 185
+  "2026-12-02": 186
  },
  "last_ts": "2026-12-02T22:18:19.756308+00:00",
  "nogood": 1,
  "img_hashes": [
-  "69b4302b536a25c0413ecdf5a751120b",
   "111985f49bcf3c902f3e83f7f56aece1",
   "3d91998cb39c3c50bf37c0ed2e424292",
   "ad101ffa941d9e8a6e6f99298c1c87d4",
@@ -4108,6 +4110,7 @@
   "84d07ffb9b0d904529810dc049b86aa8",
   "b2ae798bff0c493ad1e705e45a18d987",
   "b8c2226b0e1df9fbc43fd89487579f88",
-  "8b0484d1f117c74f340c843a98323ba0"
+  "8b0484d1f117c74f340c843a98323ba0",
+  "aab12dd585e27f58b4b3f7331d9524a8"
  ]
 }
