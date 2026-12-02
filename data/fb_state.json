@@ -3674,6 +3674,9 @@
   ],
   "2027-election-uba-sani-removed-my-campaign-advert-in-kaduna-adewole": [
    "2026-12-02T10:50:47.735325+00:00"
+  ],
+  "what-happens-if-a-crypto-custody-provider-goes-out-of-business": [
+   "2026-12-02T11:01:15.057069+00:00"
   ]
  },
  "days": {
@@ -3693,9 +3696,9 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 68
+  "2026-12-02": 69
  },
- "last_ts": "2026-12-02T10:50:47.735325+00:00",
+ "last_ts": "2026-12-02T11:01:15.057069+00:00",
  "nogood": 0,
  "img_hashes": [
   "165407f25a55d1933424b9be2cbf8973",
