@@ -926,7 +926,7 @@ function footer() {
 
         <div class="footer-bottom"><div class="container">
 
-            <p>&copy; ${new Date().getFullYear()} Mindnewsng. All rights reserved.</p>
+            <p>&copy; ${new Date().getFullYear()} MINDNEWSNG MEDIA. All rights reserved. &middot; Lagos State, Nigeria</p>
 
         </div></div>
 
@@ -2710,6 +2710,8 @@ function buildStaticPages() {
 
         <p>Mindnewsng (mindnewsng.com) is a Nigerian digital newspaper delivering breaking news, politics, business, sports, entertainment, jobs and education, technology, health and world news to Nigerian readers at home and in the diaspora.</p>
 
+        <p><strong>Published by:</strong> MINDNEWSNG MEDIA, Lagos State, Nigeria.</p>
+
         <p>We publish fast, verified summaries of the day's most important stories, drawing on trusted national and international news wires, and we always credit the originating outlet. Where we report allegations or unverified claims, we say so clearly and link to the full source.</p>
 
         <h2>Our Mission</h2>
@@ -2795,6 +2797,8 @@ function buildStaticPages() {
         <h1>Contact Us</h1>
 
         <p>We read every message. Reach out on any of the topics below and we will respond within 24 hours (usually much sooner).</p>
+
+        <p><strong>Publisher:</strong> MINDNEWSNG MEDIA<br><strong>Location:</strong> Lagos State, Nigeria</p>
 
         <h2>General &amp; Story Tips</h2>
 
@@ -3086,7 +3090,7 @@ function buildStaticPages() {
 
         <h1>Editorial Policy</h1>
 
-        <p>Mindnewsng is committed to truthful, fair and independent journalism in service of the Nigerian public. Our editorial standards are simple and non-negotiable.</p>
+        <p>Mindnewsng is published by <strong>MINDNEWSNG MEDIA</strong>, based in Lagos State, Nigeria. We are committed to truthful, fair and independent journalism in service of the Nigerian public. Our editorial standards are simple and non-negotiable.</p>
 
         <h2>Accuracy and Verification</h2>
 
