@@ -32,7 +32,7 @@ const SITE = {
 
   url: 'https://mindnewsng.com',
 
-  adsense: '',
+  adsense: 'ca-pub-7585642142236720',
 
   // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX).
 
