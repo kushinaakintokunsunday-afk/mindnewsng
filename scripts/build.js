@@ -514,7 +514,7 @@ function cleanDescription(text) {
   return cleaned.length >= 40 ? cleaned : '';
 }
 
-function seoTags({ title, description, path, image, type = 'website' }) {
+function seoTags({ title, description, path, image, type = 'website', robots = 'index, follow, max-image-preview:large' }) {
 
   const url = absUrl(path);
 
@@ -524,7 +524,7 @@ function seoTags({ title, description, path, image, type = 'website' }) {
 
     <meta name="description" content="${esc(description)}">
 
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="robots" content="${robots}">
 
     <link rel="canonical" href="${url}">
 
@@ -2074,6 +2074,10 @@ function buildArticlePage(article, allArticles) {
 
     .slice(0, 8);
 
+  const bodyText = String(article.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const isThinContent = !article.manual && bodyText.split(/\s+/).filter(Boolean).length < 120;
+  const robotsMeta = isThinContent ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+
 
 
   const breadcrumbs = [
@@ -2111,6 +2115,8 @@ function buildArticlePage(article, allArticles) {
       type: 'article',
 
       image: isSafeImageUrl(article.image) ? articleImage(article, 1200, 630) : undefined,
+
+      robots: robotsMeta,
 
     })}
 
