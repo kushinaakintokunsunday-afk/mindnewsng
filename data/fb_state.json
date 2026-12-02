@@ -3912,7 +3912,7 @@
   "2026-12-02": 140
  },
  "last_ts": "2026-12-02T17:12:49.688478+00:00",
- "nogood": 0,
+ "nogood": 1,
  "img_hashes": [
   "80bb8eac91a1dedf9dcf3c187724ea5d",
   "9d15bf3d2a1c3ffaf30f37044ebe5303",
