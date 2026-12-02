@@ -3590,6 +3590,9 @@
   ],
   "tinubu-congratulates-first-nigerian-winner-of-henry-dunant-field-prize": [
    "2026-12-02T08:21:49.846339+00:00"
+  ],
+  "2027-opposition-can-defeat-tinubu-without-consensus-candidate-utomi": [
+   "2026-12-02T08:32:25.284807+00:00"
   ]
  },
  "days": {
@@ -3609,12 +3612,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 40
+  "2026-12-02": 41
  },
- "last_ts": "2026-12-02T08:21:49.846339+00:00",
+ "last_ts": "2026-12-02T08:32:25.284807+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d8b9e3a0603d3cb76acf2e6fc5b2f72d",
   "39725483acf69daaef00711153139353",
   "82662ea309d9ed200c93c0a5a14f3a03",
   "d0201377bb643c8652ed9ffe8221363f",
@@ -3673,6 +3675,7 @@
   "987518017e591b3c37ec448a94242624",
   "a2e7e0b60a1d9ceb78944f9e6c2d73f2",
   "002edd7184febfdfd98bb48c21588a84",
-  "7ec068303f789f75f133a5773283982b"
+  "7ec068303f789f75f133a5773283982b",
+  "01ddab9f76a30d912b3675661d9d09c8"
  ]
 }
