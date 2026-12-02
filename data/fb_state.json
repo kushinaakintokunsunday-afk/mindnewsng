@@ -3719,6 +3719,9 @@
   ],
   "tanzania-sentences-father-ex-priest-to-death-for-albino-girl-s-murder": [
    "2026-12-02T12:15:00.585332+00:00"
+  ],
+  "igp-orders-withdrawal-of-police-officers-from-illegal-roadblocks": [
+   "2026-12-02T12:15:00.585332+00:00"
   ]
  },
  "days": {
@@ -3738,12 +3741,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 83
+  "2026-12-02": 84
  },
  "last_ts": "2026-12-02T12:15:00.585332+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ec8d0d58a4d6590f5ca758ca675f46c7",
   "e58f42b2ca7275fd09319fb13ff41768",
   "bcbac56f1db913034f4656b2dc7599c2",
   "93c8b506d8206c30eaaaacd7418f45d3",
@@ -3802,6 +3804,7 @@
   "9bc291ab2198b15e6d6388b3e2511d05",
   "a84aa0b3bae1c6c69c669609bafb9416",
   "e9841755021ada25caaa3b4c03e147eb",
-  "6d33e03246a250c345a1644df66a9290"
+  "6d33e03246a250c345a1644df66a9290",
+  "ebb33316703f545ea1d791fc6435b91b"
  ]
 }
