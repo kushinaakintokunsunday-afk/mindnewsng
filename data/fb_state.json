@@ -3500,6 +3500,9 @@
   ],
   "lagos-to-sanction-shops-for-non-display-of-prices-sale-of-counterfeit-goods": [
    "2026-12-02T05:42:49.863747+00:00"
+  ],
+  "bandits-kill-over-50-in-coordinated-attacks-in-niger-state-report": [
+   "2026-12-02T05:53:21.399877+00:00"
   ]
  },
  "days": {
@@ -3519,12 +3522,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 10
+  "2026-12-02": 11
  },
- "last_ts": "2026-12-02T05:42:49.863747+00:00",
+ "last_ts": "2026-12-02T05:53:21.399877+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c432d1cda31900a69efb14d400541f6e",
   "41dee7c2c4dec7ef8944908dd50816af",
   "a1ec2696d2d992fd37b807be99df34ae",
   "4fc852b93842f0f327264417f0223ebe",
@@ -3583,6 +3585,7 @@
   "80bb8eac91a1dedf9dcf3c187724ea5d",
   "9d15bf3d2a1c3ffaf30f37044ebe5303",
   "7783a949079a16e8c5850c21d5997816",
-  "9bcfa0283d0e1e54c9ea2e86875a592a"
+  "9bcfa0283d0e1e54c9ea2e86875a592a",
+  "cfbbd58f2dde8788fa9410fbc0dae966"
  ]
 }
