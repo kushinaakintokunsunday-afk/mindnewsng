@@ -3704,6 +3704,9 @@
   ],
   "top-10-countries-with-the-lowest-quality-of-life-in-2026": [
    "2026-12-02T11:43:22.490152+00:00"
+  ],
+  "niger-52-killed-as-bandits-attack-communities-for-two-days": [
+   "2026-12-02T11:53:52.754946+00:00"
   ]
  },
  "days": {
@@ -3723,12 +3726,11 @@
   "2026-11-29": 90,
   "2026-11-30": 60,
   "2026-12-01": 164,
-  "2026-12-02": 78
+  "2026-12-02": 79
  },
- "last_ts": "2026-12-02T11:43:22.490152+00:00",
+ "last_ts": "2026-12-02T11:53:52.754946+00:00",
  "nogood": 0,
  "img_hashes": [
-  "db7bf7a9fd62c4dd2b9eb823d639db60",
   "5fa52db583de881458584e9385e5eeee",
   "ec8d0d58a4d6590f5ca758ca675f46c7",
   "e58f42b2ca7275fd09319fb13ff41768",
@@ -3787,6 +3789,7 @@
   "a1eda7a9929bc9e29841ec8a7750f9d3",
   "ae353c7d310a3cfdb3a6d63a131800c6",
   "9bc291ab2198b15e6d6388b3e2511d05",
-  "a84aa0b3bae1c6c69c669609bafb9416"
+  "a84aa0b3bae1c6c69c669609bafb9416",
+  "e9841755021ada25caaa3b4c03e147eb"
  ]
 }
