@@ -149254,5 +149254,19 @@
     "source": "",
     "image": "/images/nuj-soyombo-ojukwu-card.svg",
     "slug": "nuj-demands-release-of-journalists-soyombo-ojukwu"
+  },
+  {
+    "id": "dec4-2026-breaking-news",
+    "title": "December 4 2026: Site updates and automation status",
+    "description": "Automation update and site changes",
+    "content": "Automation now runs 24/7 10-min posting. Branded image cards added. New article entry.",
+    "url": "",
+    "date": "2026-12-04",
+    "category": "Automation",
+    "subcategory": "",
+    "author": "Mindnewsng Desk",
+    "source": "",
+    "image": "/images/article-dec4-2026-card.svg",
+    "slug": "dec4-2026-breaking-news"
   }
 ]
