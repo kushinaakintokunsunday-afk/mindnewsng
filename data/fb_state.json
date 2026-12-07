@@ -4262,6 +4262,9 @@
   ],
   "grief-as-tanzania-s-agape-gospel-band-crew-die-in-tragic-road-crash": [
    "2026-12-07T23:11:52.858862+00:00"
+  ],
+  "court-turns-down-sowore-s-request-to-summon-inec-chairman-over-tinubu-s-credenti": [
+   "2026-12-07T23:21:52.859011+00:00"
   ]
  },
  "days": {
@@ -4282,12 +4285,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 74
+  "2026-12-07": 75
  },
- "last_ts": "2026-12-07T23:11:52.858862+00:00",
+ "last_ts": "2026-12-07T23:21:52.859011+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2cc8982a7ad271d9500b605b46a78e1c",
   "ffa64ec9fcf5d461ff48684e4a4918a8",
   "7e9082cad27223261b4119ec489691b2",
   "de4f24f7a4690ce050f1323bbb6e7a04",
@@ -4346,6 +4348,7 @@
   "69e127317b4bb26cbdcde82b16b0dadd",
   "bf31ad0a5e56cc8d71766f27e69bdd11",
   "37e48398667c100cb1c47eabd3e11e50",
-  "093836d5fe475878c0fdc2311aa41ff0"
+  "093836d5fe475878c0fdc2311aa41ff0",
+  "f74c92af96959809a3b2c11f4364c7ae"
  ]
 }
