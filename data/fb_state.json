@@ -4190,6 +4190,9 @@
   ],
   "unical-vows-crackdown-on-illegal-charges-forced-book-sales": [
    "2026-12-07T16:37:02.489800+00:00"
+  ],
+  "plateau-attacks-igp-deploys-four-police-units-to-barkin-ladi": [
+   "2026-12-07T16:47:02.489970+00:00"
   ]
  },
  "days": {
@@ -4210,12 +4213,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 50
+  "2026-12-07": 51
  },
- "last_ts": "2026-12-07T16:37:02.489800+00:00",
+ "last_ts": "2026-12-07T16:47:02.489970+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7ef3679f329383f0ef97d0fd8a99b0d2",
   "a1eda7a9929bc9e29841ec8a7750f9d3",
   "ae353c7d310a3cfdb3a6d63a131800c6",
   "9bc291ab2198b15e6d6388b3e2511d05",
@@ -4274,6 +4276,7 @@
   "774d3a569dcd2d99818ab7c53577667c",
   "6ba5b910182a8bb035a81cfd2ac52dbd",
   "e3ec607a73ba92b65dac500ef52d283d",
-  "7b8451652329e72ec4795569351ccc5d"
+  "7b8451652329e72ec4795569351ccc5d",
+  "1eb4f3276f7646626166d5d7791acf73"
  ]
 }
