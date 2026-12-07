@@ -4244,6 +4244,9 @@
   ],
   "video-alaafin-calls-apm-s-adekanmbi-incoming-governor-during-palace-visit": [
    "2026-12-07T22:11:52.857905+00:00"
+  ],
+  "jeff-bezos-backed-consortium-gets-regulatory-approval-for-2-billion-liverpool-in": [
+   "2026-12-07T22:21:52.858060+00:00"
   ]
  },
  "days": {
@@ -4264,12 +4267,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 68
+  "2026-12-07": 69
  },
- "last_ts": "2026-12-07T22:11:52.857905+00:00",
+ "last_ts": "2026-12-07T22:21:52.858060+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a65f8247efdeff6b51fc033dc6743f72",
   "86f33318ef5705fd0cd7b7854828640d",
   "eb683603b11a648779447417460c55ef",
   "ff5448b48e450c261ff58e4ee8485e03",
@@ -4328,6 +4330,7 @@
   "d380941770e86a7e43950f64e194e99c",
   "3f6d3276a3964b957e317a3aae026614",
   "824f322ef21b9c0e64f5e28796bab2b1",
-  "dbf749cac8dbdc20b71fc061d4f61d29"
+  "dbf749cac8dbdc20b71fc061d4f61d29",
+  "dc44c02147b5cdebff21b7e9decab1b4"
  ]
 }
