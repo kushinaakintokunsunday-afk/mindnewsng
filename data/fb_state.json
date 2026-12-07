@@ -4202,6 +4202,9 @@
   ],
   "ending-the-refining-paradox-how-nnpc-ltd-is-reviving-warri-and-port-harcourt-thr": [
    "2026-12-07T17:17:02.490538+00:00"
+  ],
+  "nobody-should-kill-anybody-because-of-election-ebonyi-gov": [
+   "2026-12-07T17:27:02.490719+00:00"
   ]
  },
  "days": {
@@ -4222,12 +4225,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 54
+  "2026-12-07": 55
  },
- "last_ts": "2026-12-07T17:17:02.490538+00:00",
+ "last_ts": "2026-12-07T17:27:02.490719+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a84aa0b3bae1c6c69c669609bafb9416",
   "e9841755021ada25caaa3b4c03e147eb",
   "6d33e03246a250c345a1644df66a9290",
   "ebb33316703f545ea1d791fc6435b91b",
@@ -4286,6 +4288,7 @@
   "1eb4f3276f7646626166d5d7791acf73",
   "15eeb88b103feeba1fdf1429aa27d23b",
   "6afdf120077a72eadda8decd9fc97918",
-  "631a78064a7787360280ade97102291e"
+  "631a78064a7787360280ade97102291e",
+  "e5e4195bda54c537ff9e8dc181f0eede"
  ]
 }
