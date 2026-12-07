@@ -4184,6 +4184,9 @@
   ],
   "ex-super-eagles-star-taribo-west-reveals-current-finacial-struggles-hijack-of-pe": [
    "2026-12-07T16:17:02.489433+00:00"
+  ],
+  "uba-sani-presents-2027-budget-of-consolidation-inclusion-and-sustainability": [
+   "2026-12-07T16:27:02.489645+00:00"
   ]
  },
  "days": {
@@ -4204,12 +4207,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 48
+  "2026-12-07": 49
  },
- "last_ts": "2026-12-07T16:17:02.489433+00:00",
+ "last_ts": "2026-12-07T16:27:02.489645+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e21e799cb51abc1a8ce6456e4b51c873",
   "2ab368235255f3e6b3e226d7c4d907d0",
   "7ef3679f329383f0ef97d0fd8a99b0d2",
   "a1eda7a9929bc9e29841ec8a7750f9d3",
@@ -4268,6 +4270,7 @@
   "2006cf1c118f895103b49e53b8633f7f",
   "5b3bedc6659bebf6b28ae31639ab0bb7",
   "774d3a569dcd2d99818ab7c53577667c",
-  "6ba5b910182a8bb035a81cfd2ac52dbd"
+  "6ba5b910182a8bb035a81cfd2ac52dbd",
+  "e3ec607a73ba92b65dac500ef52d283d"
  ]
 }
