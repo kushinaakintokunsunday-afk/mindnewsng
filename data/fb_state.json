@@ -4229,6 +4229,9 @@
   ],
   "2027-i-ll-seek-review-of-pia-nddc-act-if-re-elected-federal-lawmaker": [
    "2026-12-07T18:47:02.492127+00:00"
+  ],
+  "plateau-killings-army-deploy-2-additional-battalion-equipment": [
+   "2026-12-07T18:57:02.492297+00:00"
   ]
  },
  "days": {
@@ -4249,12 +4252,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 63
+  "2026-12-07": 64
  },
- "last_ts": "2026-12-07T18:47:02.492127+00:00",
+ "last_ts": "2026-12-07T18:57:02.492297+00:00",
  "nogood": 0,
  "img_hashes": [
-  "08efb48cd0f743f06f7991e927a55958",
   "2d0622de431d1905e84972f246cd0a1d",
   "6c61cc0faf571ce9fbd3b4e10d8906b6",
   "25fcd4dd395f1c3161ffb1a2c277c207",
@@ -4313,6 +4315,7 @@
   "23e64180f6dcc3188b137e41f2d8da99",
   "e0f2d59cb1b0eaa58d19ef40f311e3fe",
   "eb8da44e25d13a354a6ab25a468dcec7",
-  "9a262679b37e71e414f1f0b3abb47636"
+  "9a262679b37e71e414f1f0b3abb47636",
+  "5f1c6f8322fd11bbe29ac21df0c92556"
  ]
 }
