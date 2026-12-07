@@ -257,6 +257,67 @@ def load_image(url):
         return r.read()
 
 
+def is_usable_image_url(url):
+    """True for a plausible real story-photo URL (never a logo/banner/placeholder)."""
+    if not url or not url.startswith("http"):
+        return False
+    low = url.lower()
+    if any(x in low for x in ("youtube.com", "youtu.be", "placehold.co")):
+        return False
+    if re.search(r"/(logo|banner|avatar|icon|sprite|share)[/\-_.]", low):
+        return False
+    return True
+
+
+def fetch_page_og_image(url):
+    """Real story photo declared by the source article page (og:image).
+
+    Many feed items arrive with no image in articles.json, but the source page
+    itself has one. We take ONLY og:image/twitter:image -- never the first
+    <img> on the page, which is usually an ad banner or the site logo.
+    """
+    if not is_usable_image_url(url) or "news.google.com" in url:
+        return ""
+    try:
+        req = urllib.request.Request(
+            url, headers={"User-Agent": "Mozilla/5.0", "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            html = r.read(400000).decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"og fetch fail ({e}): {url[:80]}")
+        return ""
+    pats = [
+        r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image',
+        r'<meta[^>]+property=["\']og:image:url["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)',
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image',
+    ]
+    for p in pats:
+        m = re.search(p, html, re.I)
+        if m:
+            u = urllib.parse.urljoin(url, m.group(1).replace("&amp;", "&").strip())
+            if is_usable_image_url(u):
+                return u
+    return ""
+
+
+def load_local_image(src):
+    """Load a repo-local raster image (e.g. /images/foo.jpg). SVG cards are
+    skipped here: Facebook photo uploads need a raster, so those fall through
+    to the real-photo / headline-card path instead."""
+    if not src.startswith("/") or src.lower().endswith(".svg"):
+        return None
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    p = os.path.join(root, src.lstrip("/"))
+    try:
+        with open(p, "rb") as f:
+            data = f.read()
+        return data if len(data) > 5000 else None
+    except Exception:
+        return None
+
+
 def stamp_badge(img_bytes):
     """Stamp the MINDNEWSNG.COM badge onto the real image."""
     from PIL import Image, ImageDraw, ImageFont
@@ -598,11 +659,12 @@ def main():
         slug = a.get("slug") or aid
         url = (f"https://mindnewsng.com/articles/{slug}.html" if slug
                else a.get("url", ""))
-        # image: story photo if it is real and not repeated; otherwise a
-        # branded headline card with the story text on it
+        # image: real story photo first (article image, repo raster, or the
+        # source page's og:image); branded headline card only as last resort
         img_bytes = None
+        img_kind = "headline card"
         src = a.get("image") or ""
-        if src.startswith("http"):
+        if src.startswith("http") and is_usable_image_url(src):
             for attempt in range(2):
                 try:
                     raw = load_image(src)
@@ -610,15 +672,39 @@ def main():
                         print(f"image repeats a recent photo -> headline card: {aid}")
                         break
                     img_bytes = stamp_badge(raw)
+                    img_kind = "real+badge"
                     break
                 except Exception as e:
                     print(f"image load fail ({e}), retrying...")
                     time.sleep(3)
         if img_bytes is None:
+            raw = load_local_image(src)
+            if raw is not None:
+                try:
+                    if not recent_image_seen(state, raw):
+                        img_bytes = stamp_badge(raw)
+                        img_kind = "local real+badge"
+                        print(f"image: local story photo for {aid}")
+                except Exception as e:
+                    print(f"local image fail ({e}): {aid}")
+        if img_bytes is None:
+            og = fetch_page_og_image(a.get("url") or "")
+            if og:
+                try:
+                    raw = load_image(og)
+                    if recent_image_seen(state, raw):
+                        print(f"og image repeats a recent photo -> headline card: {aid}")
+                    else:
+                        img_bytes = stamp_badge(raw)
+                        img_kind = "og real+badge"
+                        print(f"image: real og photo for {aid}")
+                except Exception as e:
+                    print(f"og image load fail ({e}): {aid}")
+        if img_bytes is None:
             img_bytes = fallback_card(title, normalize_category(a) or "")
             print(f"image: headline card for {aid}")
         if dry:
-            print(f"--- DRY RUN: {aid}\nIMAGE: {'real+badge' if a.get('image') else 'card fallback'} ({len(img_bytes)//1024}KB)\n{msg}\n\n\U0001F449 Full story here: {url}\n")
+            print(f"--- DRY RUN: {aid}\nIMAGE: {img_kind} ({len(img_bytes)//1024}KB)\n{msg}\n\n\U0001F449 Full story here: {url}\n")
             n += 1
             continue
         try:

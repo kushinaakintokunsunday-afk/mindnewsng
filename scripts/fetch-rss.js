@@ -111,6 +111,9 @@ function isImageUrl(url) {
 
   if (/youtube\.com|youtu\.be|youtube-nocookie\.com/i.test(url)) return false;
 
+  // Never use a publisher logo / ad banner / avatar / placeholder as the story photo
+  if (/placehold\.co|\/(logo|banner|avatar|icon|sprite|share)[\/\-_.]/i.test(url)) return false;
+
   return /\.(jpe?g|png|webp|gif|avif|svg|bmp)(\?|#|$)/i.test(url) === false
 
     ? /^https?:\/\/.+/i.test(url) && !/\.(php|asp|x[a]?ml|json|html)(\?|#|$)/i.test(url)
@@ -174,6 +177,119 @@ function extractImage(xml) {
   }
 
   return null;
+
+}
+
+
+
+// Many feeds (Blueprint, The Sun, Al Jazeera video items...) carry no image in the
+// RSS item at all, but the article page itself declares a real og:image. Fetch that
+// page and take ONLY og:image / twitter:image (never the first <img>, which is
+// often a banner ad or the site logo).
+function extractOgImage(html, baseUrl) {
+
+  const pats = [
+
+    /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)/i,
+
+    /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image/i,
+
+    /<meta[^>]+property=["']og:image:url["'][^>]+content=["']([^"']+)/i,
+
+    /<meta[^>]+name=["']twitter:image["'][^>]+content=["']([^"']+)/i,
+
+    /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image/i,
+
+  ];
+
+  for (const re of pats) {
+
+    const m = html.match(re);
+
+    if (m) {
+
+      const u = unescapeUrl(m[1].trim());
+
+      if (isImageUrl(u)) {
+
+        try { return new URL(u, baseUrl).href; } catch { return u; }
+
+      }
+
+    }
+
+  }
+
+  return null;
+
+}
+
+
+async function fetchOgImage(articleUrl) {
+
+  try {
+
+    const res = await fetch(articleUrl, {
+
+      signal: AbortSignal.timeout(12000),
+
+      redirect: 'follow',
+
+      headers: {
+
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+
+        'Accept': 'text/html,application/xhtml+xml',
+
+      },
+
+    });
+
+    if (!res.ok) return null;
+
+    return extractOgImage(await res.text(), articleUrl);
+
+  } catch {
+
+    return null;
+
+  }
+
+}
+
+
+// Fill missing images for freshly fetched items from their own article pages.
+async function enrichMissingImages(articles) {
+
+  const candidates = articles.filter(a => a && !a.image && a.url && /^https?:\/\//i.test(a.url)
+
+    && a.source !== 'Legit.ng' && !/news\.google\.com/i.test(a.url));
+
+  if (!candidates.length) return;
+
+  console.log(`\nEnriching ${candidates.length} missing image(s) from article og:image...`);
+
+  let next = 0, filled = 0;
+
+  async function worker() {
+
+    while (true) {
+
+      const idx = next++;
+
+      if (idx >= candidates.length) return;
+
+      const img = await fetchOgImage(candidates[idx].url);
+
+      if (img) { candidates[idx].image = img; filled++; }
+
+    }
+
+  }
+
+  await Promise.all(Array.from({ length: Math.min(6, candidates.length) }, worker));
+
+  console.log(`  og:image filled ${filled}/${candidates.length}`);
 
 }
 
@@ -354,7 +470,7 @@ function parseRSS(xml, feedMeta) {
 
     const category = (block.match(/<category[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/category>/i) || [])[1] || '';
 
-    const image = extractImage(block) || extractImage(description);
+    let image = extractImage(block) || extractImage(description);
 
     // Owner preference: never use a third-party source logo as the post image;
     // for Legit.ng stories we fall back to the Mindnewsng branded card instead.
@@ -644,6 +760,10 @@ async function main() {
   }
 
 
+  // Feeds whose RSS carries no image: pull the real og:image from each article page
+  await enrichMissingImages(allArticles);
+
+
 
   // Load seed articles as fallback/supplement
 
@@ -733,7 +853,7 @@ async function prunefDeadImages(articles) {
 
   // Never prune manual/original posts, and skip trusted domains that often block bot checks.
 
-  const trusted = /vanguardngr\.com|punchng\.com|guardian\.ng|channelstv\.com|premiumtimesng\.com|bbc\.co\.uk|bbci\.co\.uk|aljazeera\.com|france24\.com|unsplash\.com|wikimedia\.org|wp\.com|cloudfront\.net/i;
+  const trusted = /vanguardngr\.com|punchng\.com|guardian\.ng|channelstv\.com|premiumtimesng\.com|bbc\.co\.uk|bbci\.co\.uk|aljazeera\.com|france24\.com|unsplash\.com|wikimedia\.org|wp\.com|cloudfront\.net|blueprint\.ng|thesun\.ng|verynigerian\.com|gambiaj\.com/i;
 
   const candidates = articles.filter(a => a && !(a.manual === true || a.source === 'Mindnewsng') && a.image && /^https?:/i.test(a.image) && !trusted.test(a.image));
 
