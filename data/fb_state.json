@@ -4223,6 +4223,9 @@
   ],
   "osun-housewife-accomplice-to-die-by-hanging-for-killing-husband": [
    "2026-12-07T18:27:02.491785+00:00"
+  ],
+  "ogun-records-913-gender-based-violence-child-protection-cases-in-11-months": [
+   "2026-12-07T18:37:02.491984+00:00"
   ]
  },
  "days": {
@@ -4243,12 +4246,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 61
+  "2026-12-07": 62
  },
- "last_ts": "2026-12-07T18:27:02.491785+00:00",
+ "last_ts": "2026-12-07T18:37:02.491984+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe3bf1be15571591a0442f99e5494cf7",
   "19de8546186f1a3638891c7b7e6bf5c9",
   "08efb48cd0f743f06f7991e927a55958",
   "2d0622de431d1905e84972f246cd0a1d",
@@ -4307,6 +4309,7 @@
   "e5e4195bda54c537ff9e8dc181f0eede",
   "7f933274dda82f986f08881bd9325842",
   "23e64180f6dcc3188b137e41f2d8da99",
-  "e0f2d59cb1b0eaa58d19ef40f311e3fe"
+  "e0f2d59cb1b0eaa58d19ef40f311e3fe",
+  "eb8da44e25d13a354a6ab25a468dcec7"
  ]
 }
