@@ -33,8 +33,8 @@ PAGE_ID = os.environ.get("FB_PAGE_ID", "")
 TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 API = "https://graph.facebook.com/v23.0"
 MAX_PER_DAY = 10 ** 9  # NO DAILY CAP - posting continues at MIN_SPACING_MIN (day) / NIGHT_SPACING_MIN (night)
-MIN_SPACING_MIN = 10  # user-set: interval between posts (normal / morning-evening)
-NIGHT_SPACING_MIN = 40  # user-set: interval between posts at night (after 21:00 UTC)
+MIN_SPACING_MIN = 10  # user-set: one post every 10 minutes, around the clock
+NIGHT_SPACING_MIN = 10  # no night slowdown: same 10-minute cadence 24/7
 # Owner directive: never post unrelated stock photos. When the story has no real
 # image we build a branded headline card (text written on the image) instead.
 MAX_AGE_H = 72  # never post articles older than this many hours
@@ -99,11 +99,13 @@ def gh_get_raw(path):
         out = subprocess.run(
             ["gh", "api", f"repos/{REPO}/contents/{path}?ref={BRANCH}",
              "-H", "Accept: application/vnd.github.raw"],
-            capture_output=True, text=True, timeout=180)
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+            timeout=180)
     except subprocess.TimeoutExpired:
         print(f"gh_get_raw timeout: {path}")
         return None
     if out.returncode != 0 or not out.stdout:
+        print(f"gh_get_raw failed for {path} rc={out.returncode} err={(out.stderr or '')[:200]}")
         return None
     return out.stdout
 
@@ -142,6 +144,18 @@ def gh_put_raw(path, content_bytes, message):
 
 
 def fetch_articles():
+    # data/articles.json is ~44 MB. Pulling it through the GitHub Contents API
+    # from inside Actions is slow and was silently returning empty (so the bot
+    # posted nothing for days). The workflow already checks the repo out, so
+    # read the file straight from disk and only fall back to the API.
+    local = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "data", "articles.json")
+    if os.path.exists(local):
+        try:
+            with open(local, encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"local articles.json load failed ({e}); falling back to API")
     raw = gh_get_raw("data/articles.json")
     return json.loads(raw) if raw else []
 
@@ -415,17 +429,14 @@ def maybe_dispatch(state, today, dry, posted_this_run):
     """Chain-fire the next run so posting continues until the window closes.
 
     This replaces reliance on GitHub's drifting cron: each run starts the next
-    one when it finishes. Stops when: inside quiet hours (00-05 UTC), daily quota
-    reached, or 3 consecutive runs posted nothing.
+    one when it finishes. Stops only when the daily quota is hit or 3 consecutive
+    runs posted nothing (e.g. empty queue). No quiet hours: posts 24/7.
     """
     if dry:
         return
     posted_today = state["days"].get(today, 0)
     if posted_today >= MAX_PER_DAY:
         print(f"chain stop: daily quota reached"); return
-    h = datetime.now(timezone.utc).hour
-    if h < 5:
-        print("chain stop: quiet hours (00-05 UTC)"); return
     fails = int(state.get("nogood") or 0)
     if posted_this_run == 0:
         fails += 1
@@ -450,17 +461,8 @@ def main():
     if not dry and (not PAGE_ID or not TOKEN):
         print("FB_PAGE_ID / FB_PAGE_TOKEN missing"); sys.exit(1)
 
-    # quiet hours: never post 00:00-05:00 UTC (policy)
-    if not dry and datetime.now(timezone.utc).hour < 5:
-        print("quiet hours (00-05 UTC): no posting"); return
-
-    # spacing: default 10 min (normal), 40 min at night (after 21:00 UTC);
-    # temporarily overridable via data/fb_tuning.json
+    # spacing: fixed 10-minute cadence around the clock (no quiet hours)
     spacing = MIN_SPACING_MIN
-    h_now = datetime.now(timezone.utc).hour
-    if h_now >= 21:
-        spacing = NIGHT_SPACING_MIN
-        print(f"spacing override: night mode -> {spacing} min")
     tune = fetch_tuning()
     try:
         n = int(tune.get("min_spacing_min") or 0)
