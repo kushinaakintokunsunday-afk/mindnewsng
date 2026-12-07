@@ -4049,6 +4049,9 @@
   ],
   "we-lost-40-members-200-houses-in-latest-plateau-clashes-says-macban": [
    "2026-12-07T08:47:02.481502+00:00"
+  ],
+  "winning-difficult-battles-with-the-weapons-of-faith-and-persistent-prayers-1-by-": [
+   "2026-12-07T08:57:02.481658+00:00"
   ]
  },
  "days": {
@@ -4069,12 +4072,11 @@
   "2026-11-30": 60,
   "2026-12-01": 164,
   "2026-12-02": 190,
-  "2026-12-07": 3
+  "2026-12-07": 4
  },
- "last_ts": "2026-12-07T08:47:02.481502+00:00",
+ "last_ts": "2026-12-07T08:57:02.481658+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ad101ffa941d9e8a6e6f99298c1c87d4",
   "faad38f1083cb07efd076c837d65f603",
   "a7aaf41828db1d6b54febe7ce4aa4382",
   "e21e799cb51abc1a8ce6456e4b51c873",
@@ -4133,6 +4135,7 @@
   "8b0484d1f117c74f340c843a98323ba0",
   "aab12dd585e27f58b4b3f7331d9524a8",
   "7e331e614b9d8769a0f3b8b3ea83d722",
-  "2006cf1c118f895103b49e53b8633f7f"
+  "2006cf1c118f895103b49e53b8633f7f",
+  "5b3bedc6659bebf6b28ae31639ab0bb7"
  ]
 }
