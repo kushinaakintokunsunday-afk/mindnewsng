@@ -4316,6 +4316,9 @@
   ],
   "adp-nec-suspends-national-chairman-2-others-to-begin-campaign-december-19": [
    "2026-12-08T02:11:52.862010+00:00"
+  ],
+  "lagos-ssg-salu-hundeyin-picks-apc-senatorial-forms-to-replace-adebule": [
+   "2026-12-08T02:21:52.862219+00:00"
   ]
  },
  "days": {
@@ -4337,12 +4340,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 92
+  "2026-12-08": 93
  },
- "last_ts": "2026-12-08T02:11:52.862010+00:00",
+ "last_ts": "2026-12-08T02:21:52.862219+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c6637f3a0b15b8953b9479ff008bdd3b",
   "c4e3da2c98afeed6841c85dc12668106",
   "bff4c209d7d344b6c16c76666f39ef9e",
   "57de30c5651ec2a4a4ab9eb1fd12080c",
@@ -4401,6 +4403,7 @@
   "933b86aecf5c8e7ed5e36bbe364456d8",
   "2ad8e68c24e98e95b0ec21563320e1e9",
   "32fbe3e82dc507e019fcf606d90030aa",
-  "62fd9782e3de7a974746c84aefde6607"
+  "62fd9782e3de7a974746c84aefde6607",
+  "ef2abdb931d83de526a8142e010d9880"
  ]
 }
