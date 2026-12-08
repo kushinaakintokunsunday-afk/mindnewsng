@@ -38,6 +38,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/articles.json
           git diff --cached --quiet || git commit -m "auto: refresh articles from feeds"
+          # The FB poster commits fb_state/fb_queue every ~10 min; if that lands
+          # mid-run the push is rejected. Rebase onto the new tip and retry.
+          for i in 1 2 3 4 5; do
+            if git push; then break; fi
+            echo "push rejected (attempt $i) - rebasing onto latest main"
+            git pull --rebase origin main
+          done
           git push
 
       - name: IndexNow ping (Bing instant indexing)
