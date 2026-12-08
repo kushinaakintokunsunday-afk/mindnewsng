@@ -1,0 +1,51 @@
+name: Fix Ireland FB Post
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete Ireland post carrying the Legit logo image
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          PAGE = os.environ["FB_PAGE_ID"]
+          TOK = os.environ["FB_PAGE_TOKEN"]
+          API = "https://graph.facebook.com/v23.0"
+          def call(path, method="GET", data=None):
+              url = f"{API}/{path}"
+              if data is None:
+                  data = {}
+              data = dict(data)
+              data["access_token"] = TOK
+              if method == "GET":
+                  url += "?" + urllib.parse.urlencode(data)
+                  body = None
+              else:
+                  body = urllib.parse.urlencode(data).encode()
+              req = urllib.request.Request(url, data=body, method=method)
+              req.add_header("User-Agent", "Mozilla/5.0")
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  return json.loads(r.read().decode("utf-8"))
+          d = call(f"{PAGE}/posts", data={"fields": "message,link", "limit": 100})
+          hits = []
+          for p in d.get("data", []):
+              txt = ((p.get("message") or "") + " " + (p.get("link") or ""))
+              if "ireland-foreign-graduates" in txt or "Ireland lists 5 conditions" in txt:
+                  hits.append(p.get("id"))
+          print("matched posts:", hits)
+          for pid in hits:
+              try:
+                  r = call(pid, method="DELETE")
+                  print("deleted", pid, "->", r)
+              except Exception as e:
+                  print("delete failed", pid, ":", e)
+          PY
