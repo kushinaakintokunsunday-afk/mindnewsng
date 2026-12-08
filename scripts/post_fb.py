@@ -491,13 +491,11 @@ def post_photo(msg, img_bytes, url=None):
 
 
 def post_link(msg, url, picture=None):
-    """Link post: renders a big clickable preview card (image + site name +
-    headline) that drives clicks to the article. Used for queued/user stories
-    where the stamped photo is hosted in the repo and can be the card image."""
-    data = {"link": url, "message": msg}
-    if picture:
-        data["picture"] = picture
-    return graph(f"{PAGE_ID}/link", data=data, method="POST").get("id")
+    """Link post via /{page}/feed: renders a big clickable preview card that
+    drives clicks to the article. NOTE: Meta rejects a custom 'picture' URL
+    unless we own that domain, so the card image is scraped from the article
+    page's og:image (our build sets it to the story photo)."""
+    return graph(f"{PAGE_ID}/feed", data={"link": url, "message": msg}, method="POST").get("id")
 
 
 def maybe_dispatch(state, today, dry, posted_this_run):
