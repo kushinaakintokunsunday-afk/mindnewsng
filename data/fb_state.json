@@ -4469,6 +4469,9 @@
   ],
   "2027-bayelsa-pdp-insists-rainbow-coalition-exists-challenges-diri": [
    "2026-12-08T10:41:52.870903+00:00"
+  ],
+  "pilot-killed-in-ondo-naf-aircraft-crash-to-get-posthumous-traditional-title": [
+   "2026-12-08T10:51:52.871060+00:00"
   ]
  },
  "days": {
@@ -4490,12 +4493,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 143
+  "2026-12-08": 144
  },
- "last_ts": "2026-12-08T10:41:52.870903+00:00",
+ "last_ts": "2026-12-08T10:51:52.871060+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dc44c02147b5cdebff21b7e9decab1b4",
   "46c64f056ddf578bae01846ebe41ed1d",
   "69e127317b4bb26cbdcde82b16b0dadd",
   "bf31ad0a5e56cc8d71766f27e69bdd11",
@@ -4554,6 +4556,7 @@
   "8c3cdf07835eac3907f237c3fb8585c4",
   "5a09d0d037970cdb061b4a7a887c9a9d",
   "88a3475feb24aed177606dcb2bfd5a8f",
-  "9bc6751775c42661cbb13930ec9d8955"
+  "9bc6751775c42661cbb13930ec9d8955",
+  "56e472befe4f8b5aabb5ac4f84741702"
  ]
 }
