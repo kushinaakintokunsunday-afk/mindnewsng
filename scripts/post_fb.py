@@ -25,6 +25,7 @@ import sys
 import time
 import urllib.request
 import urllib.parse
+import urllib.error
 from datetime import datetime, timezone, timedelta
 
 REPO = "kushinaakintokunsunday-afk/mindnewsng"
@@ -495,7 +496,10 @@ def post_link(msg, url, picture=None):
     drives clicks to the article. NOTE: Meta rejects a custom 'picture' URL
     unless we own that domain, so the card image is scraped from the article
     page's og:image (our build sets it to the story photo)."""
-    return graph(f"{PAGE_ID}/feed", data={"link": url, "message": msg}, method="POST").get("id")
+    try:
+        return graph(f"{PAGE_ID}/feed", data={"link": url, "message": msg}, method="POST").get("id")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}")
 
 
 def maybe_dispatch(state, today, dry, posted_this_run):
