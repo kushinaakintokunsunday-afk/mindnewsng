@@ -4310,6 +4310,9 @@
   ],
   "unrwa-hopes-relationship-with-israeli-gov-t-improves-under-eisenkot": [
    "2026-12-08T01:51:52.861676+00:00"
+  ],
+  "obi-of-ogwashi-uku-smedan-empowers-200-residents-with-grant-business-equipment": [
+   "2026-12-08T02:01:52.861834+00:00"
   ]
  },
  "days": {
@@ -4331,12 +4334,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 90
+  "2026-12-08": 91
  },
- "last_ts": "2026-12-08T01:51:52.861676+00:00",
+ "last_ts": "2026-12-08T02:01:52.861834+00:00",
  "nogood": 0,
  "img_hashes": [
-  "822909779ff7074bfe3a4f4b73cb829d",
   "378b68523a8daab44bd25d50429c4428",
   "c6637f3a0b15b8953b9479ff008bdd3b",
   "c4e3da2c98afeed6841c85dc12668106",
@@ -4395,6 +4397,7 @@
   "6bdcaabd706ce18e4bc111d78a684e45",
   "e35f3977f715efcef7d68f952a306445",
   "933b86aecf5c8e7ed5e36bbe364456d8",
-  "2ad8e68c24e98e95b0ec21563320e1e9"
+  "2ad8e68c24e98e95b0ec21563320e1e9",
+  "32fbe3e82dc507e019fcf606d90030aa"
  ]
 }
