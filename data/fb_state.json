@@ -4604,6 +4604,9 @@
   ],
   "nuc-licenses-62-private-universities-raises-admission-quota-to-1-5-million-in-2-": [
    "2026-12-08T18:21:52.878751+00:00"
+  ],
+  "lagos-lastma-seals-popular-event-centre-impounds-17-vehicles": [
+   "2026-12-08T18:31:52.878904+00:00"
   ]
  },
  "days": {
@@ -4625,12 +4628,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 189
+  "2026-12-08": 190
  },
- "last_ts": "2026-12-08T18:21:52.878751+00:00",
+ "last_ts": "2026-12-08T18:31:52.878904+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6bdcaabd706ce18e4bc111d78a684e45",
   "e35f3977f715efcef7d68f952a306445",
   "933b86aecf5c8e7ed5e36bbe364456d8",
   "2ad8e68c24e98e95b0ec21563320e1e9",
@@ -4689,6 +4691,7 @@
   "82a858d97caf4c691f167a286ce6dbcf",
   "cfb5343eefc660ace799734e068b6128",
   "fba1c4431bf321362a0f43775de719e9",
-  "bc65959259a13019dcb9781b37a1420c"
+  "bc65959259a13019dcb9781b37a1420c",
+  "cf4ffc0c9bae4b6c195b60921aed7d56"
  ]
 }
