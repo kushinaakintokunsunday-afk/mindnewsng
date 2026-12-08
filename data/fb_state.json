@@ -4652,6 +4652,9 @@
   ],
   "nscia-mourns-abia-muslim-leader-killed-in-accident": [
    "2026-12-08T21:01:52.881436+00:00"
+  ],
+  "nff-appoints-peter-edibi-as-head-of-refereeing-unit": [
+   "2026-12-08T21:11:52.881619+00:00"
   ]
  },
  "days": {
@@ -4673,12 +4676,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 205
+  "2026-12-08": 206
  },
- "last_ts": "2026-12-08T21:01:52.881436+00:00",
+ "last_ts": "2026-12-08T21:11:52.881619+00:00",
  "nogood": 0,
  "img_hashes": [
-  "975766bde23125ea82f80a8b6f38a897",
   "d14da5c460b7707f7b73a5cb37462dc1",
   "ddd131c67f44660343bfc9f3c9ddf7a0",
   "a29a3f87b9122278ebeb4bfb1d0aa1df",
@@ -4737,6 +4739,7 @@
   "d342c1a69094c52cce3bf5e9545bfa6e",
   "9577f8f89de6a5486eda7da51a0ac5e6",
   "6824ee6863b5d9762bef4f8c5e09128c",
-  "51c575dfff3626fa23d12e05d7aad5f9"
+  "51c575dfff3626fa23d12e05d7aad5f9",
+  "2b7a9fd96613a260606002cdf6821233"
  ]
 }
