@@ -4523,6 +4523,9 @@
   ],
   "president-trump-invites-tinubu-to-g20-leaders-summit-in-us": [
    "2026-12-08T13:51:52.873993+00:00"
+  ],
+  "fg-wades-in-as-court-adjourns-trial-of-fij-journalists-soyombo-ojukwu": [
+   "2026-12-08T14:01:52.874194+00:00"
   ]
  },
  "days": {
@@ -4544,12 +4547,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 162
+  "2026-12-08": 163
  },
- "last_ts": "2026-12-08T13:51:52.873993+00:00",
+ "last_ts": "2026-12-08T14:01:52.874194+00:00",
  "nogood": 0,
  "img_hashes": [
-  "69e127317b4bb26cbdcde82b16b0dadd",
   "bf31ad0a5e56cc8d71766f27e69bdd11",
   "37e48398667c100cb1c47eabd3e11e50",
   "093836d5fe475878c0fdc2311aa41ff0",
@@ -4608,6 +4610,7 @@
   "88a3475feb24aed177606dcb2bfd5a8f",
   "9bc6751775c42661cbb13930ec9d8955",
   "56e472befe4f8b5aabb5ac4f84741702",
-  "3bcea7a571b54263e9efef728920ad65"
+  "3bcea7a571b54263e9efef728920ad65",
+  "50a276fae8a2bb7b90d51fbfea15f5e4"
  ]
 }
