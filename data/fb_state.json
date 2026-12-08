@@ -4340,6 +4340,9 @@
   ],
   "fg-launches-platform-to-identify-communities-without-electricity": [
    "2026-12-08T03:31:52.863528+00:00"
+  ],
+  "nasa-reveals-breathtaking-first-images-from-roman-space-telescope": [
+   "2026-12-08T03:41:52.863695+00:00"
   ]
  },
  "days": {
@@ -4361,12 +4364,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 100
+  "2026-12-08": 101
  },
- "last_ts": "2026-12-08T03:31:52.863528+00:00",
+ "last_ts": "2026-12-08T03:41:52.863695+00:00",
  "nogood": 0,
  "img_hashes": [
-  "01cfff56ed7e2027278d17f94cdd9dda",
   "bd4c44c4c3dcafcc08110fffe3c80f7e",
   "84d07ffb9b0d904529810dc049b86aa8",
   "b2ae798bff0c493ad1e705e45a18d987",
@@ -4425,6 +4427,7 @@
   "880599aad783c77a1fbf88560bd31c0b",
   "9e8ac513b0a886cb4ad6b61a7470bc35",
   "793918e37726e4751fe9cdb65c63987c",
-  "65d3f1aa1c7f4666b9187a8b8c37248e"
+  "65d3f1aa1c7f4666b9187a8b8c37248e",
+  "975766bde23125ea82f80a8b6f38a897"
  ]
 }
