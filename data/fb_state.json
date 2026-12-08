@@ -4280,6 +4280,9 @@
   ],
   "full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know": [
    "2026-12-08T00:11:52.859954+00:00"
+  ],
+  "man-utd-blame-premier-league-for-yoro-injury-after-coventry-delay": [
+   "2026-12-08T00:21:52.860133+00:00"
   ]
  },
  "days": {
@@ -4301,12 +4304,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 80
+  "2026-12-08": 81
  },
- "last_ts": "2026-12-08T00:11:52.859954+00:00",
+ "last_ts": "2026-12-08T00:21:52.860133+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9198ba3eb71ac763d57988711fef26e1",
   "81036488bda01e4c7cfe3e2552b69a85",
   "299c21fb07f15208ac8287caf3997e48",
   "ac3a19c8ac39b64776d6efbde9543377",
@@ -4365,6 +4367,7 @@
   "1c33849738cfd515ba0cd278eefbb0c8",
   "b106c2e587e474791f6625b068da83b3",
   "298c4e171eba314bc8b0181af9ada44f",
-  "c3731a76790d398279e9215c7c912d8a"
+  "c3731a76790d398279e9215c7c912d8a",
+  "cfb05460ef63ee88bf92e10455f73f5e"
  ]
 }
