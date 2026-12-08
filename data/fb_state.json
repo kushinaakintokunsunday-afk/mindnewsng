@@ -4331,6 +4331,9 @@
   ],
   "2027-shettima-woos-ndigbo-for-tinubu-attacks-atiku-obi": [
    "2026-12-08T03:01:52.863015+00:00"
+  ],
+  "over-100-killed-as-political-violence-threatens-2027-elections": [
+   "2026-12-08T03:11:52.863177+00:00"
   ]
  },
  "days": {
@@ -4352,12 +4355,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 97
+  "2026-12-08": 98
  },
- "last_ts": "2026-12-08T03:01:52.863015+00:00",
+ "last_ts": "2026-12-08T03:11:52.863177+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "ed52e34eb4c96dfe14e68107a53e4f56",
   "d8b0e579105c0742f2dce288d25069e8",
   "01cfff56ed7e2027278d17f94cdd9dda",
@@ -4416,6 +4418,7 @@
   "473e6d3c455e782f7ce48e1101a5ffcf",
   "f972d642f956512e383415f004a304eb",
   "17bd8ea6d68eaf903966aa468dcf4113",
-  "880599aad783c77a1fbf88560bd31c0b"
+  "880599aad783c77a1fbf88560bd31c0b",
+  "9e8ac513b0a886cb4ad6b61a7470bc35"
  ]
 }
