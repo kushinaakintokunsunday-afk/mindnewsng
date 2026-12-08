@@ -36,14 +36,18 @@ jobs:
           d = call(f"{PAGE}/posts", {"fields": "message,created_time", "limit": 15})
           for p in d.get("data", []):
               pid = p.get("id")
-              ins = call(f"{pid}/insights", {"metric": "post_impressions,post_clicks,post_engaged_users,post_consumptions"})
-              vals = {}
-              for m in ins.get("data", []):
-                  v = (m.get("values") or [{}])[0].get("value")
-                  vals[m.get("name")] = v
-              print(p.get("created_time"), "| impressions:", vals.get("post_impressions"),
-                    "| clicks:", vals.get("post_clicks"),
-                    "| engaged:", vals.get("post_engaged_users"),
-                    "| consumptions:", vals.get("post_consumptions"),
+              s = call(pid, {"fields": "likes.summary(true),comments.summary(true),shares"})
+              likes = ((s.get("likes") or {}).get("summary") or {}).get("total_count")
+              comments = ((s.get("comments") or {}).get("summary") or {}).get("total_count")
+              shares = (s.get("shares") or {}).get("count")
+              imp = None
+              for metric in ("post_impressions", "impressions"):
+                  ins = call(f"{pid}/insights", {"metric": metric})
+                  for m in ins.get("data", []):
+                      imp = (m.get("values") or [{}])[0].get("value")
+                  if imp is not None:
+                      break
+              print(p.get("created_time"), "| impressions:", imp,
+                    "| likes:", likes, "| comments:", comments, "| shares:", shares,
                     "|", (p.get("message") or "")[:70].replace("\n", " "))
           PY
