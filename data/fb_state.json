@@ -4619,6 +4619,9 @@
   ],
   "2027-elections-adc-unveils-manifesto-bans-kickbacks-extravagant-convoys": [
    "2026-12-08T19:11:52.879557+00:00"
+  ],
+  "us-lawmaker-insists-nigeria-s-cpc-designation-must-remain": [
+   "2026-12-08T19:21:52.879731+00:00"
   ]
  },
  "days": {
@@ -4640,12 +4643,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 194
+  "2026-12-08": 195
  },
- "last_ts": "2026-12-08T19:11:52.879557+00:00",
+ "last_ts": "2026-12-08T19:21:52.879731+00:00",
  "nogood": 0,
  "img_hashes": [
-  "62fd9782e3de7a974746c84aefde6607",
   "ef2abdb931d83de526a8142e010d9880",
   "473e6d3c455e782f7ce48e1101a5ffcf",
   "f972d642f956512e383415f004a304eb",
@@ -4704,6 +4706,7 @@
   "2f5217cbb7bb6aafdaa8150fca91ccfe",
   "41c11a82a076c1d6d470a76a74445f8d",
   "5eaa03c3f0132d965ed70a9294f5aa88",
-  "61908624e7f5f7fd50ed55289d2574fb"
+  "61908624e7f5f7fd50ed55289d2574fb",
+  "6bfea7a33cacd60da1aab4512e82e9f4"
  ]
 }
