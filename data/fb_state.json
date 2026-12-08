@@ -4700,6 +4700,9 @@
   ],
   "coe-warns-of-tougher-safeguarding-sanctions-after-ethiopian-runner-s-death": [
    "2026-12-08T23:41:52.884316+00:00"
+  ],
+  "fury-wary-of-flu-but-predicts-early-night-against-joshua": [
+   "2026-12-08T23:51:52.884508+00:00"
   ]
  },
  "days": {
@@ -4721,12 +4724,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 221
+  "2026-12-08": 222
  },
- "last_ts": "2026-12-08T23:41:52.884316+00:00",
+ "last_ts": "2026-12-08T23:51:52.884508+00:00",
  "nogood": 0,
  "img_hashes": [
-  "450e41a5bc38f01f3d936b102855869a",
   "68ba4b7a1071da06da136499155af78e",
   "694aae2ddf5e3f661f43480392df0218",
   "c943fb1fd42c0ebba870c0407b0211c9",
@@ -4785,6 +4787,7 @@
   "753aba41cee38fb1f495f0cfe4e3c973",
   "83a4f2206c1b002d672f78962aa541d7",
   "2029a1d85a75f229789beb9f98e5a4c3",
-  "5999d97b3617998b2e409daa08c52dab"
+  "5999d97b3617998b2e409daa08c52dab",
+  "3efa528b9bd666799c80eb0cb0fdaf2d"
  ]
 }
