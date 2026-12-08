@@ -4397,6 +4397,9 @@
   ],
   "experts-reserve-build-up-not-capital-flight-drove-q2-financial-reversal": [
    "2026-12-08T06:41:52.866834+00:00"
+  ],
+  "jigawa-pdp-chieftain-predicts-victory-despite-mass-defections": [
+   "2026-12-08T06:51:52.866990+00:00"
   ]
  },
  "days": {
@@ -4418,12 +4421,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 119
+  "2026-12-08": 120
  },
- "last_ts": "2026-12-08T06:41:52.866834+00:00",
+ "last_ts": "2026-12-08T06:51:52.866990+00:00",
  "nogood": 0,
  "img_hashes": [
-  "774d3a569dcd2d99818ab7c53577667c",
   "6ba5b910182a8bb035a81cfd2ac52dbd",
   "e3ec607a73ba92b65dac500ef52d283d",
   "7b8451652329e72ec4795569351ccc5d",
@@ -4482,6 +4484,7 @@
   "da79358d2bfe3ee5e514d6c6484b421a",
   "76e1a61982f772ec46beef01db6c1cd4",
   "0ab8243833a95cd6c9ec4349589353aa",
-  "77215e9f29952c48847829024a30ede8"
+  "77215e9f29952c48847829024a30ede8",
+  "103ed71b39625f88382a34a62361a373"
  ]
 }
