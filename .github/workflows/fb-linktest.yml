@@ -39,10 +39,10 @@ jobs:
               except urllib.error.HTTPError as e:
                   return e.code, json.loads(e.read().decode("utf-8", "ignore") or "{}")
           for label, data in [
-              ("link-only unpublished", {"link": LINK, "message": "test unpublished link post", "published": "false"}),
-              ("link+picture unpublished", {"link": LINK, "message": "test unpublished link post", "picture": PIC, "published": "false"}),
+              ("feed link-only unpublished", {"link": LINK, "message": "test unpublished link post", "published": "false"}),
+              ("feed link+picture unpublished", {"link": LINK, "message": "test unpublished link post", "picture": PIC, "published": "false"}),
           ]:
-              st, resp = call(f"{PAGE}/link", data, method="POST")
+              st, resp = call(f"{PAGE}/feed", data, method="POST")
               print(label, "-> HTTP", st, json.dumps(resp)[:300])
               pid = resp.get("id")
               if pid:
