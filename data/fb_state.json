@@ -4325,6 +4325,9 @@
   ],
   "plateau-killings-army-deploys-two-additional-battalions": [
    "2026-12-08T02:41:52.862581+00:00"
+  ],
+  "oyo-cp-vows-arrests-as-police-probe-political-violence": [
+   "2026-12-08T02:51:52.862859+00:00"
   ]
  },
  "days": {
@@ -4346,12 +4349,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 95
+  "2026-12-08": 96
  },
- "last_ts": "2026-12-08T02:41:52.862581+00:00",
+ "last_ts": "2026-12-08T02:51:52.862859+00:00",
  "nogood": 0,
  "img_hashes": [
-  "57de30c5651ec2a4a4ab9eb1fd12080c",
   "1d00a259866f41c1a10998dc6a8662e0",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "ed52e34eb4c96dfe14e68107a53e4f56",
@@ -4410,6 +4412,7 @@
   "62fd9782e3de7a974746c84aefde6607",
   "ef2abdb931d83de526a8142e010d9880",
   "473e6d3c455e782f7ce48e1101a5ffcf",
-  "f972d642f956512e383415f004a304eb"
+  "f972d642f956512e383415f004a304eb",
+  "17bd8ea6d68eaf903966aa468dcf4113"
  ]
 }
