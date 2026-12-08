@@ -33,12 +33,17 @@ jobs:
                   body = urllib.parse.urlencode(data).encode()
               req = urllib.request.Request(url, data=body, method=method)
               req.add_header("User-Agent", "Mozilla/5.0")
-              with urllib.request.urlopen(req, timeout=60) as r:
-                  return json.loads(r.read().decode("utf-8"))
-          d = call(f"{PAGE}/posts", data={"fields": "message,link", "limit": 100})
+              import urllib.error
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  print("HTTP", e.code, e.read().decode("utf-8", "ignore")[:500])
+                  raise
+          d = call(f"{PAGE}/posts", data={"fields": "message,created_time", "limit": 100})
           hits = []
           for p in d.get("data", []):
-              txt = ((p.get("message") or "") + " " + (p.get("link") or ""))
+              txt = (p.get("message") or "")
               if "ireland-foreign-graduates" in txt or "Ireland lists 5 conditions" in txt:
                   hits.append(p.get("id"))
           print("matched posts:", hits)
