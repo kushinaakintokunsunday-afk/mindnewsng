@@ -4691,6 +4691,9 @@
   ],
   "army-chief-visits-plateau-communities-pledges-to-restore-peace": [
    "2026-12-08T23:11:52.883796+00:00"
+  ],
+  "state-police-tinubu-orders-agf-to-produce-implementation-framework-in-14-days": [
+   "2026-12-08T23:21:52.883970+00:00"
   ]
  },
  "days": {
@@ -4712,12 +4715,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 218
+  "2026-12-08": 219
  },
- "last_ts": "2026-12-08T23:11:52.883796+00:00",
+ "last_ts": "2026-12-08T23:21:52.883970+00:00",
  "nogood": 0,
  "img_hashes": [
-  "088ae33333b963dba23308600dfcf47a",
   "ac9f1103f96a0a253659cb0c28e08723",
   "71b1994e82b345bb166460788e31b665",
   "450e41a5bc38f01f3d936b102855869a",
@@ -4776,6 +4778,7 @@
   "92b89c39ace7e5141bffbea90cfbc443",
   "b46a12af021712662f5177597086eae7",
   "53cf10f4686d7fd31dfeb0a952b80514",
-  "753aba41cee38fb1f495f0cfe4e3c973"
+  "753aba41cee38fb1f495f0cfe4e3c973",
+  "83a4f2206c1b002d672f78962aa541d7"
  ]
 }
