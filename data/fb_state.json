@@ -4598,6 +4598,9 @@
   ],
   "2027-peter-obi-vows-to-cut-political-officeholders-salaries-allowances-from-day-": [
    "2026-12-08T18:01:52.878420+00:00"
+  ],
+  "nuc-bars-universities-without-phd-graduates-from-awarding-honorary-doctorates": [
+   "2026-12-08T18:11:52.878588+00:00"
   ]
  },
  "days": {
@@ -4619,12 +4622,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 187
+  "2026-12-08": 188
  },
- "last_ts": "2026-12-08T18:01:52.878420+00:00",
+ "last_ts": "2026-12-08T18:11:52.878588+00:00",
  "nogood": 0,
  "img_hashes": [
-  "895972588193f60e21e7857c43f2b00b",
   "b504770bb317c6d800cdb488026ecf69",
   "6bdcaabd706ce18e4bc111d78a684e45",
   "e35f3977f715efcef7d68f952a306445",
@@ -4683,6 +4685,7 @@
   "394ee881678a2d29cc4aea8a30906104",
   "202da56e0da204768ba05a96c315421f",
   "82a858d97caf4c691f167a286ce6dbcf",
-  "cfb5343eefc660ace799734e068b6128"
+  "cfb5343eefc660ace799734e068b6128",
+  "fba1c4431bf321362a0f43775de719e9"
  ]
 }
