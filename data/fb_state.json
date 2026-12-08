@@ -4544,6 +4544,9 @@
   ],
   "atiku-pays-tribute-to-yar-adua-urges-nigerians-to-finish-his-unfinished-bridge": [
    "2026-12-08T15:01:52.875270+00:00"
+  ],
+  "only-12-of-surveyed-african-countries-implement-who-infection-prevention-guideli": [
+   "2026-12-08T15:11:52.875428+00:00"
   ]
  },
  "days": {
@@ -4565,12 +4568,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 169
+  "2026-12-08": 170
  },
- "last_ts": "2026-12-08T15:01:52.875270+00:00",
+ "last_ts": "2026-12-08T15:11:52.875428+00:00",
  "nogood": 0,
  "img_hashes": [
-  "298c4e171eba314bc8b0181af9ada44f",
   "c3731a76790d398279e9215c7c912d8a",
   "cfb05460ef63ee88bf92e10455f73f5e",
   "0e6ca08b7fb1360c3c19e4cc2b26589a",
@@ -4629,6 +4631,7 @@
   "96fcdebb433b6b97f858a75e44cee266",
   "c070242e48ecdd3235019de2be2ae699",
   "016388a4b978748652cc1a1eca1f84a7",
-  "f3a72201db53d52a27fe349f44026cbb"
+  "f3a72201db53d52a27fe349f44026cbb",
+  "5ab8f381f8dffaa0c66590790a977401"
  ]
 }
