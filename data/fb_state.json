@@ -4460,6 +4460,9 @@
   ],
   "us-govt-plane-stops-in-moscow-for-second-time-in-three-days": [
    "2026-12-08T10:11:52.870441+00:00"
+  ],
+  "us-expands-online-work-permit-applications-for-foreigners": [
+   "2026-12-08T10:21:52.870597+00:00"
   ]
  },
  "days": {
@@ -4481,12 +4484,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 140
+  "2026-12-08": 141
  },
- "last_ts": "2026-12-08T10:11:52.870441+00:00",
+ "last_ts": "2026-12-08T10:21:52.870597+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3f6d3276a3964b957e317a3aae026614",
   "824f322ef21b9c0e64f5e28796bab2b1",
   "dbf749cac8dbdc20b71fc061d4f61d29",
   "dc44c02147b5cdebff21b7e9decab1b4",
@@ -4545,6 +4547,7 @@
   "e1949eef30de3a885bb4822f044aac2b",
   "f2d3b1942e37b04924560661a66f48fd",
   "27507a7af70d7795c13aa7169064cf8f",
-  "8c3cdf07835eac3907f237c3fb8585c4"
+  "8c3cdf07835eac3907f237c3fb8585c4",
+  "5a09d0d037970cdb061b4a7a887c9a9d"
  ]
 }
