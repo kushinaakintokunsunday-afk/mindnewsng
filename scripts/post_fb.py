@@ -502,8 +502,8 @@ def post_link(msg, url, picture=None):
             return graph(f"{PAGE_ID}/feed", data={"link": url, "message": msg}, method="POST").get("id")
         except urllib.error.HTTPError as e:
             last = RuntimeError(f"HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}")
-            print(f"link post attempt {attempt + 1} failed ({last}); retrying in 30s")
-            time.sleep(30)
+            print(f"link post attempt {attempt + 1} failed ({last}); retrying in 90s")
+            time.sleep(90)
     raise last
 
 
