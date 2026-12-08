@@ -4334,6 +4334,9 @@
   ],
   "over-100-killed-as-political-violence-threatens-2027-elections": [
    "2026-12-08T03:11:52.863177+00:00"
+  ],
+  "plateau-killings-tinubu-targets-sponsors-deploys-more-troops": [
+   "2026-12-08T03:21:52.863354+00:00"
   ]
  },
  "days": {
@@ -4355,12 +4358,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 98
+  "2026-12-08": 99
  },
- "last_ts": "2026-12-08T03:11:52.863177+00:00",
+ "last_ts": "2026-12-08T03:21:52.863354+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ed52e34eb4c96dfe14e68107a53e4f56",
   "d8b0e579105c0742f2dce288d25069e8",
   "01cfff56ed7e2027278d17f94cdd9dda",
   "bd4c44c4c3dcafcc08110fffe3c80f7e",
@@ -4419,6 +4421,7 @@
   "f972d642f956512e383415f004a304eb",
   "17bd8ea6d68eaf903966aa468dcf4113",
   "880599aad783c77a1fbf88560bd31c0b",
-  "9e8ac513b0a886cb4ad6b61a7470bc35"
+  "9e8ac513b0a886cb4ad6b61a7470bc35",
+  "793918e37726e4751fe9cdb65c63987c"
  ]
 }
