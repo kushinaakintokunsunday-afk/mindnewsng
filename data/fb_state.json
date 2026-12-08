@@ -4439,6 +4439,9 @@
   ],
   "new-zealand-opens-11-healthcare-jobs-for-international-workers": [
    "2026-12-08T09:01:52.869143+00:00"
+  ],
+  "who-fao-others-launch-independent-scientific-panel-to-tackle-antimicrobial-resis": [
+   "2026-12-08T09:11:52.869354+00:00"
   ]
  },
  "days": {
@@ -4460,12 +4463,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 133
+  "2026-12-08": 134
  },
- "last_ts": "2026-12-08T09:01:52.869143+00:00",
+ "last_ts": "2026-12-08T09:11:52.869354+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9a262679b37e71e414f1f0b3abb47636",
   "5f1c6f8322fd11bbe29ac21df0c92556",
   "d380941770e86a7e43950f64e194e99c",
   "3f6d3276a3964b957e317a3aae026614",
@@ -4524,6 +4526,7 @@
   "81d72e2ff59b4096cd02da81ba0a6126",
   "8a32611c7309b6615412d4d1bd991d32",
   "247efd0240c38764beb6179c7f0356a7",
-  "e1949eef30de3a885bb4822f044aac2b"
+  "e1949eef30de3a885bb4822f044aac2b",
+  "f2d3b1942e37b04924560661a66f48fd"
  ]
 }
