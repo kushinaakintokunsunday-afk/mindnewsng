@@ -4289,6 +4289,9 @@
   ],
   "amr-nigeria-to-ban-use-of-antibiotics-as-livestock-growth-promoters": [
    "2026-12-08T00:41:52.860505+00:00"
+  ],
+  "flying-doctors-calls-for-stronger-emergency-response-infrastructure": [
+   "2026-12-08T00:51:52.860674+00:00"
   ]
  },
  "days": {
@@ -4310,12 +4313,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 83
+  "2026-12-08": 84
  },
- "last_ts": "2026-12-08T00:41:52.860505+00:00",
+ "last_ts": "2026-12-08T00:51:52.860674+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ac3a19c8ac39b64776d6efbde9543377",
   "6dd2ad3483e8d6de17c9a1249a664bf6",
   "15f9ad8614908e7686a11690bcf25343",
   "be57c8a6bc8c2f7a6a7cf7eaa710ad5c",
@@ -4374,6 +4376,7 @@
   "c3731a76790d398279e9215c7c912d8a",
   "cfb05460ef63ee88bf92e10455f73f5e",
   "0e6ca08b7fb1360c3c19e4cc2b26589a",
-  "522fde152dfc269be387c0c4679bb366"
+  "522fde152dfc269be387c0c4679bb366",
+  "2c8e04837f6d48b0cb913fe9a09d4e0e"
  ]
 }
