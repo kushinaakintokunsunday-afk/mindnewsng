@@ -4667,6 +4667,9 @@
   ],
   "sonatel-comium-deal-ministry-oversteps-boundaries-in-useless-rebuke-of-the-media": [
    "2026-12-08T21:51:52.882402+00:00"
+  ],
+  "police-rescue-five-women-four-infants-after-sokoto-bandit-attack": [
+   "2026-12-08T22:01:52.882582+00:00"
   ]
  },
  "days": {
@@ -4688,12 +4691,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 210
+  "2026-12-08": 211
  },
- "last_ts": "2026-12-08T21:51:52.882402+00:00",
+ "last_ts": "2026-12-08T22:01:52.882582+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d6c0eb625b00e1213bc1530f96656df3",
   "da79358d2bfe3ee5e514d6c6484b421a",
   "76e1a61982f772ec46beef01db6c1cd4",
   "0ab8243833a95cd6c9ec4349589353aa",
@@ -4752,6 +4754,7 @@
   "7836b7e05c43000b607b5d433ea79c6b",
   "eda4bef2456e6d45cc7a0e143ccc3c17",
   "88e49cf49830c0ebd5f12bc70d3fa93a",
-  "f1dfeb690411b143170b8f4c72e4654c"
+  "f1dfeb690411b143170b8f4c72e4654c",
+  "6517ec7de14aa0641f03d0a382d7f0b4"
  ]
 }
