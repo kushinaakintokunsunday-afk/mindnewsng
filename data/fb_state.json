@@ -4301,6 +4301,9 @@
   ],
   "maresca-backs-man-city-chiefs-despite-damning-report": [
    "2026-12-08T01:21:52.861146+00:00"
+  ],
+  "why-fg-still-borrows-despite-rising-revenue-oyedele": [
+   "2026-12-08T01:31:52.861348+00:00"
   ]
  },
  "days": {
@@ -4322,12 +4325,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 87
+  "2026-12-08": 88
  },
- "last_ts": "2026-12-08T01:21:52.861146+00:00",
+ "last_ts": "2026-12-08T01:31:52.861348+00:00",
  "nogood": 0,
  "img_hashes": [
-  "985c738d137cc30c5b70446d64bd1b8d",
   "c8ab548eee2b7f490de57d56a516f5d2",
   "7bfaddc556c4c190f40f1d83c1f25a15",
   "822909779ff7074bfe3a4f4b73cb829d",
@@ -4386,6 +4388,7 @@
   "2c8e04837f6d48b0cb913fe9a09d4e0e",
   "895972588193f60e21e7857c43f2b00b",
   "b504770bb317c6d800cdb488026ecf69",
-  "6bdcaabd706ce18e4bc111d78a684e45"
+  "6bdcaabd706ce18e4bc111d78a684e45",
+  "e35f3977f715efcef7d68f952a306445"
  ]
 }
