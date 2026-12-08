@@ -459,9 +459,13 @@ def build_message(a):
 def post_photo(msg, img_bytes, url=None):
     """Single multipart call: image + text -> one post. Returns post_id."""
     import uuid
-    # Link always sits in the caption for now (comments are blocked by Meta
-    # #200). Once comments work we can drop this back to comment-only.
-    caption = msg if not url else msg + f"\n\n\U0001F449 Full story here: {url}"
+    # Link sits SECOND line of the caption (right under the hook) so it is
+    # visible without tapping "See more" - burying it at the end killed clicks.
+    if url:
+        head, _, tail = msg.partition("\n")
+        caption = head + f"\n\U0001F449 Full story here: {url}" + (f"\n{tail}" if tail else "")
+    else:
+        caption = msg
     boundary = "----mindnewsng" + uuid.uuid4().hex
     fields = {"access_token": TOKEN, "published": "true", "message": caption}
     parts = []
@@ -484,6 +488,16 @@ def post_photo(msg, img_bytes, url=None):
         except Exception as e:
             print(f"  first comment failed on {post_id}: {e} (link already in caption)")
     return post_id
+
+
+def post_link(msg, url, picture=None):
+    """Link post: renders a big clickable preview card (image + site name +
+    headline) that drives clicks to the article. Used for queued/user stories
+    where the stamped photo is hosted in the repo and can be the card image."""
+    data = {"link": url, "message": msg}
+    if picture:
+        data["picture"] = picture
+    return graph(f"{PAGE_ID}/link", data=data, method="POST").get("id")
 
 
 def maybe_dispatch(state, today, dry, posted_this_run):
@@ -601,7 +615,15 @@ def main():
                 _delta = (now - last_dt).total_seconds() / 60
                 if _delta < spacing:
                     now = last_dt + timedelta(minutes=spacing)
-            pid = post_photo(msg, img_bytes, url=url)
+            if card.startswith("http") and url:
+                try:
+                    pid = post_link(msg, url, picture=card)
+                    print(f"link post (clickable card) for {aid}")
+                except Exception as e:
+                    print(f"link post failed ({e}), falling back to photo post")
+                    pid = post_photo(msg, img_bytes, url=url)
+            else:
+                pid = post_photo(msg, img_bytes, url=url)
             state["posted"][aid] = [now.isoformat()]
             state["days"][today] = posted_today + n + 1
             state["last_ts"] = now.isoformat()
