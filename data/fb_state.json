@@ -4658,6 +4658,9 @@
   ],
   "27-year-old-teaching-assistant-charged-with-rape-of-15-year-old-student": [
    "2026-12-08T21:21:52.881794+00:00"
+  ],
+  "fg-dismisses-alleged-plot-to-stop-atiku-from-contesting-2027-election": [
+   "2026-12-08T21:31:52.882083+00:00"
   ]
  },
  "days": {
@@ -4679,12 +4682,11 @@
   "2026-12-01": 164,
   "2026-12-02": 190,
   "2026-12-07": 78,
-  "2026-12-08": 207
+  "2026-12-08": 208
  },
- "last_ts": "2026-12-08T21:21:52.881794+00:00",
+ "last_ts": "2026-12-08T21:31:52.882083+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ddd131c67f44660343bfc9f3c9ddf7a0",
   "a29a3f87b9122278ebeb4bfb1d0aa1df",
   "36c004bf3fd794f142908b81675c6ade",
   "d6c0eb625b00e1213bc1530f96656df3",
@@ -4743,6 +4745,7 @@
   "6824ee6863b5d9762bef4f8c5e09128c",
   "51c575dfff3626fa23d12e05d7aad5f9",
   "2b7a9fd96613a260606002cdf6821233",
-  "7836b7e05c43000b607b5d433ea79c6b"
+  "7836b7e05c43000b607b5d433ea79c6b",
+  "eda4bef2456e6d45cc7a0e143ccc3c17"
  ]
 }
