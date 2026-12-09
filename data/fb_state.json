@@ -4799,6 +4799,9 @@
   ],
   "state-police-nhrc-nba-warn-of-governors-abuse-as-tinubu-signs-law": [
    "2026-12-09T05:11:52.889822+00:00"
+  ],
+  "nuj-secures-release-of-two-osun-journalists-from-correctional-centre": [
+   "2026-12-09T05:21:52.889993+00:00"
   ]
  },
  "days": {
@@ -4821,12 +4824,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 254
+  "2026-12-09": 255
  },
- "last_ts": "2026-12-09T05:11:52.889822+00:00",
+ "last_ts": "2026-12-09T05:21:52.889993+00:00",
  "nogood": 0,
  "img_hashes": [
-  "82a858d97caf4c691f167a286ce6dbcf",
   "cfb5343eefc660ace799734e068b6128",
   "fba1c4431bf321362a0f43775de719e9",
   "bc65959259a13019dcb9781b37a1420c",
@@ -4885,6 +4887,7 @@
   "d15eff73dc3dff7eedd06a0ec704673e",
   "216e7a0d3d0b1d7f7071602341211a10",
   "39c0f83eba48c14312d95c54f7f6f55d",
-  "a7000977aa8f581c1bd8c4324efcac06"
+  "a7000977aa8f581c1bd8c4324efcac06",
+  "97bb7628ef43e5441d7c6658779ab2df"
  ]
 }
