@@ -5123,6 +5123,9 @@
   ],
   "video-nigeria-asked-us-for-help-to-go-after-groups-targeting-christians-rubio": [
    "2026-12-09T23:11:52.908362+00:00"
+  ],
+  "cardoso-to-set-to-become-chairman-of-islamic-financial-services-board-jan-1": [
+   "2026-12-09T23:31:52.908714+00:00"
   ]
  },
  "days": {
@@ -5145,12 +5148,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 363
+  "2026-12-09": 364
  },
- "last_ts": "2026-12-09T23:21:52.908526+00:00",
+ "last_ts": "2026-12-09T23:31:52.908714+00:00",
  "nogood": 0,
  "img_hashes": [
-  "771121a0263b0692201a9a36ddf94e7a",
   "e8a7fd36fff2f6d7c0acf9ea6a5d9357",
   "4845dc3b9aeec7a72469e479805a0774",
   "bf3109266d65e9bf0907af8d930a3f49",
@@ -5209,6 +5211,7 @@
   "09dc579eb9e2857be9523bb708da4cab",
   "d757ecbc98728987d15001e97b9e64b1",
   "b96192f71f35637b96809796edc4feca",
-  "f7a15fe39a3013ac87b643c3c4828d2d"
+  "f7a15fe39a3013ac87b643c3c4828d2d",
+  "6f670b8b78d54b9270e435f9f7789607"
  ]
 }
