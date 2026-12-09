@@ -4721,6 +4721,9 @@
   ],
   "capital-against-capital-jensen-huang-intra-class-conflict-and-the-contradictions": [
    "2026-12-09T00:51:52.885526+00:00"
+  ],
+  "fcmb-ifc-sign-40m-deal-to-expand-msme-lending": [
+   "2026-12-09T01:01:52.885675+00:00"
   ]
  },
  "days": {
@@ -4743,12 +4746,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 228
+  "2026-12-09": 229
  },
- "last_ts": "2026-12-09T00:51:52.885526+00:00",
+ "last_ts": "2026-12-09T01:01:52.885675+00:00",
  "nogood": 0,
  "img_hashes": [
-  "81d72e2ff59b4096cd02da81ba0a6126",
   "8a32611c7309b6615412d4d1bd991d32",
   "247efd0240c38764beb6179c7f0356a7",
   "e1949eef30de3a885bb4822f044aac2b",
@@ -4807,6 +4809,7 @@
   "3efa528b9bd666799c80eb0cb0fdaf2d",
   "098d383ea2580be1606a507a3e0e0cf3",
   "93ac0db8a4a5a4b850ad6a2ad26b92fe",
-  "ba27d8f3ed8bd28e3eaba8575d6fac98"
+  "ba27d8f3ed8bd28e3eaba8575d6fac98",
+  "ae642a0f3e0104d1d51816e146571fe4"
  ]
 }
