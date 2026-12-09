@@ -4850,6 +4850,9 @@
   ],
   "psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw": [
    "2026-12-09T08:01:52.892810+00:00"
+  ],
+  "plateau-killings-atiku-slams-tinubu-demands-answers-over-massacre": [
+   "2026-12-09T08:11:52.892956+00:00"
   ]
  },
  "days": {
@@ -4872,12 +4875,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 271
+  "2026-12-09": 272
  },
- "last_ts": "2026-12-09T08:01:52.892810+00:00",
+ "last_ts": "2026-12-09T08:11:52.892956+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6bfea7a33cacd60da1aab4512e82e9f4",
   "8f420e2d44b13555ac1c069fa8116f5a",
   "cfa4900982ed6bd6c0ce5c158c944ba4",
   "4745f0309dbf578638aace382381d8b6",
@@ -4936,6 +4938,7 @@
   "3ded264e0b5a90c84beba377559ef077",
   "28b498e942a0745a730180e95f7eff77",
   "6fce44acec4172ba05ed099d50203850",
-  "e2e8908a4bf2a620251f72a6afb1eca4"
+  "e2e8908a4bf2a620251f72a6afb1eca4",
+  "f3a72201db53d52a27fe349f44026cbb"
  ]
 }
