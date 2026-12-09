@@ -5087,6 +5087,9 @@
   ],
   "kuwait-bans-recruitment-of-domestic-workers-from-27-countries-releases-full-list": [
    "2026-12-09T21:11:52.906403+00:00"
+  ],
+  "we-haven-t-lost-our-compass-a-palestinian-remembers-the-first-intifada": [
+   "2026-12-09T21:21:52.906545+00:00"
   ]
  },
  "days": {
@@ -5109,12 +5112,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 350
+  "2026-12-09": 351
  },
- "last_ts": "2026-12-09T21:11:52.906403+00:00",
+ "last_ts": "2026-12-09T21:21:52.906545+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8b1ebc2fe55d3c19e5f02bb8f40c5f11",
   "090f0f89805731e6519b5c25369ced94",
   "7cce1b590d03f247c29410caf927d789",
   "89c6eb81b026ef16ea07664bde1659d4",
@@ -5173,6 +5175,7 @@
   "72aa03d15df39770ea6f9bda7e521596",
   "d15eff73dc3dff7eedd06a0ec704673e",
   "07ed7a2b6c55c1589f78bdf0e6d7cfa1",
-  "d19c3ddeb7634b4bdc3aa3c0a6a367ce"
+  "d19c3ddeb7634b4bdc3aa3c0a6a367ce",
+  "9fba964c7da4e24d9e6450e87c40ce63"
  ]
 }
