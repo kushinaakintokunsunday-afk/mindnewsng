@@ -4862,6 +4862,9 @@
   ],
   "north-korea-fires-possible-ballistic-missile-into-the-sea": [
    "2026-12-09T08:41:52.893455+00:00"
+  ],
+  "fg-rewards-para-powerlifting-team-for-historic-2026-world-championship-performan": [
+   "2026-12-09T08:51:52.893614+00:00"
   ]
  },
  "days": {
@@ -4884,12 +4887,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 275
+  "2026-12-09": 276
  },
- "last_ts": "2026-12-09T08:41:52.893455+00:00",
+ "last_ts": "2026-12-09T08:51:52.893614+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4745f0309dbf578638aace382381d8b6",
   "b84020d543580b940883ce4deef1e2d9",
   "d342c1a69094c52cce3bf5e9545bfa6e",
   "9577f8f89de6a5486eda7da51a0ac5e6",
@@ -4948,6 +4950,7 @@
   "e2e8908a4bf2a620251f72a6afb1eca4",
   "f3a72201db53d52a27fe349f44026cbb",
   "8b1ebc2fe55d3c19e5f02bb8f40c5f11",
-  "090f0f89805731e6519b5c25369ced94"
+  "090f0f89805731e6519b5c25369ced94",
+  "7cce1b590d03f247c29410caf927d789"
  ]
 }
