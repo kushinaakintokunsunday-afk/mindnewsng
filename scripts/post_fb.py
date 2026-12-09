@@ -77,11 +77,15 @@ TAGS_BY_CAT = {
 
 
 def http_json(url, data=None, method="GET"):
-    req = urllib.request.Request(url, method=method)
-    req.add_header("User-Agent", "Mozilla/5.0")
     body = None
     if data is not None:
-        body = urllib.parse.urlencode(data).encode()
+        if method == "GET":
+            url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(data)
+        else:
+            body = urllib.parse.urlencode(data).encode()
+    req = urllib.request.Request(url, data=body, method=method)
+    req.add_header("User-Agent", "Mozilla/5.0")
+    if body is not None:
         req.add_header("Content-Type", "application/x-www-form-urlencoded")
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read().decode("utf-8"))
