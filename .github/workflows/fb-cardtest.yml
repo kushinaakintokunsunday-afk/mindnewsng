@@ -1,0 +1,65 @@
+name: FB Card Test (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Try photo+link card variants (unpublished, deleted after)
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error
+          PAGE = os.environ["FB_PAGE_ID"]
+          TOK = os.environ["FB_PAGE_TOKEN"]
+          API = "https://graph.facebook.com/v23.0"
+          LINK = "https://mindnewsng.com/articles/tinubu-hails-nigerian-born-priest-named-first-black-bishop-in-england-wales.html"
+          PIC = "https://raw.githubusercontent.com/kushinaakintokunsunday-afk/mindnewsng/main/images/tinubu-hails-nigerian-born-priest-named-first-black-bishop-in-england-wales-fb.jpg"
+          MSG = "test card post"
+
+          def call(path, data=None, method="GET"):
+              url = f"{API}/{path}"
+              data = dict(data or {})
+              data["access_token"] = TOK
+              body = None
+              if method == "GET":
+                  url += "?" + urllib.parse.urlencode(data)
+              else:
+                  body = urllib.parse.urlencode(data).encode()
+              req = urllib.request.Request(url, data=body, method=method)
+              req.add_header("User-Agent", "Mozilla/5.0")
+              if body is not None:
+                  req.add_header("Content-Type", "application/x-www-form-urlencoded")
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return r.status, json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  return e.code, json.loads(e.read().decode("utf-8", "ignore") or "{}")
+
+          # 1) page/posts with link
+          st, resp = call(f"{PAGE}/posts", {"link": LINK, "message": MSG, "published": "false"}, "POST")
+          print("A posts+link unpublished ->", st, json.dumps(resp)[:250])
+          if resp.get("id"):
+              print("  delete", call(resp["id"], None, "DELETE")[0])
+
+          # 2) unpublished photo -> feed with attached_media + link
+          st, resp = call(f"{PAGE}/photos", {"message": "", "url": PIC, "published": "false"}, "POST")
+          print("B upload unpublished photo ->", st, json.dumps(resp)[:200])
+          pid = resp.get("id")
+          if pid:
+              st2, resp2 = call(f"{PAGE}/feed", {
+                  "message": MSG, "link": LINK,
+                  "attached_media": json.dumps([{"media_fbid": pid}]),
+                  "published": "false"}, "POST")
+              print("B feed attached_media+link ->", st2, json.dumps(resp2)[:250])
+              if resp2.get("id"):
+                  print("  delete post", call(resp2["id"], None, "DELETE")[0])
+              print("  delete photo", call(pid, None, "DELETE")[0])
+          PY
