@@ -4844,6 +4844,9 @@
   ],
   "brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout": [
    "2026-12-09T07:41:52.892439+00:00"
+  ],
+  "us-says-iran-s-economic-collapse-in-acceleration-phase": [
+   "2026-12-09T07:51:52.892647+00:00"
   ]
  },
  "days": {
@@ -4866,12 +4869,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 269
+  "2026-12-09": 270
  },
- "last_ts": "2026-12-09T07:41:52.892439+00:00",
+ "last_ts": "2026-12-09T07:51:52.892647+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5eaa03c3f0132d965ed70a9294f5aa88",
   "61908624e7f5f7fd50ed55289d2574fb",
   "6bfea7a33cacd60da1aab4512e82e9f4",
   "8f420e2d44b13555ac1c069fa8116f5a",
@@ -4930,6 +4932,7 @@
   "f9a8c331b9959da16ed1a4d9c268e9e0",
   "43920f678ec855fed32311dd37dfaaee",
   "3ded264e0b5a90c84beba377559ef077",
-  "28b498e942a0745a730180e95f7eff77"
+  "28b498e942a0745a730180e95f7eff77",
+  "6fce44acec4172ba05ed099d50203850"
  ]
 }
