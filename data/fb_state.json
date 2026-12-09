@@ -4772,6 +4772,9 @@
   ],
   "nigerian-navy-empowers-238-widows-of-fallen-heroes-with-cash-foodstuffs": [
    "2026-12-09T03:41:52.888253+00:00"
+  ],
+  "ai-is-slipping-beyond-our-control-top-microsoft-executive-warns": [
+   "2026-12-09T03:51:52.888407+00:00"
   ]
  },
  "days": {
@@ -4794,12 +4797,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 245
+  "2026-12-09": 246
  },
- "last_ts": "2026-12-09T03:41:52.888253+00:00",
+ "last_ts": "2026-12-09T03:51:52.888407+00:00",
  "nogood": 0,
  "img_hashes": [
-  "016388a4b978748652cc1a1eca1f84a7",
   "f3a72201db53d52a27fe349f44026cbb",
   "5ab8f381f8dffaa0c66590790a977401",
   "55dd736387801ba5652d3e2326636290",
@@ -4858,6 +4860,7 @@
   "cf6ca002d91755e6bef2a6475339bf75",
   "29c03330ba4bf92391fd6f0c4672666e",
   "d4ab3dffe69057d3a5e1dce073f0b2e7",
-  "61ff0b9e80e53577d15be43925c6f364"
+  "61ff0b9e80e53577d15be43925c6f364",
+  "92d3b1f6d3484fb75211221fc1d25f20"
  ]
 }
