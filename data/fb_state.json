@@ -5075,6 +5075,9 @@
   ],
   "bode-george-slams-fg-over-pdp-crisis-urges-constitutional-review": [
    "2026-12-09T20:31:52.905601+00:00"
+  ],
+  "nipah-virus-outbreak-kills-five-people-in-southern-india": [
+   "2026-12-09T20:41:52.905815+00:00"
   ]
  },
  "days": {
@@ -5097,12 +5100,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 346
+  "2026-12-09": 347
  },
- "last_ts": "2026-12-09T20:31:52.905601+00:00",
+ "last_ts": "2026-12-09T20:41:52.905815+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e2e8908a4bf2a620251f72a6afb1eca4",
   "f3a72201db53d52a27fe349f44026cbb",
   "8b1ebc2fe55d3c19e5f02bb8f40c5f11",
   "090f0f89805731e6519b5c25369ced94",
@@ -5161,6 +5163,7 @@
   "7b2da0bf01b93888e49b2ed3c743875e",
   "2c2e7599cc553496e67e1cbce4635a00",
   "72aa03d15df39770ea6f9bda7e521596",
-  "d15eff73dc3dff7eedd06a0ec704673e"
+  "d15eff73dc3dff7eedd06a0ec704673e",
+  "07ed7a2b6c55c1589f78bdf0e6d7cfa1"
  ]
 }
