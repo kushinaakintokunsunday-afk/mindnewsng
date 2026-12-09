@@ -4847,6 +4847,9 @@
   ],
   "us-says-iran-s-economic-collapse-in-acceleration-phase": [
    "2026-12-09T07:51:52.892647+00:00"
+  ],
+  "psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw": [
+   "2026-12-09T08:01:52.892810+00:00"
   ]
  },
  "days": {
@@ -4869,12 +4872,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 270
+  "2026-12-09": 271
  },
- "last_ts": "2026-12-09T07:51:52.892647+00:00",
+ "last_ts": "2026-12-09T08:01:52.892810+00:00",
  "nogood": 0,
  "img_hashes": [
-  "61908624e7f5f7fd50ed55289d2574fb",
   "6bfea7a33cacd60da1aab4512e82e9f4",
   "8f420e2d44b13555ac1c069fa8116f5a",
   "cfa4900982ed6bd6c0ce5c158c944ba4",
@@ -4933,6 +4935,7 @@
   "43920f678ec855fed32311dd37dfaaee",
   "3ded264e0b5a90c84beba377559ef077",
   "28b498e942a0745a730180e95f7eff77",
-  "6fce44acec4172ba05ed099d50203850"
+  "6fce44acec4172ba05ed099d50203850",
+  "e2e8908a4bf2a620251f72a6afb1eca4"
  ]
 }
