@@ -4868,6 +4868,9 @@
   ],
   "boi-disbursed-n2trn-to-businesses-under-tinubu-supported-4m-jobs-apc-pcc": [
    "2026-12-09T09:01:52.893773+00:00"
+  ],
+  "lagos-considers-absorbing-9-000-neighbourhood-watch-operatives-into-state-police": [
+   "2026-12-09T09:11:52.893920+00:00"
   ]
  },
  "days": {
@@ -4890,12 +4893,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 277
+  "2026-12-09": 278
  },
- "last_ts": "2026-12-09T09:01:52.893773+00:00",
+ "last_ts": "2026-12-09T09:11:52.893920+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b84020d543580b940883ce4deef1e2d9",
   "d342c1a69094c52cce3bf5e9545bfa6e",
   "9577f8f89de6a5486eda7da51a0ac5e6",
   "6824ee6863b5d9762bef4f8c5e09128c",
@@ -4954,6 +4956,7 @@
   "f3a72201db53d52a27fe349f44026cbb",
   "8b1ebc2fe55d3c19e5f02bb8f40c5f11",
   "090f0f89805731e6519b5c25369ced94",
-  "7cce1b590d03f247c29410caf927d789"
+  "7cce1b590d03f247c29410caf927d789",
+  "89c6eb81b026ef16ea07664bde1659d4"
  ]
 }
