@@ -4958,6 +4958,9 @@
   ],
   "ronaldo-addresses-being-denied-chance-to-close-in-on-1-000-goal-target-by-teamma": [
    "2026-12-09T14:01:52.898826+00:00"
+  ],
+  "nasarawa-police-arrest-21-suspects-over-kidnapping-rape": [
+   "2026-12-09T14:11:52.898983+00:00"
   ]
  },
  "days": {
@@ -4980,12 +4983,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 307
+  "2026-12-09": 308
  },
- "last_ts": "2026-12-09T14:01:52.898826+00:00",
+ "last_ts": "2026-12-09T14:11:52.898983+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0d0bd7eca2be02eeeb9e96be3fb23914",
   "ef07b13e13480f725f0b211aa09b12a7",
   "6bb29213e2e056a0c683a3ff0fcabd3c",
   "f46e8cd100fba438cde1135b94820846",
@@ -5044,6 +5046,7 @@
   "0e58febb1eac66b13034575c571f768f",
   "f01271245eea3f49bff5d5aa9dab6644",
   "99d0dd137bf5eeed0f5f570bea83cc70",
-  "7915d71e457996ca88660d01bc0ff2f0"
+  "7915d71e457996ca88660d01bc0ff2f0",
+  "705ec3866b8dc2a8b2ba3a4c5d9688c2"
  ]
 }
