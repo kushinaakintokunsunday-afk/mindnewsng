@@ -4874,6 +4874,9 @@
   ],
   "how-gully-erosion-s-destroying-s-east-communities-stakeholders": [
    "2026-12-09T09:21:52.894103+00:00"
+  ],
+  "photos-roads-blocked-in-beirut-as-hezbollah-calls-for-nationwide-shutdown": [
+   "2026-12-09T09:31:52.894293+00:00"
   ]
  },
  "days": {
@@ -4896,12 +4899,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 279
+  "2026-12-09": 280
  },
- "last_ts": "2026-12-09T09:21:52.894103+00:00",
+ "last_ts": "2026-12-09T09:31:52.894293+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9577f8f89de6a5486eda7da51a0ac5e6",
   "6824ee6863b5d9762bef4f8c5e09128c",
   "51c575dfff3626fa23d12e05d7aad5f9",
   "2b7a9fd96613a260606002cdf6821233",
@@ -4960,6 +4962,7 @@
   "090f0f89805731e6519b5c25369ced94",
   "7cce1b590d03f247c29410caf927d789",
   "89c6eb81b026ef16ea07664bde1659d4",
-  "500297d46385bef80b43e1bc49fa01e5"
+  "500297d46385bef80b43e1bc49fa01e5",
+  "8859eda4aebdb9186f553d61bca63770"
  ]
 }
