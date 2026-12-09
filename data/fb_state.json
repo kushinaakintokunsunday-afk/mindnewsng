@@ -4976,6 +4976,9 @@
   ],
   "why-ncc-s-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-": [
    "2026-12-09T15:01:52.899871+00:00"
+  ],
+  "nsc-rewards-para-powerlifters-with-20-000-for-each-gold-medal": [
+   "2026-12-09T15:11:52.900019+00:00"
   ]
  },
  "days": {
@@ -4998,12 +5001,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 313
+  "2026-12-09": 314
  },
- "last_ts": "2026-12-09T15:01:52.899871+00:00",
+ "last_ts": "2026-12-09T15:11:52.900019+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f46e8cd100fba438cde1135b94820846",
   "977cdbe60e951d4105072d62f6a7b401",
   "d098bf34c314a13f1542232fc1cf6040",
   "3b879c6ba9903f85f5be2e3ec6463a22",
@@ -5062,6 +5064,7 @@
   "7915d71e457996ca88660d01bc0ff2f0",
   "705ec3866b8dc2a8b2ba3a4c5d9688c2",
   "f972d642f956512e383415f004a304eb",
-  "035f23534e2a792bcbaab4984b8bb3a7"
+  "035f23534e2a792bcbaab4984b8bb3a7",
+  "8128ddbc6ebd8ebf07b572a97523d385"
  ]
 }
