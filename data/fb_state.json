@@ -5030,6 +5030,9 @@
   ],
   "troops-kill-notorious-terrorist-in-niger-official": [
    "2026-12-09T18:01:52.902983+00:00"
+  ],
+  "troops-kill-suspected-terrorist-kingpin-arrest-alleged-supplier-in-niger": [
+   "2026-12-09T18:11:52.903187+00:00"
   ]
  },
  "days": {
@@ -5052,12 +5055,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 331
+  "2026-12-09": 332
  },
- "last_ts": "2026-12-09T18:01:52.902983+00:00",
+ "last_ts": "2026-12-09T18:11:52.903187+00:00",
  "nogood": 0,
  "img_hashes": [
-  "92d3b1f6d3484fb75211221fc1d25f20",
   "6597e9b429ce7cbf1f855c5faaa8c325",
   "d15eff73dc3dff7eedd06a0ec704673e",
   "216e7a0d3d0b1d7f7071602341211a10",
@@ -5116,6 +5118,7 @@
   "105a3d288c111daed9e2d43bdf0db584",
   "83bcdd29e7280f08c351223bdb390fd8",
   "ccd1f0ad149b9a3a9de151d8c5707a21",
-  "d83743177002414b4d08d9f1bf649c29"
+  "d83743177002414b4d08d9f1bf649c29",
+  "ccf239c3a0b4814831067a74a4042bff"
  ]
 }
