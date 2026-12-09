@@ -525,13 +525,14 @@ def post_link(msg, url, img_bytes=None):
         if photo_id:
             data["attached_media"] = json.dumps([{"media_fbid": photo_id}])
         return graph(f"{PAGE_ID}/feed", data=data, method="POST").get("id")
-    except Exception:
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "ignore")[:400]
         if photo_id:
             try:
                 graph(photo_id, method="DELETE")
             except Exception:
                 pass
-        raise
+        raise RuntimeError(f"HTTP {e.code}: {body}")
 
 
 def maybe_dispatch(state, today, dry, posted_this_run):
