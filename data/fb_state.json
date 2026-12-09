@@ -4841,6 +4841,9 @@
   ],
   "houthi-strike-on-riyadh-s-kingdom-tower-injures-13-damages-site": [
    "2026-12-09T07:31:52.892267+00:00"
+  ],
+  "brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout": [
+   "2026-12-09T07:41:52.892439+00:00"
   ]
  },
  "days": {
@@ -4863,12 +4866,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 268
+  "2026-12-09": 269
  },
- "last_ts": "2026-12-09T07:31:52.892267+00:00",
+ "last_ts": "2026-12-09T07:41:52.892439+00:00",
  "nogood": 0,
  "img_hashes": [
-  "41c11a82a076c1d6d470a76a74445f8d",
   "5eaa03c3f0132d965ed70a9294f5aa88",
   "61908624e7f5f7fd50ed55289d2574fb",
   "6bfea7a33cacd60da1aab4512e82e9f4",
@@ -4927,6 +4929,7 @@
   "e821b5e8dd523986f6c78240915d9402",
   "f9a8c331b9959da16ed1a4d9c268e9e0",
   "43920f678ec855fed32311dd37dfaaee",
-  "3ded264e0b5a90c84beba377559ef077"
+  "3ded264e0b5a90c84beba377559ef077",
+  "28b498e942a0745a730180e95f7eff77"
  ]
 }
