@@ -4802,6 +4802,9 @@
   ],
   "nuj-secures-release-of-two-osun-journalists-from-correctional-centre": [
    "2026-12-09T05:21:52.889993+00:00"
+  ],
+  "mbah-proposes-record-n1-8trn-2027-budget-to-enugu-assembly": [
+   "2026-12-09T05:31:52.890183+00:00"
   ]
  },
  "days": {
@@ -4824,12 +4827,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 255
+  "2026-12-09": 256
  },
- "last_ts": "2026-12-09T05:21:52.889993+00:00",
+ "last_ts": "2026-12-09T05:31:52.890183+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cfb5343eefc660ace799734e068b6128",
   "fba1c4431bf321362a0f43775de719e9",
   "bc65959259a13019dcb9781b37a1420c",
   "cf4ffc0c9bae4b6c195b60921aed7d56",
@@ -4888,6 +4890,7 @@
   "216e7a0d3d0b1d7f7071602341211a10",
   "39c0f83eba48c14312d95c54f7f6f55d",
   "a7000977aa8f581c1bd8c4324efcac06",
-  "97bb7628ef43e5441d7c6658779ab2df"
+  "97bb7628ef43e5441d7c6658779ab2df",
+  "a7fd976b33db8773cc8f60c3dd975a27"
  ]
 }
