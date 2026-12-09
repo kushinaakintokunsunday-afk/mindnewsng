@@ -491,20 +491,47 @@ def post_photo(msg, img_bytes, url=None):
     return post_id
 
 
-def post_link(msg, url, picture=None):
-    """Link post via /{page}/feed: renders a big clickable preview card that
-    drives clicks to the article. NOTE: Meta rejects a custom 'picture' URL
-    unless we own that domain, so the card image is scraped from the article
-    page's og:image (our build sets it to the story photo)."""
-    last = None
-    for attempt in range(3):
-        try:
-            return graph(f"{PAGE_ID}/feed", data={"link": url, "message": msg}, method="POST").get("id")
-        except urllib.error.HTTPError as e:
-            last = RuntimeError(f"HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}")
-            print(f"link post attempt {attempt + 1} failed ({last}); retrying in 90s")
-            time.sleep(90)
-    raise last
+def _upload_unpublished_photo(img_bytes):
+    """Upload the stamped photo without publishing it; returns the photo id."""
+    import uuid
+    boundary = "----mindnewsng" + uuid.uuid4().hex
+    fields = {"access_token": TOKEN, "published": "false"}
+    parts = []
+    for k, v in fields.items():
+        parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
+    parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"post.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".encode())
+    parts.append(img_bytes)
+    parts.append(f"\r\n--{boundary}--\r\n".encode())
+    req = urllib.request.Request(
+        f"{API}/{PAGE_ID}/photos", data=b"".join(parts), method="POST")
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read().decode("utf-8")).get("id")
+
+
+def post_link(msg, url, img_bytes=None):
+    """Clickable link card: upload the stamped photo unpublished, then publish a
+    /feed post that carries the link + that photo via attached_media. Facebook
+    then renders a tappable preview card pointing at the article."""
+    caption = msg
+    if url:
+        head, _, tail = msg.partition("\n")
+        caption = head + f"\n\U0001F449 Full story here: {url}" + (f"\n{tail}" if tail else "")
+    photo_id = None
+    try:
+        if img_bytes:
+            photo_id = _upload_unpublished_photo(img_bytes)
+        data = {"message": caption, "link": url}
+        if photo_id:
+            data["attached_media"] = json.dumps([{"media_fbid": photo_id}])
+        return graph(f"{PAGE_ID}/feed", data=data, method="POST").get("id")
+    except Exception:
+        if photo_id:
+            try:
+                graph(photo_id, method="DELETE")
+            except Exception:
+                pass
+        raise
 
 
 def maybe_dispatch(state, today, dry, posted_this_run):
@@ -624,7 +651,7 @@ def main():
                     now = last_dt + timedelta(minutes=spacing)
             if card.startswith("http") and url:
                 try:
-                    pid = post_link(msg, url, picture=card)
+                    pid = post_link(msg, url, img_bytes=img_bytes)
                     print(f"link post (clickable card) for {aid}")
                 except Exception as e:
                     print(f"link post failed ({e}), falling back to photo post")
@@ -742,7 +769,12 @@ def main():
                 _delta = (now - last_dt).total_seconds() / 60
                 if _delta < spacing:
                     now = last_dt + timedelta(minutes=spacing)
-            post_id = post_photo(msg, img_bytes, url=url)
+            try:
+                post_id = post_link(msg, url, img_bytes=img_bytes)
+                print(f"link card post {aid}")
+            except Exception as e:
+                print(f"link card failed for {aid} ({e}), falling back to photo post")
+                post_id = post_photo(msg, img_bytes, url=url)
             state["posted"][aid] = [now.isoformat()]
             state["days"][today] = posted_today + n + 1
             state["last_ts"] = now.isoformat()
