@@ -4859,6 +4859,9 @@
   ],
   "hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors": [
    "2026-12-09T08:31:52.893295+00:00"
+  ],
+  "north-korea-fires-possible-ballistic-missile-into-the-sea": [
+   "2026-12-09T08:41:52.893455+00:00"
   ]
  },
  "days": {
@@ -4881,12 +4884,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 274
+  "2026-12-09": 275
  },
- "last_ts": "2026-12-09T08:31:52.893295+00:00",
+ "last_ts": "2026-12-09T08:41:52.893455+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cfa4900982ed6bd6c0ce5c158c944ba4",
   "4745f0309dbf578638aace382381d8b6",
   "b84020d543580b940883ce4deef1e2d9",
   "d342c1a69094c52cce3bf5e9545bfa6e",
@@ -4945,6 +4947,7 @@
   "6fce44acec4172ba05ed099d50203850",
   "e2e8908a4bf2a620251f72a6afb1eca4",
   "f3a72201db53d52a27fe349f44026cbb",
-  "8b1ebc2fe55d3c19e5f02bb8f40c5f11"
+  "8b1ebc2fe55d3c19e5f02bb8f40c5f11",
+  "090f0f89805731e6519b5c25369ced94"
  ]
 }
