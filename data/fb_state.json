@@ -4760,6 +4760,9 @@
   ],
   "apc-credits-tinubu-with-n2tn-boi-funding-more-jobs": [
    "2026-12-09T03:01:52.887611+00:00"
+  ],
+  "green-africa-expands-fleet-with-third-aircraft": [
+   "2026-12-09T03:11:52.887768+00:00"
   ]
  },
  "days": {
@@ -4782,12 +4785,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 241
+  "2026-12-09": 242
  },
- "last_ts": "2026-12-09T03:01:52.887611+00:00",
+ "last_ts": "2026-12-09T03:11:52.887768+00:00",
  "nogood": 0,
  "img_hashes": [
-  "17b46a5d6b34d68738a77b8ffee936c5",
   "c86cefb71bb70486637b25d469c5eaaa",
   "96fcdebb433b6b97f858a75e44cee266",
   "c070242e48ecdd3235019de2be2ae699",
@@ -4846,6 +4848,7 @@
   "cc4db1243fea119d60a2d1479f0c358f",
   "43dda9114acf148cf64d654d575c5bfe",
   "1fb9b098266e79247804bd09d83d5092",
-  "a19faf873c5bb7362a8f1c235dbd75dc"
+  "a19faf873c5bb7362a8f1c235dbd75dc",
+  "cf6ca002d91755e6bef2a6475339bf75"
  ]
 }
