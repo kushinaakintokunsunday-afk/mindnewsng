@@ -4943,6 +4943,9 @@
   ],
   "fg-s-abuja-housing-project-completes-1-900-units-records-2-000-subscribers-offic": [
    "2026-12-09T13:11:52.898017+00:00"
+  ],
+  "state-police-ex-lp-presidential-candidate-hails-tinubu-n-assembly": [
+   "2026-12-09T13:21:52.898170+00:00"
   ]
  },
  "days": {
@@ -4965,12 +4968,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 302
+  "2026-12-09": 303
  },
- "last_ts": "2026-12-09T13:11:52.898017+00:00",
+ "last_ts": "2026-12-09T13:21:52.898170+00:00",
  "nogood": 0,
  "img_hashes": [
-  "098d383ea2580be1606a507a3e0e0cf3",
   "93ac0db8a4a5a4b850ad6a2ad26b92fe",
   "ba27d8f3ed8bd28e3eaba8575d6fac98",
   "ae642a0f3e0104d1d51816e146571fe4",
@@ -5029,6 +5031,7 @@
   "8b2403d116d51af90f1f3874edb2eb40",
   "f047c522b21ffa9f903c320565766c7b",
   "4bd6d6745bc930fff5d3c71ccab4a1ea",
-  "a49cfc6f70b790eb031289eac29a6e95"
+  "a49cfc6f70b790eb031289eac29a6e95",
+  "0e58febb1eac66b13034575c571f768f"
  ]
 }
