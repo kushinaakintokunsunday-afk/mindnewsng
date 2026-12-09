@@ -4916,6 +4916,9 @@
   ],
   "canada-names-2-work-permit-programmes-set-to-admit-220-000-foreign-workers-in-20": [
    "2026-12-09T11:41:52.896447+00:00"
+  ],
+  "south-sudan-candidate-wants-to-pay-presidential-nomination-fee-in-cows": [
+   "2026-12-09T11:51:52.896639+00:00"
   ]
  },
  "days": {
@@ -4938,12 +4941,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 293
+  "2026-12-09": 294
  },
- "last_ts": "2026-12-09T11:41:52.896447+00:00",
+ "last_ts": "2026-12-09T11:51:52.896639+00:00",
  "nogood": 0,
  "img_hashes": [
-  "92b89c39ace7e5141bffbea90cfbc443",
   "b46a12af021712662f5177597086eae7",
   "53cf10f4686d7fd31dfeb0a952b80514",
   "753aba41cee38fb1f495f0cfe4e3c973",
@@ -5002,6 +5004,7 @@
   "4845dc3b9aeec7a72469e479805a0774",
   "bf3109266d65e9bf0907af8d930a3f49",
   "bcd33c068ad116370fc25543d2004233",
-  "fe0c751698e7a356ce2638421efe9a28"
+  "fe0c751698e7a356ce2638421efe9a28",
+  "3af0487f483fd00553a50b8263e1b459"
  ]
 }
