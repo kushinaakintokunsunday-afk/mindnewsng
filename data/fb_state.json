@@ -4952,6 +4952,9 @@
   ],
   "iraq-s-push-to-reclaim-sovereignty-divides-turkiye-and-iran": [
    "2026-12-09T13:41:52.898522+00:00"
+  ],
+  "cbn-insists-on-january-1-deadline-for-data-localisation-warns-banks-over-offshor": [
+   "2026-12-09T13:51:52.898663+00:00"
   ]
  },
  "days": {
@@ -4974,12 +4977,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 305
+  "2026-12-09": 306
  },
- "last_ts": "2026-12-09T13:41:52.898522+00:00",
+ "last_ts": "2026-12-09T13:51:52.898663+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae642a0f3e0104d1d51816e146571fe4",
   "0d0bd7eca2be02eeeb9e96be3fb23914",
   "ef07b13e13480f725f0b211aa09b12a7",
   "6bb29213e2e056a0c683a3ff0fcabd3c",
@@ -5038,6 +5040,7 @@
   "a49cfc6f70b790eb031289eac29a6e95",
   "0e58febb1eac66b13034575c571f768f",
   "f01271245eea3f49bff5d5aa9dab6644",
-  "99d0dd137bf5eeed0f5f570bea83cc70"
+  "99d0dd137bf5eeed0f5f570bea83cc70",
+  "7915d71e457996ca88660d01bc0ff2f0"
  ]
 }
