@@ -5042,6 +5042,9 @@
   ],
   "adeleke-orders-registration-of-commercial-transport-operators-warns-troublemaker": [
    "2026-12-09T18:41:52.903671+00:00"
+  ],
+  "atiku-when-businesses-struggle-households-pay-the-price": [
+   "2026-12-09T18:51:52.903871+00:00"
   ]
  },
  "days": {
@@ -5064,12 +5067,11 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 335
+  "2026-12-09": 336
  },
- "last_ts": "2026-12-09T18:41:52.903671+00:00",
+ "last_ts": "2026-12-09T18:51:52.903871+00:00",
  "nogood": 0,
  "img_hashes": [
-  "39c0f83eba48c14312d95c54f7f6f55d",
   "a7000977aa8f581c1bd8c4324efcac06",
   "97bb7628ef43e5441d7c6658779ab2df",
   "a7fd976b33db8773cc8f60c3dd975a27",
@@ -5128,6 +5130,7 @@
   "ccf239c3a0b4814831067a74a4042bff",
   "a0a193d62bc32aa4bd5a2ae42a8c25d4",
   "7f933274dda82f986f08881bd9325842",
-  "6593da2936b3a243d30fd03755241a91"
+  "6593da2936b3a243d30fd03755241a91",
+  "f8739337c87aeccc42261c9592292692"
  ]
 }
