@@ -5288,6 +5288,9 @@
   ],
   "court-sacks-ndc-candidate-for-delta-south": [
    "2026-12-10T08:31:52.917735+00:00"
+  ],
+  "2027-election-apc-failed-lagosians-on-basic-amenities-opposition-parties": [
+   "2026-12-10T08:41:52.917906+00:00"
   ]
  },
  "days": {
@@ -5311,12 +5314,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 418
+  "2026-12-10": 419
  },
- "last_ts": "2026-12-10T08:31:52.917735+00:00",
+ "last_ts": "2026-12-10T08:41:52.917906+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d19c3ddeb7634b4bdc3aa3c0a6a367ce",
   "9fba964c7da4e24d9e6450e87c40ce63",
   "79333743115d4e6685764749c1a07674",
   "e8a7ca9f315c2e092793df02b2e46ba2",
@@ -5375,6 +5377,7 @@
   "fb10fc7f6cbe7cd24b268c49b94b6f54",
   "f667de73c7d88f7571339839ed0c6369",
   "dcecf4cb34507333077c0a133c67a991",
-  "45828301f38ff52ff6afa12cdf3d7878"
+  "45828301f38ff52ff6afa12cdf3d7878",
+  "9a80bc9fb9e333c74f47ac0a6157773a"
  ]
 }
