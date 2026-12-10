@@ -5399,6 +5399,9 @@
   ],
   "eisenkot-s-government-takes-its-first-swing-at-netanyahu-s-judicial-legacy": [
    "2026-12-10T14:41:52.924038+00:00"
+  ],
+  "pass-tax-relief-to-consumers-not-profit-margins-cppe-tells-businesses": [
+   "2026-12-10T14:51:52.924214+00:00"
   ]
  },
  "days": {
@@ -5422,12 +5425,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 455
+  "2026-12-10": 456
  },
- "last_ts": "2026-12-10T14:41:52.924038+00:00",
+ "last_ts": "2026-12-10T14:51:52.924214+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a77cfb4abff4d0d6947000b5748ed396",
   "dc1b0bffccc03e45ae6b8d33082a3f9e",
   "94b0201b02d79f98e5417bd1d9fde8b1",
   "848ac34089cae1abf28faf38be937616",
@@ -5486,6 +5488,7 @@
   "5638ddee8264f3ac36d9a6dad0293757",
   "7a8bd81798068ed36f42e26f7f2d2394",
   "8844a20a1da7093368ce3fe9aba82a5b",
-  "7b135e373391bf87b42af5f4bd21e426"
+  "7b135e373391bf87b42af5f4bd21e426",
+  "2b774c5f2e91561d2bcbd8c74c5e7666"
  ]
 }
