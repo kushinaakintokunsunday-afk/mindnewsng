@@ -5300,6 +5300,9 @@
   ],
   "tinubu-studied-finance-at-chicago-state-university-led-students-body-alake": [
    "2026-12-10T09:11:52.918391+00:00"
+  ],
+  "international-anti-corruption-day-cislac-expresses-worry-over-graft-in-public-fi": [
+   "2026-12-10T09:21:52.918538+00:00"
   ]
  },
  "days": {
@@ -5323,12 +5326,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 422
+  "2026-12-10": 423
  },
- "last_ts": "2026-12-10T09:11:52.918391+00:00",
+ "last_ts": "2026-12-10T09:21:52.918538+00:00",
  "nogood": 0,
  "img_hashes": [
-  "79333743115d4e6685764749c1a07674",
   "e8a7ca9f315c2e092793df02b2e46ba2",
   "0b3a831b594c876cb956388b95224218",
   "8d887d27722c32338f40c1f4447af5b9",
@@ -5387,6 +5389,7 @@
   "dcecf4cb34507333077c0a133c67a991",
   "45828301f38ff52ff6afa12cdf3d7878",
   "9a80bc9fb9e333c74f47ac0a6157773a",
-  "cffaf640dd576af19073c4d0a235be1a"
+  "cffaf640dd576af19073c4d0a235be1a",
+  "bcdb13b47fff2fc02753366139a6bd62"
  ]
 }
