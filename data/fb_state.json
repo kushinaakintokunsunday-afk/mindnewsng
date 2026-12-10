@@ -5168,6 +5168,9 @@
   ],
   "haiti-gang-violence-drives-families-from-their-homes-in-carrefour": [
    "2026-12-10T01:51:52.911136+00:00"
+  ],
+  "2027-pdp-governorship-candidate-condemns-political-intimidation-wants-opposition": [
+   "2026-12-10T02:01:52.911318+00:00"
   ]
  },
  "days": {
@@ -5191,12 +5194,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 378
+  "2026-12-10": 379
  },
- "last_ts": "2026-12-10T01:51:52.911136+00:00",
+ "last_ts": "2026-12-10T02:01:52.911318+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0e58febb1eac66b13034575c571f768f",
   "f01271245eea3f49bff5d5aa9dab6644",
   "99d0dd137bf5eeed0f5f570bea83cc70",
   "7915d71e457996ca88660d01bc0ff2f0",
@@ -5255,6 +5257,7 @@
   "0a5c18c623141fd877cac3762c50c2ed",
   "d72c8fbbbcbf5a1a25acd0c44edbc398",
   "a77cfb4abff4d0d6947000b5748ed396",
-  "dc1b0bffccc03e45ae6b8d33082a3f9e"
+  "dc1b0bffccc03e45ae6b8d33082a3f9e",
+  "94b0201b02d79f98e5417bd1d9fde8b1"
  ]
 }
