@@ -5159,6 +5159,9 @@
   ],
   "video-us-ready-to-help-nigeria-tackle-jihadist-groups-targeting-christians-rubio": [
    "2026-12-10T01:21:52.910615+00:00"
+  ],
+  "court-strikes-out-lp-suit-against-kano-ndc-governorship-candidate-adjourns-main-": [
+   "2026-12-10T01:31:52.910811+00:00"
   ]
  },
  "days": {
@@ -5182,12 +5185,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 375
+  "2026-12-10": 376
  },
- "last_ts": "2026-12-10T01:21:52.910615+00:00",
+ "last_ts": "2026-12-10T01:31:52.910811+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f047c522b21ffa9f903c320565766c7b",
   "4bd6d6745bc930fff5d3c71ccab4a1ea",
   "a49cfc6f70b790eb031289eac29a6e95",
   "0e58febb1eac66b13034575c571f768f",
@@ -5246,6 +5248,7 @@
   "3e7797d33018cbe6b3775a5a0ed87dcd",
   "0fac8eebabcfbdf75140e07746393471",
   "3a45abb11c3e94500138c666dcb87827",
-  "0a5c18c623141fd877cac3762c50c2ed"
+  "0a5c18c623141fd877cac3762c50c2ed",
+  "d72c8fbbbcbf5a1a25acd0c44edbc398"
  ]
 }
