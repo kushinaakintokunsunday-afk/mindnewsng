@@ -5216,6 +5216,9 @@
   ],
   "an-african-lens-for-mario-van-peebles": [
    "2026-12-10T04:31:52.913784+00:00"
+  ],
+  "cardoso-to-assume-chairmanship-of-islamic-finance-council": [
+   "2026-12-10T04:41:52.913937+00:00"
   ]
  },
  "days": {
@@ -5239,12 +5242,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 394
+  "2026-12-10": 395
  },
- "last_ts": "2026-12-10T04:31:52.913784+00:00",
+ "last_ts": "2026-12-10T04:41:52.913937+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0dfdf046563bd5f232d82314b3c36121",
   "105a3d288c111daed9e2d43bdf0db584",
   "83bcdd29e7280f08c351223bdb390fd8",
   "ccd1f0ad149b9a3a9de151d8c5707a21",
@@ -5303,6 +5305,7 @@
   "348b163623c65fcc03cf2e9da845001b",
   "397f086482fb07c56a20f5b56ee62013",
   "847b31c16cacd9e993901c20dcc4cc53",
-  "0e18f42c85acd5eead7cc843e2ffe7ef"
+  "0e18f42c85acd5eead7cc843e2ffe7ef",
+  "fc783156c7ae036103c7ebc42c561606"
  ]
 }
