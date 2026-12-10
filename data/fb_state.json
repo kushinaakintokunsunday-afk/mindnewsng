@@ -5444,6 +5444,9 @@
   ],
   "minister-tegbe-visits-kainji-power-plants-urges-disciplined-planning-to-boost-ge": [
    "2026-12-10T17:11:52.926708+00:00"
+  ],
+  "one-killed-as-colombian-president-escapes-drone-attack": [
+   "2026-12-10T17:21:52.926861+00:00"
   ]
  },
  "days": {
@@ -5467,12 +5470,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 470
+  "2026-12-10": 471
  },
- "last_ts": "2026-12-10T17:11:52.926708+00:00",
+ "last_ts": "2026-12-10T17:21:52.926861+00:00",
  "nogood": 0,
  "img_hashes": [
-  "37dc22e2b9119996b17e025bb2146826",
   "359ba651ce427b5ca98389647f3848ff",
   "348b163623c65fcc03cf2e9da845001b",
   "397f086482fb07c56a20f5b56ee62013",
@@ -5531,6 +5533,7 @@
   "7b8da1fc37747508af6e6fc1a36f13db",
   "e66147eb8b65927d99ca635a46aa77cf",
   "ba229605e81df54da6cbb89a4daf332f",
-  "3176a5dae6bb744d00bf6e8e2e035173"
+  "3176a5dae6bb744d00bf6e8e2e035173",
+  "008c46d7a1d474ae78afa9b10ae6daa8"
  ]
 }
