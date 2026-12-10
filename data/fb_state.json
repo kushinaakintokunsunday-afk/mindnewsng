@@ -5534,6 +5534,9 @@
   ],
   "human-rights-day-2026-remi-tinubu-preaches-respect-fairness-in-daily-conduct": [
    "2026-12-10T22:11:52.931786+00:00"
+  ],
+  "ibrahim-chatta-speaks-on-jagun-jagun-professional-rivalry-faith": [
+   "2026-12-10T22:21:52.931936+00:00"
   ]
  },
  "days": {
@@ -5557,12 +5560,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 500
+  "2026-12-10": 501
  },
- "last_ts": "2026-12-10T22:11:52.931786+00:00",
+ "last_ts": "2026-12-10T22:21:52.931936+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f667de73c7d88f7571339839ed0c6369",
   "dcecf4cb34507333077c0a133c67a991",
   "45828301f38ff52ff6afa12cdf3d7878",
   "9a80bc9fb9e333c74f47ac0a6157773a",
@@ -5621,6 +5623,7 @@
   "f05cc9745b364153e756c5ae6b24efc0",
   "8b52d99a7d08313e07b5eff12696f297",
   "9cae38b8e8b5921f3ce24a3141d9e7d7",
-  "55b450d3dc57dcf19dc06a8cb7e3973b"
+  "55b450d3dc57dcf19dc06a8cb7e3973b",
+  "3d0ae19b773153b79f7c40909dee4fbe"
  ]
 }
