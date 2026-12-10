@@ -5282,6 +5282,9 @@
   ],
   "tinubu-10-times-better-than-obasanjo-in-governance-says-alake": [
    "2026-12-10T08:11:52.917426+00:00"
+  ],
+  "court-halts-edo-pastor-s-burial-restrains-executors": [
+   "2026-12-10T08:21:52.917593+00:00"
   ]
  },
  "days": {
@@ -5305,12 +5308,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 416
+  "2026-12-10": 417
  },
- "last_ts": "2026-12-10T08:11:52.917426+00:00",
+ "last_ts": "2026-12-10T08:21:52.917593+00:00",
  "nogood": 0,
  "img_hashes": [
-  "07ed7a2b6c55c1589f78bdf0e6d7cfa1",
   "d19c3ddeb7634b4bdc3aa3c0a6a367ce",
   "9fba964c7da4e24d9e6450e87c40ce63",
   "79333743115d4e6685764749c1a07674",
@@ -5369,6 +5371,7 @@
   "e2758f8fec676cbdab310cb0851a5752",
   "fb10fc7f6cbe7cd24b268c49b94b6f54",
   "f667de73c7d88f7571339839ed0c6369",
-  "dcecf4cb34507333077c0a133c67a991"
+  "dcecf4cb34507333077c0a133c67a991",
+  "45828301f38ff52ff6afa12cdf3d7878"
  ]
 }
