@@ -5279,6 +5279,9 @@
   ],
   "nff-extends-2027-federation-cup-registration-deadline": [
    "2026-12-10T08:01:52.917254+00:00"
+  ],
+  "tinubu-10-times-better-than-obasanjo-in-governance-says-alake": [
+   "2026-12-10T08:11:52.917426+00:00"
   ]
  },
  "days": {
@@ -5302,12 +5305,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 415
+  "2026-12-10": 416
  },
- "last_ts": "2026-12-10T08:01:52.917254+00:00",
+ "last_ts": "2026-12-10T08:11:52.917426+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d15eff73dc3dff7eedd06a0ec704673e",
   "07ed7a2b6c55c1589f78bdf0e6d7cfa1",
   "d19c3ddeb7634b4bdc3aa3c0a6a367ce",
   "9fba964c7da4e24d9e6450e87c40ce63",
@@ -5366,6 +5368,7 @@
   "0eafa51929aa117dbf28e327e746eb24",
   "e2758f8fec676cbdab310cb0851a5752",
   "fb10fc7f6cbe7cd24b268c49b94b6f54",
-  "f667de73c7d88f7571339839ed0c6369"
+  "f667de73c7d88f7571339839ed0c6369",
+  "dcecf4cb34507333077c0a133c67a991"
  ]
 }
