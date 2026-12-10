@@ -5318,6 +5318,9 @@
   ],
   "veteran-bbc-rugby-commentator-ian-robertson-dies-at-81": [
    "2026-12-10T10:11:52.919348+00:00"
+  ],
+  "inec-stakeholders-call-for-trust-reforms-in-electoral-process-ahead-of-2027-poll": [
+   "2026-12-10T10:21:52.919520+00:00"
   ]
  },
  "days": {
@@ -5341,12 +5344,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 428
+  "2026-12-10": 429
  },
- "last_ts": "2026-12-10T10:11:52.919348+00:00",
+ "last_ts": "2026-12-10T10:21:52.919520+00:00",
  "nogood": 0,
  "img_hashes": [
-  "09dc579eb9e2857be9523bb708da4cab",
   "d757ecbc98728987d15001e97b9e64b1",
   "b96192f71f35637b96809796edc4feca",
   "f7a15fe39a3013ac87b643c3c4828d2d",
@@ -5405,6 +5407,7 @@
   "09c9165f3f4de62493a7eafe5baeab84",
   "53d8e00bc29ddaa9822c863685f33d9a",
   "5d29d060bea23c2fc7813380afad3829",
-  "c32eec5ea65dfa64fcbd702f259f0952"
+  "c32eec5ea65dfa64fcbd702f259f0952",
+  "3ea32bcb15ab40fdac0557c5194c368d"
  ]
 }
