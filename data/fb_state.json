@@ -5213,6 +5213,9 @@
   ],
   "lagos-unveils-completed-opebi-mende-ojota-link-bridge-to-motorists": [
    "2026-12-10T04:21:52.913633+00:00"
+  ],
+  "an-african-lens-for-mario-van-peebles": [
+   "2026-12-10T04:31:52.913784+00:00"
   ]
  },
  "days": {
@@ -5236,12 +5239,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 393
+  "2026-12-10": 394
  },
- "last_ts": "2026-12-10T04:21:52.913633+00:00",
+ "last_ts": "2026-12-10T04:31:52.913784+00:00",
  "nogood": 0,
  "img_hashes": [
-  "aa4f1b2bf4fc9c40e92c98d860108fdc",
   "0dfdf046563bd5f232d82314b3c36121",
   "105a3d288c111daed9e2d43bdf0db584",
   "83bcdd29e7280f08c351223bdb390fd8",
@@ -5300,6 +5302,7 @@
   "359ba651ce427b5ca98389647f3848ff",
   "348b163623c65fcc03cf2e9da845001b",
   "397f086482fb07c56a20f5b56ee62013",
-  "847b31c16cacd9e993901c20dcc4cc53"
+  "847b31c16cacd9e993901c20dcc4cc53",
+  "0e18f42c85acd5eead7cc843e2ffe7ef"
  ]
 }
