@@ -5411,6 +5411,9 @@
   ],
   "without-a-box-marks-10-years-of-industry-impact-with-anniversary-symposium-and-i": [
    "2026-12-10T15:21:52.924749+00:00"
+  ],
+  "tinubu-has-fought-corruption-more-than-past-administrations-efcc-chairman": [
+   "2026-12-10T15:31:52.924962+00:00"
   ]
  },
  "days": {
@@ -5434,12 +5437,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 459
+  "2026-12-10": 460
  },
- "last_ts": "2026-12-10T15:21:52.924749+00:00",
+ "last_ts": "2026-12-10T15:31:52.924962+00:00",
  "nogood": 0,
  "img_hashes": [
-  "848ac34089cae1abf28faf38be937616",
   "5945a588cdc036afae323450c9510bd4",
   "e535eff6b5f673df6560bf3316bb1c7b",
   "99716d6b5ca3570dc54c1bf43e587783",
@@ -5498,6 +5500,7 @@
   "7b135e373391bf87b42af5f4bd21e426",
   "2b774c5f2e91561d2bcbd8c74c5e7666",
   "0990e5afd0a1d48d2c637c7c2b093dec",
-  "5f1bcdc7095d421d96f559307121f1ba"
+  "5f1bcdc7095d421d96f559307121f1ba",
+  "743584487356c384e95b0451547c1f8c"
  ]
 }
