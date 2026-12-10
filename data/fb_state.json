@@ -5291,6 +5291,9 @@
   ],
   "2027-election-apc-failed-lagosians-on-basic-amenities-opposition-parties": [
    "2026-12-10T08:41:52.917906+00:00"
+  ],
+  "apc-alleges-opposition-parties-behind-destruction-of-its-campaign-billboards-acr": [
+   "2026-12-10T08:51:52.918076+00:00"
   ]
  },
  "days": {
@@ -5314,9 +5317,9 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 419
+  "2026-12-10": 420
  },
- "last_ts": "2026-12-10T08:41:52.917906+00:00",
+ "last_ts": "2026-12-10T08:51:52.918076+00:00",
  "nogood": 0,
  "img_hashes": [
   "9fba964c7da4e24d9e6450e87c40ce63",
