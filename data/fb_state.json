@@ -5474,6 +5474,9 @@
   ],
   "uk-bans-all-citizens-from-one-african-country-from-visiting-suspends-visa-gives-": [
    "2026-12-10T18:51:52.928444+00:00"
+  ],
+  "review-teachers-salaries-to-attract-best-brains-asuss-tells-govt": [
+   "2026-12-10T19:01:52.928609+00:00"
   ]
  },
  "days": {
@@ -5497,12 +5500,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 480
+  "2026-12-10": 481
  },
- "last_ts": "2026-12-10T18:51:52.928444+00:00",
+ "last_ts": "2026-12-10T19:01:52.928609+00:00",
  "nogood": 0,
  "img_hashes": [
-  "619c772bb8d778ef9516370ac1ed8384",
   "d87f9bd5bdda24ddc96b599c0adcc3ec",
   "fb6d77431387d84a29b5874ee2f4b814",
   "694aae2ddf5e3f661f43480392df0218",
@@ -5561,6 +5563,7 @@
   "b9296f5d611a182eef3974449bb39782",
   "fccd06b0a82d71a37acde783ef0a1542",
   "b5b0f6b5ffa51f220ac6ce425491a7b3",
-  "023aeca278d369d85f804477511a6b31"
+  "023aeca278d369d85f804477511a6b31",
+  "6428d507388c04dbdf697c816ff42482"
  ]
 }
