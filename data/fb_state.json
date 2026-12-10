@@ -5150,6 +5150,9 @@
   ],
   "2027-atiku-pledges-stable-economy-to-reduce-poverty-tackle-insecurity": [
    "2026-12-10T00:51:52.910160+00:00"
+  ],
+  "ucl-dortmund-beat-inter-2-1-psv-hold-atletico-to-draw": [
+   "2026-12-10T01:01:52.910313+00:00"
   ]
  },
  "days": {
@@ -5173,12 +5176,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 372
+  "2026-12-10": 373
  },
- "last_ts": "2026-12-10T00:51:52.910160+00:00",
+ "last_ts": "2026-12-10T01:01:52.910313+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9f1e816a8e48bb03be81c7b4218cfeff",
   "8b2403d116d51af90f1f3874edb2eb40",
   "f047c522b21ffa9f903c320565766c7b",
   "4bd6d6745bc930fff5d3c71ccab4a1ea",
@@ -5237,6 +5239,7 @@
   "cc47b692d294681f9eb3654b7c1cd411",
   "30ead8c92cc3213d1276fe5c3be29258",
   "3e7797d33018cbe6b3775a5a0ed87dcd",
-  "0fac8eebabcfbdf75140e07746393471"
+  "0fac8eebabcfbdf75140e07746393471",
+  "3a45abb11c3e94500138c666dcb87827"
  ]
 }
