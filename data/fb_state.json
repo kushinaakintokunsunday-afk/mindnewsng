@@ -5552,6 +5552,9 @@
   ],
   "two-killed-palace-burnt-as-mob-attacks-police-officers-in-kaduna": [
    "2026-12-10T23:11:52.932906+00:00"
+  ],
+  "apc-youth-leaders-cars-from-campaign-donations-not-public-funds-alake": [
+   "2026-12-10T23:21:52.933070+00:00"
   ]
  },
  "days": {
@@ -5575,12 +5578,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 506
+  "2026-12-10": 507
  },
- "last_ts": "2026-12-10T23:11:52.932906+00:00",
+ "last_ts": "2026-12-10T23:21:52.933070+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cffaf640dd576af19073c4d0a235be1a",
   "bcdb13b47fff2fc02753366139a6bd62",
   "09c9165f3f4de62493a7eafe5baeab84",
   "53d8e00bc29ddaa9822c863685f33d9a",
@@ -5639,6 +5641,7 @@
   "3d0ae19b773153b79f7c40909dee4fbe",
   "a74314bea479481622c021c57508d043",
   "01f68e27c523ae4856a3afa6a2a22814",
-  "030a8f29342e0fe49ce337577dff9e47"
+  "030a8f29342e0fe49ce337577dff9e47",
+  "5286496547a531e33f3e30daeda3a290"
  ]
 }
