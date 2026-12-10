@@ -5471,6 +5471,9 @@
   ],
   "uk-imposes-visa-ban-on-eritreans-over-deportation-dispute": [
    "2026-12-10T18:41:52.928290+00:00"
+  ],
+  "uk-bans-all-citizens-from-one-african-country-from-visiting-suspends-visa-gives-": [
+   "2026-12-10T18:51:52.928444+00:00"
   ]
  },
  "days": {
@@ -5494,9 +5497,9 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 479
+  "2026-12-10": 480
  },
- "last_ts": "2026-12-10T18:41:52.928290+00:00",
+ "last_ts": "2026-12-10T18:51:52.928444+00:00",
  "nogood": 0,
  "img_hashes": [
   "619c772bb8d778ef9516370ac1ed8384",
