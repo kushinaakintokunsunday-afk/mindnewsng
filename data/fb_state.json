@@ -5543,6 +5543,9 @@
   ],
   "army-commander-decorates-newly-promoted-brigadier-generals-in-port-harcourt": [
    "2026-12-10T22:41:52.932350+00:00"
+  ],
+  "tinubu-approves-pension-raise-for-retired-police-officers": [
+   "2026-12-10T22:51:52.932533+00:00"
   ]
  },
  "days": {
@@ -5566,12 +5569,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 503
+  "2026-12-10": 504
  },
- "last_ts": "2026-12-10T22:41:52.932350+00:00",
+ "last_ts": "2026-12-10T22:51:52.932533+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9a80bc9fb9e333c74f47ac0a6157773a",
   "cffaf640dd576af19073c4d0a235be1a",
   "bcdb13b47fff2fc02753366139a6bd62",
   "09c9165f3f4de62493a7eafe5baeab84",
@@ -5630,6 +5632,7 @@
   "55b450d3dc57dcf19dc06a8cb7e3973b",
   "3d0ae19b773153b79f7c40909dee4fbe",
   "a74314bea479481622c021c57508d043",
-  "01f68e27c523ae4856a3afa6a2a22814"
+  "01f68e27c523ae4856a3afa6a2a22814",
+  "030a8f29342e0fe49ce337577dff9e47"
  ]
 }
