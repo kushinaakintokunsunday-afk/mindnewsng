@@ -5438,6 +5438,9 @@
   ],
   "france-s-macron-sees-ai-bringing-new-age-in-warfare": [
    "2026-12-10T16:51:52.926378+00:00"
+  ],
+  "us-house-passes-bill-seeking-to-ban-chinese-vehicle-imports": [
+   "2026-12-10T17:01:52.926549+00:00"
   ]
  },
  "days": {
@@ -5461,12 +5464,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 468
+  "2026-12-10": 469
  },
- "last_ts": "2026-12-10T16:51:52.926378+00:00",
+ "last_ts": "2026-12-10T17:01:52.926549+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e6883499bfe1e559be36f951b26256ac",
   "37dc22e2b9119996b17e025bb2146826",
   "359ba651ce427b5ca98389647f3848ff",
   "348b163623c65fcc03cf2e9da845001b",
@@ -5525,6 +5527,7 @@
   "03a30e5fdf809e20b2c8e0d7834d334a",
   "7b8da1fc37747508af6e6fc1a36f13db",
   "e66147eb8b65927d99ca635a46aa77cf",
-  "ba229605e81df54da6cbb89a4daf332f"
+  "ba229605e81df54da6cbb89a4daf332f",
+  "3176a5dae6bb744d00bf6e8e2e035173"
  ]
 }
