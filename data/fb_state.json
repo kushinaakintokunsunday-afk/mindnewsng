@@ -5303,6 +5303,9 @@
   ],
   "international-anti-corruption-day-cislac-expresses-worry-over-graft-in-public-fi": [
    "2026-12-10T09:21:52.918538+00:00"
+  ],
+  "kogi-school-abduction-police-confirm-number-of-abducted-students": [
+   "2026-12-10T09:31:52.918700+00:00"
   ]
  },
  "days": {
@@ -5326,12 +5329,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 423
+  "2026-12-10": 424
  },
- "last_ts": "2026-12-10T09:21:52.918538+00:00",
+ "last_ts": "2026-12-10T09:31:52.918700+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e8a7ca9f315c2e092793df02b2e46ba2",
   "0b3a831b594c876cb956388b95224218",
   "8d887d27722c32338f40c1f4447af5b9",
   "5a4cca1260660f0e3d16b47cf018caa0",
@@ -5390,6 +5392,7 @@
   "45828301f38ff52ff6afa12cdf3d7878",
   "9a80bc9fb9e333c74f47ac0a6157773a",
   "cffaf640dd576af19073c4d0a235be1a",
-  "bcdb13b47fff2fc02753366139a6bd62"
+  "bcdb13b47fff2fc02753366139a6bd62",
+  "09c9165f3f4de62493a7eafe5baeab84"
  ]
 }
