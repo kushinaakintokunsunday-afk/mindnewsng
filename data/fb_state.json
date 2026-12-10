@@ -5483,6 +5483,9 @@
   ],
   "oyebanji-urges-massive-turnout-for-saturday-s-lg-election-in-ekiti": [
    "2026-12-10T19:21:52.928950+00:00"
+  ],
+  "badenoch-gives-uk-pm-deadline-to-publish-man-city-meetings-dossier": [
+   "2026-12-10T19:31:52.929107+00:00"
   ]
  },
  "days": {
@@ -5506,12 +5509,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 483
+  "2026-12-10": 484
  },
- "last_ts": "2026-12-10T19:21:52.928950+00:00",
+ "last_ts": "2026-12-10T19:31:52.929107+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fb6d77431387d84a29b5874ee2f4b814",
   "694aae2ddf5e3f661f43480392df0218",
   "230e60ee3ff4ee1147c00af23b24bec6",
   "99385624c497077f10067a2329d192e8",
@@ -5570,6 +5572,7 @@
   "b5b0f6b5ffa51f220ac6ce425491a7b3",
   "023aeca278d369d85f804477511a6b31",
   "6428d507388c04dbdf697c816ff42482",
-  "bfdcade94df90175bfeb477b62679f18"
+  "bfdcade94df90175bfeb477b62679f18",
+  "80651cc08d3cb7a9cb95a0f2c5656a3b"
  ]
 }
