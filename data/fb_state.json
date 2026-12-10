@@ -5321,6 +5321,9 @@
   ],
   "inec-stakeholders-call-for-trust-reforms-in-electoral-process-ahead-of-2027-poll": [
    "2026-12-10T10:21:52.919520+00:00"
+  ],
+  "anthony-joshua-targets-tyson-fury-knockout": [
+   "2026-12-10T10:31:52.919713+00:00"
   ]
  },
  "days": {
@@ -5344,12 +5347,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 429
+  "2026-12-10": 430
  },
- "last_ts": "2026-12-10T10:21:52.919520+00:00",
+ "last_ts": "2026-12-10T10:31:52.919713+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d757ecbc98728987d15001e97b9e64b1",
   "b96192f71f35637b96809796edc4feca",
   "f7a15fe39a3013ac87b643c3c4828d2d",
   "6f670b8b78d54b9270e435f9f7789607",
@@ -5408,6 +5410,7 @@
   "53d8e00bc29ddaa9822c863685f33d9a",
   "5d29d060bea23c2fc7813380afad3829",
   "c32eec5ea65dfa64fcbd702f259f0952",
-  "3ea32bcb15ab40fdac0557c5194c368d"
+  "3ea32bcb15ab40fdac0557c5194c368d",
+  "e3216d8544645d5a4b6320ad8842527a"
  ]
 }
