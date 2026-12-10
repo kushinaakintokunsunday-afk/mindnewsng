@@ -5141,6 +5141,9 @@
   ],
   "ucl-porto-punish-wasteful-liverpool-with-late-anfield-winner": [
    "2026-12-10T00:21:52.909659+00:00"
+  ],
+  "nigeria-was-invited-to-g20-because-of-its-economic-importance-us-secretary-marco": [
+   "2026-12-10T00:31:52.909811+00:00"
   ]
  },
  "days": {
@@ -5164,12 +5167,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 369
+  "2026-12-10": 370
  },
- "last_ts": "2026-12-10T00:21:52.909659+00:00",
+ "last_ts": "2026-12-10T00:31:52.909811+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3af0487f483fd00553a50b8263e1b459",
   "d14db877686203f9823329ea55229740",
   "04653a3e4af77db5c66386044ca407e7",
   "9f1e816a8e48bb03be81c7b4218cfeff",
@@ -5228,6 +5230,7 @@
   "4e80fed54d69cf89cfb9bbd0bca2f606",
   "6771727a7fd7ee40253f2758be66a468",
   "a6338179cfe066df8080940f981f2561",
-  "cc47b692d294681f9eb3654b7c1cd411"
+  "cc47b692d294681f9eb3654b7c1cd411",
+  "30ead8c92cc3213d1276fe5c3be29258"
  ]
 }
