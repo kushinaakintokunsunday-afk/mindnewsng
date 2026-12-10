@@ -5375,6 +5375,9 @@
   ],
   "enugu-air-to-begin-direct-london-flight-from-enugu-airport": [
    "2026-12-10T13:21:52.922711+00:00"
+  ],
+  "putin-says-hopes-next-french-leader-will-ditch-anti-russian-rhetoric": [
+   "2026-12-10T13:31:52.922891+00:00"
   ]
  },
  "days": {
@@ -5398,12 +5401,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 447
+  "2026-12-10": 448
  },
- "last_ts": "2026-12-10T13:21:52.922711+00:00",
+ "last_ts": "2026-12-10T13:31:52.922891+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a6338179cfe066df8080940f981f2561",
   "cc47b692d294681f9eb3654b7c1cd411",
   "30ead8c92cc3213d1276fe5c3be29258",
   "3e7797d33018cbe6b3775a5a0ed87dcd",
@@ -5462,6 +5464,7 @@
   "586c47b0346aab1ddcd8e14c4a2b58c5",
   "109463def7a653672f37451ede1784cc",
   "fe84ba8f4876bd2d9029216ef2860f5d",
-  "3778c7ebc229495c3bcb7716c27f74c1"
+  "3778c7ebc229495c3bcb7716c27f74c1",
+  "715ec4d932713672661a24cc8bd00c40"
  ]
 }
