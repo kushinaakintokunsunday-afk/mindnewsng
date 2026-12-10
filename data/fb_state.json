@@ -5414,6 +5414,9 @@
   ],
   "tinubu-has-fought-corruption-more-than-past-administrations-efcc-chairman": [
    "2026-12-10T15:31:52.924962+00:00"
+  ],
+  "world-bank-group-partners-fcmb-on-msmes-with-40m-financing-agreement": [
+   "2026-12-10T15:41:52.925144+00:00"
   ]
  },
  "days": {
@@ -5437,12 +5440,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 460
+  "2026-12-10": 461
  },
- "last_ts": "2026-12-10T15:31:52.924962+00:00",
+ "last_ts": "2026-12-10T15:41:52.925144+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5945a588cdc036afae323450c9510bd4",
   "e535eff6b5f673df6560bf3316bb1c7b",
   "99716d6b5ca3570dc54c1bf43e587783",
   "3f2b21840a3fbf955016a2d359cb4014",
@@ -5501,6 +5503,7 @@
   "2b774c5f2e91561d2bcbd8c74c5e7666",
   "0990e5afd0a1d48d2c637c7c2b093dec",
   "5f1bcdc7095d421d96f559307121f1ba",
-  "743584487356c384e95b0451547c1f8c"
+  "743584487356c384e95b0451547c1f8c",
+  "eda1295bb88d280e5be63d1c9edaea21"
  ]
 }
