@@ -5132,6 +5132,9 @@
   ],
   "storm-kills-11-in-paraguay-as-president-declares-state-of-emergency": [
    "2026-12-09T23:51:52.909081+00:00"
+  ],
+  "nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock": [
+   "2026-12-10T00:01:52.909306+00:00"
   ]
  },
  "days": {
@@ -5154,12 +5157,12 @@
   "2026-12-02": 190,
   "2026-12-07": 78,
   "2026-12-08": 222,
-  "2026-12-09": 366
+  "2026-12-09": 366,
+  "2026-12-10": 367
  },
- "last_ts": "2026-12-09T23:51:52.909081+00:00",
+ "last_ts": "2026-12-10T00:01:52.909306+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bf3109266d65e9bf0907af8d930a3f49",
   "bcd33c068ad116370fc25543d2004233",
   "fe0c751698e7a356ce2638421efe9a28",
   "3af0487f483fd00553a50b8263e1b459",
@@ -5218,6 +5221,7 @@
   "f7a15fe39a3013ac87b643c3c4828d2d",
   "6f670b8b78d54b9270e435f9f7789607",
   "3fbdd2bab72bc8f9da63b3c3204b1cf1",
-  "4e80fed54d69cf89cfb9bbd0bca2f606"
+  "4e80fed54d69cf89cfb9bbd0bca2f606",
+  "6771727a7fd7ee40253f2758be66a468"
  ]
 }
