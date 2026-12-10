@@ -5558,6 +5558,9 @@
   ],
   "fury-vs-joshua-boxing-experts-reveal-predictions-for-heavyweight-battle": [
    "2026-12-10T23:31:52.933296+00:00"
+  ],
+  "hezbollah-calls-for-day-of-protest-against-lebanon-s-government": [
+   "2026-12-10T23:41:52.933479+00:00"
   ]
  },
  "days": {
@@ -5581,12 +5584,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 508
+  "2026-12-10": 509
  },
- "last_ts": "2026-12-10T23:31:52.933296+00:00",
+ "last_ts": "2026-12-10T23:41:52.933479+00:00",
  "nogood": 0,
  "img_hashes": [
-  "09c9165f3f4de62493a7eafe5baeab84",
   "53d8e00bc29ddaa9822c863685f33d9a",
   "5d29d060bea23c2fc7813380afad3829",
   "c32eec5ea65dfa64fcbd702f259f0952",
@@ -5645,6 +5647,7 @@
   "01f68e27c523ae4856a3afa6a2a22814",
   "030a8f29342e0fe49ce337577dff9e47",
   "5286496547a531e33f3e30daeda3a290",
-  "ef936677a5c376fc0d73ee242ebaf8c2"
+  "ef936677a5c376fc0d73ee242ebaf8c2",
+  "57cdc83e98ab21a797be8def2207ee67"
  ]
 }
