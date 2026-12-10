@@ -5210,6 +5210,9 @@
   ],
   "sultan-proposes-joint-intervention-to-end-plateau-killings": [
    "2026-12-10T04:11:52.913480+00:00"
+  ],
+  "lagos-unveils-completed-opebi-mende-ojota-link-bridge-to-motorists": [
+   "2026-12-10T04:21:52.913633+00:00"
   ]
  },
  "days": {
@@ -5233,12 +5236,11 @@
   "2026-12-07": 78,
   "2026-12-08": 222,
   "2026-12-09": 366,
-  "2026-12-10": 392
+  "2026-12-10": 393
  },
- "last_ts": "2026-12-10T04:11:52.913480+00:00",
+ "last_ts": "2026-12-10T04:21:52.913633+00:00",
  "nogood": 0,
  "img_hashes": [
-  "115f2a2b7ac20c626f0363f2f470322c",
   "aa4f1b2bf4fc9c40e92c98d860108fdc",
   "0dfdf046563bd5f232d82314b3c36121",
   "105a3d288c111daed9e2d43bdf0db584",
@@ -5297,6 +5299,7 @@
   "37dc22e2b9119996b17e025bb2146826",
   "359ba651ce427b5ca98389647f3848ff",
   "348b163623c65fcc03cf2e9da845001b",
-  "397f086482fb07c56a20f5b56ee62013"
+  "397f086482fb07c56a20f5b56ee62013",
+  "847b31c16cacd9e993901c20dcc4cc53"
  ]
 }
