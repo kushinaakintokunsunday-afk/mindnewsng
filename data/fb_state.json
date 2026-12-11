@@ -5735,6 +5735,9 @@
   ],
   "navy-defends-us-european-warships-in-nigerian-waters": [
    "2026-12-11T09:31:52.943506+00:00"
+  ],
+  "no-plan-to-postpone-2027-election-inec-counters-adc-fears": [
+   "2026-12-11T09:41:52.943654+00:00"
   ]
  },
  "days": {
@@ -5759,12 +5762,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 568
+  "2026-12-11": 569
  },
- "last_ts": "2026-12-11T09:31:52.943506+00:00",
+ "last_ts": "2026-12-11T09:41:52.943654+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c83079eaa6ffefc3b89a948210be8920",
   "f05cc9745b364153e756c5ae6b24efc0",
   "8b52d99a7d08313e07b5eff12696f297",
   "9cae38b8e8b5921f3ce24a3141d9e7d7",
@@ -5823,6 +5825,7 @@
   "453c4754b81c345cb7dbb0c3fe967c3d",
   "8990333b08ebce7247c59b631ed184fe",
   "cd19a799b8c6bac0fffa72dfb3e8be1f",
-  "00a90b75b5b4030b6df53532b81a8991"
+  "00a90b75b5b4030b6df53532b81a8991",
+  "9e8ac513b0a886cb4ad6b61a7470bc35"
  ]
 }
