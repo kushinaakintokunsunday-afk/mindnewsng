@@ -5912,6 +5912,9 @@
   ],
   "trump-awarded-honorary-fbi-agent-title-despite-felony-convictions": [
    "2026-12-11T19:21:52.953638+00:00"
+  ],
+  "yobe-emirate-begins-museum-cultural-centre-construction": [
+   "2026-12-11T19:31:52.953829+00:00"
   ]
  },
  "days": {
@@ -5936,12 +5939,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 627
+  "2026-12-11": 628
  },
- "last_ts": "2026-12-11T19:21:52.953638+00:00",
+ "last_ts": "2026-12-11T19:31:52.953829+00:00",
  "nogood": 0,
  "img_hashes": [
-  "aa11bf634aee3f0da99dd214dab4a4d0",
   "b5546d50914d79fefcf0608005fd4153",
   "c91b870ca9dc04ee3c4ea9753e0b2c1d",
   "7cafb83a93dec05875234c3e2509a443",
@@ -6000,6 +6002,7 @@
   "3e3031cf5c376d4129904904ab2ef4b3",
   "9a20237154fed2170f779539cf858293",
   "793918e37726e4751fe9cdb65c63987c",
-  "b8f1d59638f1bd332e9a1e9b1a04a1b0"
+  "b8f1d59638f1bd332e9a1e9b1a04a1b0",
+  "bc2950c4c1fc2d9fb924e70ca2f92f05"
  ]
 }
