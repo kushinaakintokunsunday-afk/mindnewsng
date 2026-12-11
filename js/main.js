@@ -96,27 +96,8 @@
     return text.replace(re, '<strong style="color:#ffe57b">$1</strong>');
   }
 
-  // Newsletter form
-  const newsletterForm = document.getElementById('newsletterForm');
-  const newsletterMsg = document.getElementById('newsletterMsg');
-  if (newsletterForm) {
-    newsletterForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = newsletterForm.querySelector('input[type="email"]');
-      if (email && email.value) {
-        if (newsletterMsg) {
-          newsletterMsg.textContent = 'Thank you for subscribing! You\'ll receive our next update.';
-          newsletterMsg.className = 'form-msg success';
-        }
-        email.value = '';
-      } else {
-        if (newsletterMsg) {
-          newsletterMsg.textContent = 'Please enter a valid email address.';
-          newsletterMsg.className = 'form-msg error';
-        }
-      }
-    });
-  }
+  // Newsletter capture was removed until a real provider is connected, so the
+  // page no longer shows a success message it cannot honour.
 
   // Keyboard shortcut: Escape to close search
   document.addEventListener('keydown', (e) => {
@@ -147,4 +128,48 @@
     toggleBtt();
     backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
+
+  // ── GA4 events (measurement only; no collection filters, no ID change) ──
+  const track = (name, params) => {
+    if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+  };
+  const once = (key, fn) => {
+    const k = 'mn_' + key;
+    try {
+      if (sessionStorage.getItem(k)) return;
+      sessionStorage.setItem(k, '1');
+    } catch (e) { /* storage blocked: fall through and fire once per load */ }
+    fn();
+  };
+  const pagePath = location.pathname;
+
+  if (document.querySelector('.article-content')) {
+    setTimeout(() => once('article_read_30s', () => track('article_read_30s', { page_path: pagePath })), 30000);
+  }
+
+  let scrolled90 = false;
+  window.addEventListener('scroll', () => {
+    if (scrolled90) return;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if (h > 0 && window.scrollY / h >= 0.9) {
+      scrolled90 = true;
+      once('scroll_90', () => track('scroll_90', { page_path: pagePath }));
+    }
+  }, { passive: true });
+
+  document.addEventListener('click', (e) => {
+    const target = e.target;
+    if (target && target.closest && target.closest('.ad, ins.adsbygoogle')) {
+      once('ad_click', () => track('ad_click', { page_path: pagePath }));
+      return;
+    }
+    const a = target && target.closest ? target.closest('a[href]') : null;
+    if (!a) return;
+    let u;
+    try { u = new URL(a.getAttribute('href'), location.href); } catch (err) { return; }
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return;
+    if (u.hostname === location.hostname) return;
+    once('outbound_click', () => track('outbound_click', { link_url: u.href, link_domain: u.hostname, page_path: pagePath }));
+  }, true);
+
 })();
