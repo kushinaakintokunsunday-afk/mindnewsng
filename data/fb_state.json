@@ -5813,6 +5813,9 @@
   ],
   "industry-to-spotlight-ai-digital-transformation": [
    "2026-12-11T13:51:52.948183+00:00"
+  ],
+  "umahi-varsity-inducts-12-nursing-graduates-warns-against-japa": [
+   "2026-12-11T14:01:52.948318+00:00"
   ]
  },
  "days": {
@@ -5837,12 +5840,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 594
+  "2026-12-11": 595
  },
- "last_ts": "2026-12-11T13:51:52.948183+00:00",
+ "last_ts": "2026-12-11T14:01:52.948318+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9dcf9cbf70e085059bb8e6a9a20ed7c8",
   "79262aea13aed1bd72a59b6e03aa54ae",
   "7cf5d07d047733ebfd678950c7b8c560",
   "3e3031cf5c376d4129904904ab2ef4b3",
@@ -5901,6 +5903,7 @@
   "0ba13fc40c9af350474685c149203b07",
   "5cd342ef1a86b44f919d7a50529a72ab",
   "ece8fda81954365c9b4063940679f1b9",
-  "5813d43f2ffce62c7ca07f15d69c2dfe"
+  "5813d43f2ffce62c7ca07f15d69c2dfe",
+  "4c9c6c303f3f48c904c961f58741b933"
  ]
 }
