@@ -5663,6 +5663,9 @@
   ],
   "jonathan-s-2015-example-inspired-my-concession-to-barrow-gambian-opposition-lead": [
    "2026-12-11T05:31:52.939400+00:00"
+  ],
+  "13-parties-to-unveil-consensus-presidential-candidate-jan-4": [
+   "2026-12-11T05:41:52.939554+00:00"
   ]
  },
  "days": {
@@ -5687,12 +5690,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 544
+  "2026-12-11": 545
  },
- "last_ts": "2026-12-11T05:31:52.939400+00:00",
+ "last_ts": "2026-12-11T05:41:52.939554+00:00",
  "nogood": 0,
  "img_hashes": [
-  "03a30e5fdf809e20b2c8e0d7834d334a",
   "7b8da1fc37747508af6e6fc1a36f13db",
   "e66147eb8b65927d99ca635a46aa77cf",
   "ba229605e81df54da6cbb89a4daf332f",
@@ -5751,6 +5753,7 @@
   "300401de981bbfa225927be7fc983d5d",
   "a8cc37ca718f4cc413d3e754e9220768",
   "c843590910d2bd371cbc39f9243048fa",
-  "45b1266240b5a47fb89ac8a84ac82e62"
+  "45b1266240b5a47fb89ac8a84ac82e62",
+  "5d41202c269d21998fdf6528d12ea425"
  ]
 }
