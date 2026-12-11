@@ -5600,6 +5600,9 @@
   ],
   "why-atiku-s-petrol-subsidy-pledge-is-absent-from-adc-manifesto": [
    "2026-12-11T02:01:52.935811+00:00"
+  ],
+  "eu-states-agree-deal-to-fast-track-military-movement-across-europe": [
+   "2026-12-11T02:11:52.935950+00:00"
   ]
  },
  "days": {
@@ -5624,12 +5627,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 523
+  "2026-12-11": 524
  },
- "last_ts": "2026-12-11T02:01:52.935811+00:00",
+ "last_ts": "2026-12-11T02:11:52.935950+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1a2d9110bea76a7f3152c5b48c567de5",
   "586c47b0346aab1ddcd8e14c4a2b58c5",
   "109463def7a653672f37451ede1784cc",
   "fe84ba8f4876bd2d9029216ef2860f5d",
@@ -5688,6 +5690,7 @@
   "e175f5cd4356a43932c30c26bf855132",
   "3071aebf162104be2fbabde9c14deffe",
   "d39db57d6d06c816676206a0dd0b0d55",
-  "9dcf9cbf70e085059bb8e6a9a20ed7c8"
+  "9dcf9cbf70e085059bb8e6a9a20ed7c8",
+  "79262aea13aed1bd72a59b6e03aa54ae"
  ]
 }
