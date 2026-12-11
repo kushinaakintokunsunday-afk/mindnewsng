@@ -5942,6 +5942,9 @@
   ],
   "eksiec-begins-distribution-of-election-materials-assures-residents-of-credible-e": [
    "2026-12-11T21:01:52.955328+00:00"
+  ],
+  "trump-says-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap": [
+   "2026-12-11T21:11:52.955470+00:00"
   ]
  },
  "days": {
@@ -5966,12 +5969,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 637
+  "2026-12-11": 638
  },
- "last_ts": "2026-12-11T21:01:52.955328+00:00",
+ "last_ts": "2026-12-11T21:11:52.955470+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b64bf221017d6a6ffc60807362a411a2",
   "453c4754b81c345cb7dbb0c3fe967c3d",
   "8990333b08ebce7247c59b631ed184fe",
   "cd19a799b8c6bac0fffa72dfb3e8be1f",
@@ -6030,6 +6032,7 @@
   "2d1db89ce1594ce6859fed603877872f",
   "f700eac29999ef678b1f92d139a69ec3",
   "3d0063baa73c06a32abbbac1b19d958b",
-  "ef1f458df0849ba11ae73454850d7c3f"
+  "ef1f458df0849ba11ae73454850d7c3f",
+  "352b58cc24ea6841c0549114a2ced7dc"
  ]
 }
