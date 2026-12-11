@@ -5627,6 +5627,9 @@
   ],
   "obi-kwankwaso-suspend-jigawa-visit-over-bad-weather": [
    "2026-12-11T03:31:52.937311+00:00"
+  ],
+  "nigeria-pursues-cybercrime-case-against-two-radio-journalists": [
+   "2026-12-11T03:41:52.937528+00:00"
   ]
  },
  "days": {
@@ -5651,12 +5654,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 532
+  "2026-12-11": 533
  },
- "last_ts": "2026-12-11T03:31:52.937311+00:00",
+ "last_ts": "2026-12-11T03:41:52.937528+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9fd40f43809d748b25e084a7ae97a99d",
   "5638ddee8264f3ac36d9a6dad0293757",
   "7a8bd81798068ed36f42e26f7f2d2394",
   "8844a20a1da7093368ce3fe9aba82a5b",
@@ -5715,6 +5717,7 @@
   "f45b423e40d0396dc6aa95cb12c3df99",
   "143e4459fddf6a2bb2b968d7e6094a70",
   "e16f09414bd64525c87269e67b619d1e",
-  "82662ea309d9ed200c93c0a5a14f3a03"
+  "82662ea309d9ed200c93c0a5a14f3a03",
+  "1467f829a06cdaa81f454bc396bdb6fd"
  ]
 }
