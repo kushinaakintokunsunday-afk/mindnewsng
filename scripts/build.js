@@ -34,6 +34,11 @@ const SITE = {
 
   adsense: 'ca-pub-7585642142236720',
 
+  // Real AdSense slot IDs, keyed by unit size, e.g. { '300x250': '1234567890' }.
+  // Leave empty to let Auto ads serve. Never derive slot IDs from the size:
+  // fake IDs make AdSense return HTTP 400 and no ad is filled.
+  adsenseSlots: {},
+
   // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX).
 
   // Create a free property at analytics.google.com and paste the ID here.
@@ -587,7 +592,11 @@ function newsArticleSchema(article, cat) {
 
   const pubDate = new Date(article.date).toISOString();
 
-  const author = cleanAuthorName(article);
+  const modRaw = article.updated || article.date;
+
+  const modDate = isNaN(new Date(modRaw).getTime()) ? pubDate : new Date(modRaw).toISOString();
+
+  const author = articleAuthor(article);
 
   const authorUrl = absUrl(`/authors/${slugify(author)}.html`);
 
@@ -607,7 +616,7 @@ function newsArticleSchema(article, cat) {
 
     datePublished: pubDate,
 
-    dateModified: pubDate,
+    dateModified: modDate,
 
     articleSection: cat,
 
@@ -659,9 +668,23 @@ function breadcrumbSchema(items) {
 
 
 
-function authorSchema(author, articles) {
+function authorSchema(author, articles, isSource = false) {
 
-  const data = {
+  const data = isSource ? {
+
+    '@context': 'https://schema.org',
+
+    '@type': 'Organization',
+
+    name: author,
+
+    url: absUrl(`/authors/${slugify(author)}.html`),
+
+    description: `${author} is a news source credited on Mindnewsng for ${articles.length} stor${articles.length === 1 ? 'y' : 'ies'}.`,
+
+    publishingPrinciples: absUrl('/editorial-policy.html'),
+
+  } : {
 
     '@context': 'https://schema.org',
 
@@ -718,6 +741,93 @@ function cleanAuthorName(article) {
 
 }
 
+// Byline for the article page and NewsArticle schema. Syndicated feed stories
+// are published by our desk; the publisher is credited in the visible source
+// link and in sourceOrganization, never as a person byline.
+function articleAuthor(article) {
+
+  return 'Mindnewsng Desk';
+
+}
+
+// Publisher name for the visible attribution link (empty when unknown/hidden).
+function articleSource(article) {
+
+  const src = String((article && article.source) || '').trim();
+
+  if (!src || /google news/i.test(src) || isBannedSourceName(src)) return '';
+
+  return src;
+
+}
+
+// Only original, manually published pieces are indexable. Verbatim feed
+// copies stay live for social traffic but are noindexed (see Phase 2 rule).
+function isOriginalArticle(article) {
+
+  if (!article) return false;
+
+  if (article.manual === true || article.original === true) return true;
+
+  if (article.source === 'Mindnewsng') return true;
+
+  // Pieces written by our newsroom for a source we are crediting.
+  return String(article.author || '').trim() === 'Mindnewsng Newsroom';
+
+}
+
+function articleIndexable(article) {
+
+  return isOriginalArticle(article);
+
+}
+
+// Group same-event headlines so "Related articles" and sitemaps do not show
+// five rewrites of one story.
+const TITLE_STOP = new Set(['with', 'from', 'that', 'this', 'after', 'over', 'into', 'says', 'amid', 'news', 'breaking', 'update', 'video', 'your', 'their', 'about', 'will', 'have', 'been', 'more', 'than', 'what', 'when', 'where', 'which', 'while', 'they', 'them', 'also', 'just']);
+
+function titleSignature(article) {
+
+  const words = String((article && article.title) || '').toLowerCase()
+
+    .replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)
+
+    .filter(w => w.length > 3 && !TITLE_STOP.has(w));
+
+  return words.sort().slice(0, 7).join('-');
+
+}
+
+function relatedArticles(article, allArticles, limit = 8) {
+
+  const cat = articleCategory(article);
+
+  const used = new Set([titleSignature(article)]);
+
+  const out = [];
+
+  for (const a of allArticles) {
+
+    if (a.id === article.id || a.slug === article.slug) continue;
+
+    if (articleCategory(a) !== cat) continue;
+
+    const sig = titleSignature(a);
+
+    if (!sig || used.has(sig)) continue;
+
+    used.add(sig);
+
+    out.push(a);
+
+    if (out.length >= limit) break;
+
+  }
+
+  return out;
+
+}
+
 
 
 function authorsNames(articles) {
@@ -733,6 +843,22 @@ function authorsNames(articles) {
   }
 
   return Object.keys(merged);
+
+}
+
+// Our own bylines (indexable author profiles). Anything else is a publisher
+// we credit as a source: its archive page stays live but is noindexed.
+const DESK_NAMES = new Set(['Mindnewsng Desk', 'Mindnewsng Staff', 'Mindnewsng Newsroom', 'MindnewsNG', 'Mindnewsng']);
+
+function isSourcePage(name) {
+
+  return !DESK_NAMES.has(String(name || '').trim());
+
+}
+
+function authorPageIndexable(name) {
+
+  return !isSourcePage(name);
 
 }
 
@@ -948,7 +1074,7 @@ function adsenseScript() {
 
   if (!SITE.adsense) return '';
 
-  return `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(SITE.adsense)}" crossorigin="anonymous"></script>`;
+  return `<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><link rel="dns-prefetch" href="https://pagead2.googlesyndication.com"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(SITE.adsense)}" crossorigin="anonymous"></script>`;
 
 }
 
@@ -961,6 +1087,8 @@ function analyticsScript() {
   if (!/^G-[A-Z0-9]{6,}$/.test(id)) return ''; // unset or placeholder - skip snippet
 
   return `
+
+    <link rel="preconnect" href="https://www.googletagmanager.com">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=${esc(id)}"></script>
 
@@ -983,12 +1111,18 @@ function analyticsScript() {
 function adBlock(size = '728x90') {
 
   // AdSense-ready: set SITE.adsense to "ca-pub-XXXX" to serve real ads.
+  // Slot IDs must come from the AdSense dashboard. Size-derived IDs (72890,
+  // 300250) are invalid and make Google return HTTP 400.
 
   if (SITE.adsense) {
 
+    const slot = (SITE.adsenseSlots || {})[size];
+
+    if (!slot) return ''; // no verified slot: let Auto ads fill the page
+
     const dims = size.split('x').map(Number);
 
-    return `<div class="ad"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:inline-block;width:${dims[0]}px;height:${dims[1]}px" data-ad-client="${esc(SITE.adsense)}" data-ad-slot="${size.replace('x', '').padEnd(5, '0')}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>`;
+    return `<div class="ad"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block;width:100%;max-width:${dims[0]}px;height:${dims[1]}px" data-ad-client="${esc(SITE.adsense)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>`;
 
   }
 
@@ -1162,19 +1296,52 @@ function buildSeoPages(articles) {
 
 
 
-  // Sitemap
+  // Sitemap: indexable pages only. Syndicated feed copies stay live (HTTP 200)
+  // for social traffic but are noindexed and therefore excluded here.
 
-  const urls = [
+  const today = new Date().toISOString().slice(0, 10);
 
-    '/', '/about.html', '/contact.html', '/privacy.html', '/terms.html', '/editorial-policy.html', '/authors/index.html',
+  const pageUrls = ['/', '/about.html', '/contact.html', '/privacy.html', '/terms.html', '/editorial-policy.html', '/authors/index.html']
 
-    ...CATEGORIES.map(c => `/pages/${slugify(c)}.html`),
+    .map(u => ({ loc: u, lastmod: today }));
 
-    ...articles.map(a => `/articles/${a.slug}.html`),
+  const sectionUrls = CATEGORIES.map(c => ({ loc: `/pages/${slugify(c)}.html`, lastmod: today }));
 
-    ...authorsNames(articles).map(name => `/authors/${slugify(name)}.html`),
+  const seenArticleSlugs = new Set();
 
-  ];
+  const articleUrls = [];
+
+  for (const a of articles) {
+
+    if (!articleIndexable(a) || !a.slug || seenArticleSlugs.has(a.slug)) continue;
+
+    seenArticleSlugs.add(a.slug);
+
+    const d = new Date(a.updated || a.date);
+
+    articleUrls.push({ loc: `/articles/${a.slug}.html`, lastmod: isNaN(d.getTime()) ? today : d.toISOString().slice(0, 10) });
+
+  }
+
+  const seenAuthorSlugs = new Set();
+
+  const authorUrls = [];
+
+  for (const name of authorsNames(articles)) {
+
+    if (!authorPageIndexable(name)) continue;
+
+    const as = slugify(name);
+
+    if (seenAuthorSlugs.has(as)) continue;
+
+    seenAuthorSlugs.add(as);
+
+    authorUrls.push({ loc: `/authors/${as}.html`, lastmod: today });
+
+  }
+
+  const urls = [...pageUrls, ...sectionUrls, ...articleUrls, ...authorUrls];
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 
@@ -1182,7 +1349,7 @@ function buildSeoPages(articles) {
 
   ${urls.map(u => `
 
-  <url><loc>${SITE.url}${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
+  <url><loc>${SITE.url}${u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join('\n')}
 
 </urlset>`;
 
@@ -1201,6 +1368,8 @@ function buildSeoPages(articles) {
   const cutoff = Date.now() - 48 * 60 * 60 * 1000;
 
   const newsArts = articles.filter(a => {
+
+    if (!articleIndexable(a)) return false;
 
     const t = new Date(a.date).getTime();
 
@@ -1686,7 +1855,7 @@ function buildIndex(articles) {
 
                 ${adBlock('300x250')}
 
-                <div class="section-headline sidebar-headline"><h2 class="section-title">Trending Now</h2></div>
+                <div class="section-headline sidebar-headline"><h2 class="section-title">Latest headlines</h2></div>
 
                 <div class="trending-list">
 
@@ -1696,29 +1865,11 @@ function buildIndex(articles) {
 
                 ${adBlock('300x250')}
 
-                <div class="section-headline sidebar-headline"><h2 class="section-title">Most Read</h2></div>
+                <div class="section-headline sidebar-headline"><h2 class="section-title">Editor's picks</h2></div>
 
                 <div class="trending-list">
 
                     ${mostShared.slice(0, 5).map((a, i) => trendingItem(a, i)).join('\n')}
-
-                </div>
-
-                <div class="newsletter-box">
-
-                    <h3>Get the latest news in your inbox</h3>
-
-                    <p>Subscribe to Mindnewsng for daily updates.</p>
-
-                    <form id="newsletterForm" class="newsletter-form">
-
-                        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
-
-                        <button type="submit" class="btn">Subscribe</button>
-
-                    </form>
-
-                    <p class="form-msg" id="newsletterMsg"></p>
 
                 </div>
 
@@ -1760,7 +1911,7 @@ function buildIndex(articles) {
 
             <a href="rooted-praying.html" class="fe-card">
 
-                <img src="images/cover_rooted.png" alt="Rooted &amp; Praying cover" loading="lazy">
+                <img src="images/cover_rooted_480.webp" alt="Rooted &amp; Praying cover" width="480" height="480" loading="lazy" decoding="async">
 
                 <div class="fe-body">
 
@@ -2018,24 +2169,6 @@ function buildCategoryPage(category, articles) {
 
                 ${adBlock('300x250')}
 
-                <div class="newsletter-box">
-
-                    <h3>Stay Updated</h3>
-
-                    <p>Get ${category.toLowerCase()} news in your inbox.</p>
-
-                    <form id="newsletterForm" class="newsletter-form">
-
-                        <input type="email" placeholder="Your email" required>
-
-                        <button type="submit" class="btn">Subscribe</button>
-
-                    </form>
-
-                    <p class="form-msg" id="newsletterMsg"></p>
-
-                </div>
-
             </aside>
 
         </div>
@@ -2068,15 +2201,9 @@ function buildArticlePage(article, allArticles) {
 
   const cat = articleCategory(article);
 
-  const related = allArticles
+  const related = relatedArticles(article, allArticles, 8);
 
-    .filter(a => a.id !== article.id && articleCategory(a) === cat)
-
-    .slice(0, 8);
-
-  const bodyText = String(article.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  const isThinContent = !article.manual && bodyText.split(/\s+/).filter(Boolean).length < 120;
-  const robotsMeta = isThinContent ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+  const robotsMeta = articleIndexable(article) ? 'index, follow, max-image-preview:large' : 'noindex, follow';
 
 
 
@@ -2140,6 +2267,8 @@ function buildArticlePage(article, allArticles) {
 
     ${newsArticleSchema(article, cat)}
 
+    ${/^https?:/i.test(articleImage(article, 1200, 675)) && !/placehold\.co/.test(articleImage(article, 1200, 675)) ? `<link rel="preload" as="image" href="${esc(articleImage(article, 1200, 675))}" fetchpriority="high">` : ''}
+
 </head>
 
 <body>
@@ -2172,9 +2301,9 @@ function buildArticlePage(article, allArticles) {
 
                 <div class="article-meta">
 
-                    <span class="meta-author">By <a href="../authors/${slugify(cleanAuthorName(article))}.html" class="author-link">${esc(cleanAuthorName(article))}</a></span>
+                    <span class="meta-author">By <a href="../authors/${slugify(articleAuthor(article))}.html" class="author-link">${esc(articleAuthor(article))}</a></span>
 
-                    ${(!isBannedSourceName(article.source) && article.source) ? `<span class="meta-source">${esc(article.source)}</span>` : ''}
+                    ${articleSource(article) ? `<span class="meta-source">Source: ${esc(articleSource(article))}</span>` : ''}
 
                     <span class="meta-date">${formatDate(article.date)}</span>
 
@@ -2188,13 +2317,13 @@ function buildArticlePage(article, allArticles) {
 
             <div class="article-featured-img">
 
-                <img src="${esc(articleImage(article, 800, 450))}" alt="${esc(article.title)}" width="800" height="450" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <img src="${esc(articleImage(article, 1200, 675))}" alt="${esc(article.title)}" width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" onload="if(this.naturalWidth&&this.naturalWidth<500){this.style.display='none';this.nextElementSibling.style.display='flex'}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
 
                 <div class="img-fallback article-img-fb" style="display:none">MINDNEWSNG</div>
 
             </div>
 
-            ${article.source ? `<div class="photo-credit">Photo: ${esc(article.source)}</div>` : ''}
+            ${articleSource(article) && /^https?:/i.test(article.image || '') ? `<div class="photo-credit">Photo: ${esc(articleSource(article))}</div>` : ''}
 
 
 
@@ -2205,6 +2334,8 @@ function buildArticlePage(article, allArticles) {
                 ${articleBody(article)}
 
             </div>
+
+            ${articleSource(article) && article.url && /^https?:/i.test(article.url) ? `<p class="source-link">Read the original report at <a href="${esc(article.url)}" target="_blank" rel="noopener nofollow">${esc(articleSource(article))}</a>.</p>` : ''}
 
 
 
@@ -2224,7 +2355,7 @@ function buildArticlePage(article, allArticles) {
 
             <div class="ebook-promo">
 
-                <img src="../images/cover_rooted.png" alt="Rooted &amp; Praying &mdash; Christian Parenting Guide" loading="lazy">
+                <img src="../images/cover_rooted_192.webp" alt="Rooted &amp; Praying &mdash; Christian Parenting Guide" width="96" height="96" loading="lazy" decoding="async">
 
                 <div class="ebook-promo-body">
 
@@ -2294,7 +2425,11 @@ function buildArticlePage(article, allArticles) {
 
   fs.mkdirSync(path.join(OUT, 'articles'), { recursive: true });
 
-  fs.writeFileSync(path.join(OUT, 'articles', `${article.slug}.html`), html);
+  const articleFile = path.join(OUT, 'articles', `${article.slug}.html`);
+
+  if (fs.existsSync(articleFile)) { console.warn(`  [skip duplicate slug] ${article.slug}`); return; }
+
+  fs.writeFileSync(articleFile, html);
 
 }
 
@@ -2394,9 +2529,9 @@ function buildAuthorPages(articles) {
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Our Journalists - ${SITE.name}</title>
+    <title>Our Newsroom &amp; Sources - ${SITE.name}</title>
 
-    ${seoTags({ title: `Our Journalists - ${SITE.name}`, description: `Meet the journalists reporting for ${SITE.name}. Read articles by our named reporters and editorial team.`, path: '/authors/index.html' })}
+    ${seoTags({ title: `Our Newsroom & Sources - ${SITE.name}`, description: `Meet the Mindnewsng editorial team and the news organisations we credit as sources for syndicated stories.`, path: '/authors/index.html' })}
 
     <meta name="theme-color" content="#db0000">
 
@@ -2468,9 +2603,9 @@ function buildAuthorPages(articles) {
 
         <div class="page-hero">
 
-            <h1>Our Journalists</h1>
+            <h1>Our Newsroom &amp; Sources</h1>
 
-            <p>Meet the reporters and editorial team behind ${SITE.name}</p>
+            <p>The Mindnewsng editorial team and the publishers we credit as sources</p>
 
         </div>
 
@@ -2510,7 +2645,13 @@ function buildAuthorPages(articles) {
 
     const sorted = sortNewest(list);
 
-    const desc = `${name} is a journalist at Mindnewsng covering ${sorted[0] ? articleCategory(sorted[0]).toLowerCase() : 'news'} and more. Read ${name}'s latest articles.`;
+    const sourcePage = isSourcePage(name);
+
+    const shown = sourcePage ? sorted.slice(0, 50) : sorted;
+
+    const desc = sourcePage
+      ? `Stories published on Mindnewsng with ${name} credited as the source. Showing the latest ${shown.length} of ${sorted.length}.`
+      : `${name} writes for Mindnewsng, covering ${sorted[0] ? articleCategory(sorted[0]).toLowerCase() : 'news'} and more. Read the latest articles.`;
 
     const html = `<!DOCTYPE html>
 
@@ -2522,9 +2663,9 @@ function buildAuthorPages(articles) {
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>${esc(name)} - Author profile - ${SITE.name}</title>
+    <title>${esc(name)} - ${sourcePage ? 'Source archive' : 'Author profile'} - ${SITE.name}</title>
 
-    ${seoTags({ title: `${name} - ${SITE.name}`, description: desc, path: `/authors/${slug}.html`, type: 'profile' })}
+    ${seoTags({ title: `${name} - ${SITE.name}`, description: desc, path: `/authors/${slug}.html`, type: 'profile', robots: sourcePage ? 'noindex, follow' : 'index, follow, max-image-preview:large' })}
 
     <meta name="theme-color" content="#db0000">
 
@@ -2542,7 +2683,7 @@ function buildAuthorPages(articles) {
 
     ${orgSchema()}
 
-    ${authorSchema(name, list)}
+    ${authorSchema(name, list, sourcePage)}
 
 </head>
 
@@ -2604,7 +2745,7 @@ function buildAuthorPages(articles) {
 
                 <h1>${esc(name)}</h1>
 
-                <p>Journalist at ${SITE.name} &middot; ${sorted.length} article${sorted.length === 1 ? '' : 's'}</p>
+                <p>${sourcePage ? 'News source' : 'Journalist'} at ${SITE.name} &middot; ${sorted.length} ${sourcePage ? 'stor' + (sorted.length === 1 ? 'y' : 'ies') : 'article' + (sorted.length === 1 ? '' : 's')}</p>
 
             </div>
 
@@ -2614,13 +2755,15 @@ function buildAuthorPages(articles) {
 
             <div class="main-column">
 
-                <div class="section-headline"><h2 class="section-title">Latest by ${esc(name)}</h2></div>
+                <div class="section-headline"><h2 class="section-title">${sourcePage ? 'Latest from' : 'Latest by'} ${esc(name)}</h2></div>
 
                 <div class="article-column">
 
-                    ${sorted.map(a => articleCard(a, 'full')).join('\n')}
+                    ${shown.map(a => articleCard(a, 'full')).join('\n')}
 
                 </div>
+
+                ${sourcePage && sorted.length > shown.length ? `<p class="source-note">Showing the latest ${shown.length} of ${sorted.length} stories. <a href="../index.html">Browse all sections</a>.</p>` : ''}
 
             </div>
 
@@ -2628,7 +2771,7 @@ function buildAuthorPages(articles) {
 
                 ${adBlock('300x250')}
 
-                <div class="section-headline sidebar-headline"><h2 class="section-title">Trending Now</h2></div>
+                <div class="section-headline sidebar-headline"><h2 class="section-title">Latest headlines</h2></div>
 
                 <div class="trending-list">
 
@@ -2675,6 +2818,8 @@ function buildStaticPages() {
     <meta name="description" content="About Mindnewsng - a Nigerian digital newspaper delivering accurate, timely breaking news, politics, business, sports and world news.">
 
     <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="${SITE.url}/about.html">
 
     <meta name="theme-color" content="#db0000">
 
@@ -2764,6 +2909,8 @@ function buildStaticPages() {
 
     <meta name="robots" content="index, follow">
 
+    <link rel="canonical" href="${SITE.url}/contact.html">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -2843,6 +2990,8 @@ function buildStaticPages() {
     <meta name="description" content="How Mindnewsng collects, uses and protects your data, including cookies, Google AdSense advertising and your rights.">
 
     <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="${SITE.url}/privacy.html">
 
     <meta name="theme-color" content="#db0000">
 
@@ -2959,6 +3108,8 @@ function buildStaticPages() {
     <meta name="description" content="Terms of use for mindnewsng.com - content licensing, disclaimers, ebook purchases via Selar and governing law.">
 
     <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="${SITE.url}/terms.html">
 
     <meta name="theme-color" content="#db0000">
 
@@ -3198,6 +3349,10 @@ function buildStaticPages() {
 
     <meta name="description" content="Practical ebooks and prompt packs by Mindnewsng - grow your small business, go viral on TikTok and start your YouTube channel. Secure checkout via Selar with card, bank transfer and USSD.">
 
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="${SITE.url}/store.html">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -3280,7 +3435,7 @@ function buildStaticPages() {
 
             <div class="store-card">
 
-                <img src="images/cover_rooted.png" alt="Rooted &amp; Praying cover" loading="lazy">
+                <img src="images/cover_rooted_480.webp" alt="Rooted &amp; Praying cover" width="480" height="480" loading="lazy" decoding="async">
 
                 <div class="sc-body">
 
