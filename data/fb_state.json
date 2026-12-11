@@ -5972,6 +5972,9 @@
   ],
   "court-sentences-pastor-to-two-years-for-trafficking-seven-children": [
    "2026-12-11T22:41:52.957046+00:00"
+  ],
+  "nuprc-targets-90-day-approval-for-oil-gas-development-plans": [
+   "2026-12-11T22:51:52.957177+00:00"
   ]
  },
  "days": {
@@ -5996,12 +5999,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 647
+  "2026-12-11": 648
  },
- "last_ts": "2026-12-11T22:41:52.957046+00:00",
+ "last_ts": "2026-12-11T22:51:52.957177+00:00",
  "nogood": 0,
  "img_hashes": [
-  "486d034171a4c739e10191876cb4da53",
   "3b89fd7f7b7347512bfc1963b7b4d420",
   "f03848f1c44b9f4f55ceabf3d6fae173",
   "f33d19292ba4ae1dda3fcdd54919bc93",
@@ -6060,6 +6062,7 @@
   "b8b8786e4c4508759a493d10f92b2348",
   "a5f7fa116e450266ae5c72eea8216654",
   "0d4863cc3994c95708b0b19b90b0a96d",
-  "f4ec63564eacada77141870bed23a0b0"
+  "f4ec63564eacada77141870bed23a0b0",
+  "3e920dc7043f87829c430631fa83d19a"
  ]
 }
