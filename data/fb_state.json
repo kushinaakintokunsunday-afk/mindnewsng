@@ -5711,6 +5711,9 @@
   ],
   "navy-to-deploy-19-warships-for-maritime-exercise-defends-foreign-warships-in-nig": [
    "2026-12-11T08:11:52.942102+00:00"
+  ],
+  "anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment": [
+   "2026-12-11T08:21:52.942266+00:00"
   ]
  },
  "days": {
@@ -5735,12 +5738,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 560
+  "2026-12-11": 561
  },
- "last_ts": "2026-12-11T08:11:52.942102+00:00",
+ "last_ts": "2026-12-11T08:21:52.942266+00:00",
  "nogood": 0,
  "img_hashes": [
-  "80651cc08d3cb7a9cb95a0f2c5656a3b",
   "1b173b3e483a541d294f87596ba06212",
   "f5622c7312e92f795d1e67cef4a0419e",
   "519a5719924bc823c5a32e6796ce9713",
@@ -5799,6 +5801,7 @@
   "b5546d50914d79fefcf0608005fd4153",
   "c91b870ca9dc04ee3c4ea9753e0b2c1d",
   "7cafb83a93dec05875234c3e2509a443",
-  "2e133d4c7dc581fa62e07068db1bdb95"
+  "2e133d4c7dc581fa62e07068db1bdb95",
+  "0378943fb08fe0b5caf27e859f1dd54e"
  ]
 }
