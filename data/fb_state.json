@@ -5717,6 +5717,9 @@
   ],
   "us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans": [
    "2026-12-11T08:31:52.942462+00:00"
+  ],
+  "protecting-democratic-governance-and-the-rule-of-law-by-wale-osofisan": [
+   "2026-12-11T08:41:52.942614+00:00"
   ]
  },
  "days": {
@@ -5741,12 +5744,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 562
+  "2026-12-11": 563
  },
- "last_ts": "2026-12-11T08:31:52.942462+00:00",
+ "last_ts": "2026-12-11T08:41:52.942614+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f5622c7312e92f795d1e67cef4a0419e",
   "519a5719924bc823c5a32e6796ce9713",
   "f840d5409a004330ad3aa0ae3797316f",
   "8a98b3234497cdd7ef1c203152d527d6",
@@ -5805,6 +5807,7 @@
   "7cafb83a93dec05875234c3e2509a443",
   "2e133d4c7dc581fa62e07068db1bdb95",
   "0378943fb08fe0b5caf27e859f1dd54e",
-  "2fac9eb58dc427f54086afc96120cdd5"
+  "2fac9eb58dc427f54086afc96120cdd5",
+  "b64bf221017d6a6ffc60807362a411a2"
  ]
 }
