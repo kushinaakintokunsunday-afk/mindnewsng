@@ -5738,6 +5738,9 @@
   ],
   "no-plan-to-postpone-2027-election-inec-counters-adc-fears": [
    "2026-12-11T09:41:52.943654+00:00"
+  ],
+  "the-letter-obasanjo-never-wrote-by-azu-ishiekwene": [
+   "2026-12-11T09:51:52.943789+00:00"
   ]
  },
  "days": {
@@ -5762,12 +5765,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 569
+  "2026-12-11": 570
  },
- "last_ts": "2026-12-11T09:41:52.943654+00:00",
+ "last_ts": "2026-12-11T09:51:52.943789+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f05cc9745b364153e756c5ae6b24efc0",
   "8b52d99a7d08313e07b5eff12696f297",
   "9cae38b8e8b5921f3ce24a3141d9e7d7",
   "55b450d3dc57dcf19dc06a8cb7e3973b",
@@ -5826,6 +5828,7 @@
   "8990333b08ebce7247c59b631ed184fe",
   "cd19a799b8c6bac0fffa72dfb3e8be1f",
   "00a90b75b5b4030b6df53532b81a8991",
-  "9e8ac513b0a886cb4ad6b61a7470bc35"
+  "9e8ac513b0a886cb4ad6b61a7470bc35",
+  "c0f64bb801f05594200f6702aac9fe75"
  ]
 }
