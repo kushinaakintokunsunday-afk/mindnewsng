@@ -5675,6 +5675,9 @@
   ],
   "will-real-voters-be-counted-in-the-2027-elections-by-jibrin-ibrahim": [
    "2026-12-11T06:11:52.940060+00:00"
+  ],
+  "can-a-government-backed-telecoms-company-weaken-yemen-s-houthis": [
+   "2026-12-11T06:21:52.940229+00:00"
   ]
  },
  "days": {
@@ -5699,12 +5702,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 548
+  "2026-12-11": 549
  },
- "last_ts": "2026-12-11T06:11:52.940060+00:00",
+ "last_ts": "2026-12-11T06:21:52.940229+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3176a5dae6bb744d00bf6e8e2e035173",
   "008c46d7a1d474ae78afa9b10ae6daa8",
   "dac369f2290c613b07a5bc8c52a8908c",
   "88d6d56c3e1358d7dac7a91d110aaae0",
@@ -5763,6 +5765,7 @@
   "5d41202c269d21998fdf6528d12ea425",
   "63881e0cf25174e15d720beafac061e7",
   "c2df8b2de215c778d84a29d8c63b72e1",
-  "72435f74f5d75937a4c52c25c635b42f"
+  "72435f74f5d75937a4c52c25c635b42f",
+  "63bd91eb66836f1011bcac5d995b024d"
  ]
 }
