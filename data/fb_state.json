@@ -5861,6 +5861,9 @@
   ],
   "sokoto-s-development-promises-face-test-of-implementation": [
    "2026-12-11T16:31:52.950836+00:00"
+  ],
+  "coastal-highway-groups-knock-lagos-over-land-revocation-unpaid-compensation": [
+   "2026-12-11T16:41:52.950949+00:00"
   ]
  },
  "days": {
@@ -5885,12 +5888,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 610
+  "2026-12-11": 611
  },
- "last_ts": "2026-12-11T16:31:52.950836+00:00",
+ "last_ts": "2026-12-11T16:41:52.950949+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f2c506052ca21e82b2d54167114d1d96",
   "e86202f6d665c7d92c1ea139d5ac839a",
   "300401de981bbfa225927be7fc983d5d",
   "a8cc37ca718f4cc413d3e754e9220768",
@@ -5949,6 +5951,7 @@
   "4a07635961b62f42fa4c9d5495a5583b",
   "d5de1a5d98f70738e6c7fbf0fd6b0dc5",
   "4849818169f1631f6a3842fa7572b178",
-  "b014426aeec80b3caa6dc8a30532c719"
+  "b014426aeec80b3caa6dc8a30532c719",
+  "73ad9a8e1b6aa1795498d17245a2d1d1"
  ]
 }
