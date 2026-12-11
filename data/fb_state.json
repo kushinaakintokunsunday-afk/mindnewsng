@@ -5693,6 +5693,9 @@
   ],
   "africa-s-10bn-startup-boom-in-question-as-firms-close-shop": [
    "2026-12-11T07:11:52.941080+00:00"
+  ],
+  "2027-inec-adc-disagree-over-election-postponement-claims": [
+   "2026-12-11T07:21:52.941277+00:00"
   ]
  },
  "days": {
@@ -5717,12 +5720,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 554
+  "2026-12-11": 555
  },
- "last_ts": "2026-12-11T07:11:52.941080+00:00",
+ "last_ts": "2026-12-11T07:21:52.941277+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b9296f5d611a182eef3974449bb39782",
   "fccd06b0a82d71a37acde783ef0a1542",
   "b5b0f6b5ffa51f220ac6ce425491a7b3",
   "023aeca278d369d85f804477511a6b31",
@@ -5781,6 +5783,7 @@
   "cc5ce98a620a294ada6ee4e4af8d17a5",
   "9541d232c79c7e098d15a5e7d6d2f5e7",
   "bdd44c5a821bb54488d6002c6dc12e19",
-  "adc6ff040a55397ca950460492cd7b9b"
+  "adc6ff040a55397ca950460492cd7b9b",
+  "ce6142467adb591dfb9ffcc26a73f137"
  ]
 }
