@@ -5615,6 +5615,9 @@
   ],
   "profile-eisenkot-unassuming-israeli-ex-general-ready-to-unseat-netanyahu": [
    "2026-12-11T02:51:52.936632+00:00"
+  ],
+  "g20-keyamo-taunts-atiku-over-1-2m-us-lobbying-deal": [
+   "2026-12-11T03:01:52.936799+00:00"
   ]
  },
  "days": {
@@ -5639,12 +5642,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 528
+  "2026-12-11": 529
  },
- "last_ts": "2026-12-11T02:51:52.936632+00:00",
+ "last_ts": "2026-12-11T03:01:52.936799+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3778c7ebc229495c3bcb7716c27f74c1",
   "715ec4d932713672661a24cc8bd00c40",
   "febf6c28de322a88c7b7f1ebba55815d",
   "cb0cbfdfb84ffe3de15e8aafd7073d2a",
@@ -5703,6 +5705,7 @@
   "79262aea13aed1bd72a59b6e03aa54ae",
   "7cf5d07d047733ebfd678950c7b8c560",
   "3e3031cf5c376d4129904904ab2ef4b3",
-  "aa5e27242cf2ce6378faa869fdbcc17c"
+  "aa5e27242cf2ce6378faa869fdbcc17c",
+  "f45b423e40d0396dc6aa95cb12c3df99"
  ]
 }
