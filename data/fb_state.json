@@ -5918,6 +5918,9 @@
   ],
   "eritrean-nationals-blocked-why-uk-suspend-visitor-visa-of-citizens-of-di-east-af": [
    "2026-12-11T19:41:52.954005+00:00"
+  ],
+  "group-pledges-peaceful-co-existence-with-nasarawa-indigenes": [
+   "2026-12-11T19:51:52.954168+00:00"
   ]
  },
  "days": {
@@ -5942,12 +5945,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 629
+  "2026-12-11": 630
  },
- "last_ts": "2026-12-11T19:41:52.954005+00:00",
+ "last_ts": "2026-12-11T19:51:52.954168+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b5546d50914d79fefcf0608005fd4153",
   "c91b870ca9dc04ee3c4ea9753e0b2c1d",
   "7cafb83a93dec05875234c3e2509a443",
   "2e133d4c7dc581fa62e07068db1bdb95",
@@ -6006,6 +6008,7 @@
   "9a20237154fed2170f779539cf858293",
   "793918e37726e4751fe9cdb65c63987c",
   "b8f1d59638f1bd332e9a1e9b1a04a1b0",
-  "bc2950c4c1fc2d9fb924e70ca2f92f05"
+  "bc2950c4c1fc2d9fb924e70ca2f92f05",
+  "0457e5ad6598d15584a877beeff30333"
  ]
 }
