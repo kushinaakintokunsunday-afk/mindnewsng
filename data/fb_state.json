@@ -5909,6 +5909,9 @@
   ],
   "fg-awaits-tinubu-s-assent-for-direct-secondary-school-funding": [
    "2026-12-11T19:11:52.953478+00:00"
+  ],
+  "trump-awarded-honorary-fbi-agent-title-despite-felony-convictions": [
+   "2026-12-11T19:21:52.953638+00:00"
   ]
  },
  "days": {
@@ -5933,12 +5936,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 626
+  "2026-12-11": 627
  },
- "last_ts": "2026-12-11T19:11:52.953478+00:00",
+ "last_ts": "2026-12-11T19:21:52.953638+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ce6142467adb591dfb9ffcc26a73f137",
   "aa11bf634aee3f0da99dd214dab4a4d0",
   "b5546d50914d79fefcf0608005fd4153",
   "c91b870ca9dc04ee3c4ea9753e0b2c1d",
@@ -5997,6 +5999,7 @@
   "e98f2c4ceb5ff19dff63b3956a8968e6",
   "3e3031cf5c376d4129904904ab2ef4b3",
   "9a20237154fed2170f779539cf858293",
-  "793918e37726e4751fe9cdb65c63987c"
+  "793918e37726e4751fe9cdb65c63987c",
+  "b8f1d59638f1bd332e9a1e9b1a04a1b0"
  ]
 }
