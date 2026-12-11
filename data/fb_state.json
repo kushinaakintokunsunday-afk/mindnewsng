@@ -5648,6 +5648,9 @@
   ],
   "why-buhari-administration-failed-to-fulfilled-campaign-premises-suleiman": [
    "2026-12-11T04:41:52.938533+00:00"
+  ],
+  "netanyahu-is-out-so-what-s-next-for-palestinians": [
+   "2026-12-11T04:51:52.938700+00:00"
   ]
  },
  "days": {
@@ -5672,12 +5675,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 539
+  "2026-12-11": 540
  },
- "last_ts": "2026-12-11T04:41:52.938533+00:00",
+ "last_ts": "2026-12-11T04:51:52.938700+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0990e5afd0a1d48d2c637c7c2b093dec",
   "5f1bcdc7095d421d96f559307121f1ba",
   "743584487356c384e95b0451547c1f8c",
   "eda1295bb88d280e5be63d1c9edaea21",
@@ -5736,6 +5738,7 @@
   "ad1af71e3ca6a919b024adc1b41bba7c",
   "a779323e5e376317a332998dcc17c920",
   "2b8c67bcd276c5ad9fc088f677672038",
-  "f2c506052ca21e82b2d54167114d1d96"
+  "f2c506052ca21e82b2d54167114d1d96",
+  "e86202f6d665c7d92c1ea139d5ac839a"
  ]
 }
