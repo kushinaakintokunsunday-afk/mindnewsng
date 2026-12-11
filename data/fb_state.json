@@ -5780,6 +5780,9 @@
   ],
   "osun-police-arrest-cult-leader-5-others": [
    "2026-12-11T12:01:52.946178+00:00"
+  ],
+  "igp-threatens-politicians-supporters-with-prosecution-over-electoral-offences": [
+   "2026-12-11T12:11:52.946346+00:00"
   ]
  },
  "days": {
@@ -5804,9 +5807,9 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 583
+  "2026-12-11": 584
  },
- "last_ts": "2026-12-11T12:01:52.946178+00:00",
+ "last_ts": "2026-12-11T12:11:52.946346+00:00",
  "nogood": 0,
  "img_hashes": [
   "5286496547a531e33f3e30daeda3a290",
