@@ -5567,6 +5567,9 @@
   ],
   "tinubu-approves-increase-in-monthly-pensions-for-retired-police-officers": [
    "2026-12-11T00:01:52.933783+00:00"
+  ],
+  "just-in-obi-kwankwaso-cancel-jigawa-campaign-trip": [
+   "2026-12-11T00:11:52.933980+00:00"
   ]
  },
  "days": {
@@ -5591,12 +5594,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 511
+  "2026-12-11": 512
  },
- "last_ts": "2026-12-11T00:01:52.933783+00:00",
+ "last_ts": "2026-12-11T00:11:52.933980+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c32eec5ea65dfa64fcbd702f259f0952",
   "3ea32bcb15ab40fdac0557c5194c368d",
   "e3216d8544645d5a4b6320ad8842527a",
   "6542a2b9c9500023561741a36443c18d",
@@ -5655,6 +5657,7 @@
   "ef936677a5c376fc0d73ee242ebaf8c2",
   "57cdc83e98ab21a797be8def2207ee67",
   "893f71212d0c6e2beba213c07eae6628",
-  "57e2a5a8dd4a2b0510ff974bab10aabd"
+  "57e2a5a8dd4a2b0510ff974bab10aabd",
+  "e175f5cd4356a43932c30c26bf855132"
  ]
 }
