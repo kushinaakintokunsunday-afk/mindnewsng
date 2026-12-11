@@ -5807,6 +5807,9 @@
   ],
   "world-reacts-as-gadi-eisenkot-prepares-to-lead-israel": [
    "2026-12-11T13:31:52.947857+00:00"
+  ],
+  "world-reacts-as-eisenkot-ousts-netanyahu-as-israeli-pm": [
+   "2026-12-11T13:41:52.948016+00:00"
   ]
  },
  "days": {
@@ -5831,12 +5834,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 592
+  "2026-12-11": 593
  },
- "last_ts": "2026-12-11T13:31:52.947857+00:00",
+ "last_ts": "2026-12-11T13:41:52.948016+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3071aebf162104be2fbabde9c14deffe",
   "d39db57d6d06c816676206a0dd0b0d55",
   "9dcf9cbf70e085059bb8e6a9a20ed7c8",
   "79262aea13aed1bd72a59b6e03aa54ae",
@@ -5895,6 +5897,7 @@
   "84ad42034b27bc10b77fb9e68500e6fb",
   "80121fe90e4c530ca10beb26388359d3",
   "0ba13fc40c9af350474685c149203b07",
-  "5cd342ef1a86b44f919d7a50529a72ab"
+  "5cd342ef1a86b44f919d7a50529a72ab",
+  "ece8fda81954365c9b4063940679f1b9"
  ]
 }
