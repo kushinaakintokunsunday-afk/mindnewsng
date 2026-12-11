@@ -5666,6 +5666,9 @@
   ],
   "13-parties-to-unveil-consensus-presidential-candidate-jan-4": [
    "2026-12-11T05:41:52.939554+00:00"
+  ],
+  "south-african-teen-bypasses-airport-travel-checks-to-board-flight-to-hong-kong": [
+   "2026-12-11T05:51:52.939706+00:00"
   ]
  },
  "days": {
@@ -5690,12 +5693,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 545
+  "2026-12-11": 546
  },
- "last_ts": "2026-12-11T05:41:52.939554+00:00",
+ "last_ts": "2026-12-11T05:51:52.939706+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7b8da1fc37747508af6e6fc1a36f13db",
   "e66147eb8b65927d99ca635a46aa77cf",
   "ba229605e81df54da6cbb89a4daf332f",
   "3176a5dae6bb744d00bf6e8e2e035173",
@@ -5754,6 +5756,7 @@
   "a8cc37ca718f4cc413d3e754e9220768",
   "c843590910d2bd371cbc39f9243048fa",
   "45b1266240b5a47fb89ac8a84ac82e62",
-  "5d41202c269d21998fdf6528d12ea425"
+  "5d41202c269d21998fdf6528d12ea425",
+  "63881e0cf25174e15d720beafac061e7"
  ]
 }
