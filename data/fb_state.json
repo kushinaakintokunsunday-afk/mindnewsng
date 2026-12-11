@@ -5732,6 +5732,9 @@
   ],
   "nvidia-s-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china": [
    "2026-12-11T09:21:52.943304+00:00"
+  ],
+  "navy-defends-us-european-warships-in-nigerian-waters": [
+   "2026-12-11T09:31:52.943506+00:00"
   ]
  },
  "days": {
@@ -5756,12 +5759,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 567
+  "2026-12-11": 568
  },
- "last_ts": "2026-12-11T09:21:52.943304+00:00",
+ "last_ts": "2026-12-11T09:31:52.943506+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a01cc38dc745a7e4a10872782f23a1d2",
   "c83079eaa6ffefc3b89a948210be8920",
   "f05cc9745b364153e756c5ae6b24efc0",
   "8b52d99a7d08313e07b5eff12696f297",
@@ -5820,6 +5822,7 @@
   "b64bf221017d6a6ffc60807362a411a2",
   "453c4754b81c345cb7dbb0c3fe967c3d",
   "8990333b08ebce7247c59b631ed184fe",
-  "cd19a799b8c6bac0fffa72dfb3e8be1f"
+  "cd19a799b8c6bac0fffa72dfb3e8be1f",
+  "00a90b75b5b4030b6df53532b81a8991"
  ]
 }
