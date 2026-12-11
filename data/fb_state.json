@@ -5873,6 +5873,9 @@
   ],
   "benue-idp-dies-after-suspected-farm-snakebite": [
    "2026-12-11T17:11:52.951472+00:00"
+  ],
+  "raging-floods-deluge-parts-of-northeast-afghanistan": [
+   "2026-12-11T17:21:52.951642+00:00"
   ]
  },
  "days": {
@@ -5897,12 +5900,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 614
+  "2026-12-11": 615
  },
- "last_ts": "2026-12-11T17:11:52.951472+00:00",
+ "last_ts": "2026-12-11T17:21:52.951642+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c843590910d2bd371cbc39f9243048fa",
   "45b1266240b5a47fb89ac8a84ac82e62",
   "5d41202c269d21998fdf6528d12ea425",
   "63881e0cf25174e15d720beafac061e7",
@@ -5961,6 +5963,7 @@
   "73ad9a8e1b6aa1795498d17245a2d1d1",
   "797ecd0c6ecabbdd7a448d24ca9bc523",
   "99faadae855ffcb276dd831ccfbcff03",
-  "c4b64c11463f017ac1bd5801d6fab2a6"
+  "c4b64c11463f017ac1bd5801d6fab2a6",
+  "a0be10960390a869f96831d68bc1f2cc"
  ]
 }
