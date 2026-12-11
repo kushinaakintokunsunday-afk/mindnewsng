@@ -5726,6 +5726,9 @@
   ],
   "us-lawmakers-blast-nvidia-ceo-after-classified-hearing": [
    "2026-12-11T09:01:52.942937+00:00"
+  ],
+  "uzbekistan-s-javokhir-sindarov-wins-world-chess-championship-at-21": [
+   "2026-12-11T09:11:52.943126+00:00"
   ]
  },
  "days": {
@@ -5750,12 +5753,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 565
+  "2026-12-11": 566
  },
- "last_ts": "2026-12-11T09:01:52.942937+00:00",
+ "last_ts": "2026-12-11T09:11:52.943126+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f840d5409a004330ad3aa0ae3797316f",
   "8a98b3234497cdd7ef1c203152d527d6",
   "a01cc38dc745a7e4a10872782f23a1d2",
   "c83079eaa6ffefc3b89a948210be8920",
@@ -5814,6 +5816,7 @@
   "0378943fb08fe0b5caf27e859f1dd54e",
   "2fac9eb58dc427f54086afc96120cdd5",
   "b64bf221017d6a6ffc60807362a411a2",
-  "453c4754b81c345cb7dbb0c3fe967c3d"
+  "453c4754b81c345cb7dbb0c3fe967c3d",
+  "8990333b08ebce7247c59b631ed184fe"
  ]
 }
