@@ -5672,6 +5672,9 @@
   ],
   "human-rights-day-nge-nba-serap-others-seek-end-to-unlawful-detention-rights-viol": [
    "2026-12-11T06:01:52.939895+00:00"
+  ],
+  "will-real-voters-be-counted-in-the-2027-elections-by-jibrin-ibrahim": [
+   "2026-12-11T06:11:52.940060+00:00"
   ]
  },
  "days": {
@@ -5696,12 +5699,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 547
+  "2026-12-11": 548
  },
- "last_ts": "2026-12-11T06:01:52.939895+00:00",
+ "last_ts": "2026-12-11T06:11:52.940060+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ba229605e81df54da6cbb89a4daf332f",
   "3176a5dae6bb744d00bf6e8e2e035173",
   "008c46d7a1d474ae78afa9b10ae6daa8",
   "dac369f2290c613b07a5bc8c52a8908c",
@@ -5760,6 +5762,7 @@
   "45b1266240b5a47fb89ac8a84ac82e62",
   "5d41202c269d21998fdf6528d12ea425",
   "63881e0cf25174e15d720beafac061e7",
-  "c2df8b2de215c778d84a29d8c63b72e1"
+  "c2df8b2de215c778d84a29d8c63b72e1",
+  "72435f74f5d75937a4c52c25c635b42f"
  ]
 }
