@@ -5705,6 +5705,9 @@
   ],
   "another-nigerian-is-dead-while-abuja-is-still-clearing-its-throat-by-ademola-rab": [
    "2026-12-11T07:51:52.941777+00:00"
+  ],
+  "will-the-us-government-shut-down-here-s-what-to-know": [
+   "2026-12-11T08:01:52.941939+00:00"
   ]
  },
  "days": {
@@ -5729,12 +5732,11 @@
   "2026-12-08": 222,
   "2026-12-09": 366,
   "2026-12-10": 510,
-  "2026-12-11": 558
+  "2026-12-11": 559
  },
- "last_ts": "2026-12-11T07:51:52.941777+00:00",
+ "last_ts": "2026-12-11T08:01:52.941939+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6428d507388c04dbdf697c816ff42482",
   "bfdcade94df90175bfeb477b62679f18",
   "80651cc08d3cb7a9cb95a0f2c5656a3b",
   "1b173b3e483a541d294f87596ba06212",
@@ -5793,6 +5795,7 @@
   "ce6142467adb591dfb9ffcc26a73f137",
   "aa11bf634aee3f0da99dd214dab4a4d0",
   "b5546d50914d79fefcf0608005fd4153",
-  "c91b870ca9dc04ee3c4ea9753e0b2c1d"
+  "c91b870ca9dc04ee3c4ea9753e0b2c1d",
+  "7cafb83a93dec05875234c3e2509a443"
  ]
 }
