@@ -6407,6 +6407,9 @@
   ],
   "don-t-visit-the-sins-of-uzodimma-on-tinubu-okorocha": [
    "2026-12-12T23:01:52.982667+00:00"
+  ],
+  "tinubu-congratulates-anthony-joshua-on-victory-over-tyson-fury": [
+   "2026-12-12T23:11:52.982876+00:00"
   ]
  },
  "days": {
@@ -6432,12 +6435,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 793
+  "2026-12-12": 794
  },
- "last_ts": "2026-12-12T23:01:52.982667+00:00",
+ "last_ts": "2026-12-12T23:11:52.982876+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b11e5846485fb46c5f23eb6b1ea37928",
   "f09cc0dccdb0f61814bc9d7fb6bb70ef",
   "2f5217cbb7bb6aafdaa8150fca91ccfe",
   "a027a8b5aa261d12254f44ed2e599677",
@@ -6496,6 +6498,7 @@
   "6a120e03bd090cea29e67eace388f332",
   "0d86d3c4e309fbe3ac5b23dcbc6c10f1",
   "3e0204d7d7400b4a97959d72718bbbef",
-  "2ec5c777085e8494799bc626d4f12e7e"
+  "2ec5c777085e8494799bc626d4f12e7e",
+  "52e58afd3f37893a70f8e42c1b32b640"
  ]
 }
