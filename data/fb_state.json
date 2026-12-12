@@ -6188,6 +6188,9 @@
   ],
   "armed-forces-remembrance-day-fg-orders-top-officials-to-wear-emblem": [
    "2026-12-12T10:51:52.969989+00:00"
+  ],
+  "tinubu-s-38-critical-infrastructure-federal-projects-in-kebbi-qualifies-him-for-": [
+   "2026-12-12T11:01:52.970207+00:00"
   ]
  },
  "days": {
@@ -6213,12 +6216,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 720
+  "2026-12-12": 721
  },
- "last_ts": "2026-12-12T10:51:52.969989+00:00",
+ "last_ts": "2026-12-12T11:01:52.970207+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f1226b22dc178ec900a11c188164fb95",
   "e4d27de8e4cec3625426f6611296de1f",
   "7b0cf14e659482e609bc4833ac666c13",
   "8a7fd1c6579aa534e7cb989247cfc024",
@@ -6277,6 +6279,7 @@
   "370002320fec8e8a0879e441c1817db5",
   "64390a57b4bb1075d174511f7c418f9e",
   "b11e5846485fb46c5f23eb6b1ea37928",
-  "f09cc0dccdb0f61814bc9d7fb6bb70ef"
+  "f09cc0dccdb0f61814bc9d7fb6bb70ef",
+  "2f5217cbb7bb6aafdaa8150fca91ccfe"
  ]
 }
