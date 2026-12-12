@@ -6356,6 +6356,9 @@
   ],
   "firstbank-apdc-train-200-women-on-entrepreneurship-financial-inclusion": [
    "2026-12-12T20:11:52.979586+00:00"
+  ],
+  "jigawa-varsity-unions-issue-14-day-strike-ultimatum-over-welfare": [
+   "2026-12-12T20:21:52.979769+00:00"
   ]
  },
  "days": {
@@ -6381,12 +6384,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 776
+  "2026-12-12": 777
  },
- "last_ts": "2026-12-12T20:11:52.979586+00:00",
+ "last_ts": "2026-12-12T20:21:52.979769+00:00",
  "nogood": 0,
  "img_hashes": [
-  "87953f465ed7ad13b3ddd8d016d2e8f2",
   "1c71dd0cf2cc64a02ed8705bf8730886",
   "cea56b2099b1ddeb7c91aac3899de544",
   "3a65753302dd64a43e0ea3f3e274b9af",
@@ -6445,6 +6447,7 @@
   "5d9455ad5b531a888e4cd8b32a9d50eb",
   "592c558f2c29582c21c02864cc6093f9",
   "29323c43205d90e8e6a0c2fa3cd2f1fb",
-  "95c2ee6eb1d91e9b2518eec5f25398c7"
+  "95c2ee6eb1d91e9b2518eec5f25398c7",
+  "55717c77d7324e3ba20765153a0d42dd"
  ]
 }
