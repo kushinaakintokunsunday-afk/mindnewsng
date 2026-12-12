@@ -6170,6 +6170,9 @@
   ],
   "obi-congratulates-makinde-on-ibadan-circular-road-commissioning": [
    "2026-12-12T09:51:52.968913+00:00"
+  ],
+  "us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff": [
+   "2026-12-12T10:01:52.969153+00:00"
   ]
  },
  "days": {
@@ -6195,12 +6198,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 714
+  "2026-12-12": 715
  },
- "last_ts": "2026-12-12T09:51:52.968913+00:00",
+ "last_ts": "2026-12-12T10:01:52.969153+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b8b8786e4c4508759a493d10f92b2348",
   "a5f7fa116e450266ae5c72eea8216654",
   "0d4863cc3994c95708b0b19b90b0a96d",
   "f4ec63564eacada77141870bed23a0b0",
@@ -6259,6 +6261,7 @@
   "d159a0cc791e7025d424bb11fc0415d8",
   "cd0222fa7b88fcbac769fa7ab42993d0",
   "b3cbd1d14f87be5ce4c746528d6c3a3a",
-  "6e13c40ef06a327bf138d7721e5a5ff6"
+  "6e13c40ef06a327bf138d7721e5a5ff6",
+  "dc98e2286f5d256ae5e6c91ac573c4fb"
  ]
 }
