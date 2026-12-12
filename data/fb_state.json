@@ -6011,6 +6011,9 @@
   ],
   "latter-day-saints-donate-relief-materials-to-cross-river-disaster-victims": [
    "2026-12-12T00:51:52.959383+00:00"
+  ],
+  "plateau-killings-tinubu-sends-security-adviser-to-affected-communities": [
+   "2026-12-12T01:01:52.959540+00:00"
   ]
  },
  "days": {
@@ -6036,12 +6039,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 660
+  "2026-12-12": 661
  },
- "last_ts": "2026-12-12T00:51:52.959383+00:00",
+ "last_ts": "2026-12-12T01:01:52.959540+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ece8fda81954365c9b4063940679f1b9",
   "5813d43f2ffce62c7ca07f15d69c2dfe",
   "4c9c6c303f3f48c904c961f58741b933",
   "da4a7eb5b5aa89bbfa0167fcb4f0157a",
@@ -6100,6 +6102,7 @@
   "8136374f4c78f6a4f40775cd127680bc",
   "ebd06975d89bebf35b6b671c3ca04360",
   "15361efcb69aed6053d9b50b028c688f",
-  "0156aab91bfbc5b08a99e62f1e4e8e3d"
+  "0156aab91bfbc5b08a99e62f1e4e8e3d",
+  "79b0ad2cdde68615092b10a7ce6c1191"
  ]
 }
