@@ -6083,6 +6083,9 @@
   ],
   "oyo-govt-seeks-police-probe-of-sunday-igboho-over-alleged-threats-against-makind": [
    "2026-12-12T05:01:52.963752+00:00"
+  ],
+  "abiodun-charges-ogun-apc-on-unity-grassroots-mobilisation-ahead-of-2027-election": [
+   "2026-12-12T05:11:52.963914+00:00"
   ]
  },
  "days": {
@@ -6108,12 +6111,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 685
+  "2026-12-12": 686
  },
- "last_ts": "2026-12-12T05:01:52.963752+00:00",
+ "last_ts": "2026-12-12T05:11:52.963914+00:00",
  "nogood": 0,
  "img_hashes": [
-  "030a8f29342e0fe49ce337577dff9e47",
   "9454e7551603107815b0997304d364ab",
   "75f45cd24a28d08077c71d25872d83e4",
   "18e1fa006fc49494ae99f5d2d13b405a",
@@ -6172,6 +6174,7 @@
   "d7301ad597fb07e42f57581a454256ea",
   "d7f70d38c37b4608e563eaa1ae939d91",
   "0a40f6527c8c0798e3ddde55b4430d74",
-  "13d5672b6651380e861be24c50a29be2"
+  "13d5672b6651380e861be24c50a29be2",
+  "bd97c6dbff3f0494732996a2bbc86324"
  ]
 }
