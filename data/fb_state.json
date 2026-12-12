@@ -6101,6 +6101,9 @@
   ],
   "plateau-attacks-tinubu-orders-immediate-rebuilding-of-destroyed-homes-relief-for": [
    "2026-12-12T06:01:52.964856+00:00"
+  ],
+  "netflix-wins-us-broadcasting-rights-for-men-s-world-cup-as-fox-loses-deal": [
+   "2026-12-12T06:11:52.965029+00:00"
   ]
  },
  "days": {
@@ -6126,12 +6129,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 691
+  "2026-12-12": 692
  },
- "last_ts": "2026-12-12T06:01:52.964856+00:00",
+ "last_ts": "2026-12-12T06:11:52.965029+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3e3031cf5c376d4129904904ab2ef4b3",
   "9a20237154fed2170f779539cf858293",
   "793918e37726e4751fe9cdb65c63987c",
   "b8f1d59638f1bd332e9a1e9b1a04a1b0",
@@ -6190,6 +6192,7 @@
   "6994b3bd17f553272aed2b9ac36def66",
   "9bf5ef1081d649a16228c15fe67cad24",
   "9b1839df7b29de77869ef69f36b86273",
-  "d20cea898301a3b6ea1f64540cc50655"
+  "d20cea898301a3b6ea1f64540cc50655",
+  "bbad60764c3b5c3b223eb3360ef0512f"
  ]
 }
