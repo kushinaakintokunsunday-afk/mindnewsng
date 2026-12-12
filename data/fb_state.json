@@ -6026,6 +6026,9 @@
   ],
   "nigerian-man-faces-30-years-in-us-prison-over-sextortion-linked-to-teen-s-death": [
    "2026-12-12T01:51:52.960399+00:00"
+  ],
+  "putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire": [
+   "2026-12-12T02:01:52.960538+00:00"
   ]
  },
  "days": {
@@ -6051,12 +6054,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 666
+  "2026-12-12": 667
  },
- "last_ts": "2026-12-12T01:51:52.960399+00:00",
+ "last_ts": "2026-12-12T02:01:52.960538+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a97cf2c3f8964a77d57166b9af023653",
   "82429134db57f8a922c97d5bd282cf74",
   "0a1093a9e5cb5f65b6fbdd5254672005",
   "a62e8e5f4b9f30850339d0659198c0bc",
@@ -6115,6 +6117,7 @@
   "f59f89b3a3d439332bbfa0bf5198a6ca",
   "25332faa6b09d0a3900f9a0ca98555e9",
   "a0ee858d1f0aee21e2bcb61783161a2a",
-  "0b64d9f81c4e2dab7d33500ef97bbd40"
+  "0b64d9f81c4e2dab7d33500ef97bbd40",
+  "b3b09ca30607a48208cc1bba9bdb897d"
  ]
 }
