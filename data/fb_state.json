@@ -6281,6 +6281,9 @@
   ],
   "nasarawa-doctors-seek-urgent-recruitment-over-manpower-shortage": [
    "2026-12-12T16:01:52.975346+00:00"
+  ],
+  "video-he-poured-alcohol-on-me-after-beating-me-lagos-assault-victim": [
+   "2026-12-12T16:11:52.975521+00:00"
   ]
  },
  "days": {
@@ -6306,12 +6309,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 751
+  "2026-12-12": 752
  },
- "last_ts": "2026-12-12T16:01:52.975346+00:00",
+ "last_ts": "2026-12-12T16:11:52.975521+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bf0bdc08c7480bb4f3f368264bd3252e",
   "9063ac35ca353de85fb87d7ba38a2458",
   "d7301ad597fb07e42f57581a454256ea",
   "d7f70d38c37b4608e563eaa1ae939d91",
@@ -6370,6 +6372,7 @@
   "ffdaf4aea11d5758bd3e072897b655e6",
   "cc38eb9aeb4f6f2e4bd5fad5d6d153db",
   "e71e3a016827fe1ceb4bbbb8ffeefbdc",
-  "fabaae683fb68b7a01eefe63b2f77cbb"
+  "fabaae683fb68b7a01eefe63b2f77cbb",
+  "96c4241bfd56b9a7a7b3dad03ac16635"
  ]
 }
