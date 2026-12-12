@@ -6215,6 +6215,9 @@
   ],
   "ex-lawmaker-dresses-as-santa-shares-gifts-in-lagos": [
    "2026-12-12T12:21:52.971612+00:00"
+  ],
+  "tinubu-s-govt-facilitated-38-projects-in-kebbi-commissioner": [
+   "2026-12-12T12:31:52.971813+00:00"
   ]
  },
  "days": {
@@ -6240,12 +6243,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 729
+  "2026-12-12": 730
  },
- "last_ts": "2026-12-12T12:21:52.971612+00:00",
+ "last_ts": "2026-12-12T12:31:52.971813+00:00",
  "nogood": 0,
  "img_hashes": [
-  "79b0ad2cdde68615092b10a7ce6c1191",
   "f59f89b3a3d439332bbfa0bf5198a6ca",
   "25332faa6b09d0a3900f9a0ca98555e9",
   "a0ee858d1f0aee21e2bcb61783161a2a",
@@ -6304,6 +6306,7 @@
   "25694bd86a188d1bf086b50b5cad290f",
   "d3a5a1cc289fe7a962e033617a2cc0d3",
   "68a8a87c1a688a373c04ec5870f43770",
-  "61de28434e1c847b5d0e7e8fc10967b9"
+  "61de28434e1c847b5d0e7e8fc10967b9",
+  "a19faf873c5bb7362a8f1c235dbd75dc"
  ]
 }
