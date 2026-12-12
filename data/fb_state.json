@@ -6053,6 +6053,9 @@
   ],
   "miami-ad-trucks-tinubu-unfazed-by-atiku-s-theatrics-felix-morka": [
    "2026-12-12T03:21:52.961891+00:00"
+  ],
+  "mamdani-welcomes-netanyahu-s-exit-calls-for-end-to-gaza-genocide": [
+   "2026-12-12T03:31:52.962077+00:00"
   ]
  },
  "days": {
@@ -6078,12 +6081,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 675
+  "2026-12-12": 676
  },
- "last_ts": "2026-12-12T03:21:52.961891+00:00",
+ "last_ts": "2026-12-12T03:31:52.962077+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4849818169f1631f6a3842fa7572b178",
   "b014426aeec80b3caa6dc8a30532c719",
   "73ad9a8e1b6aa1795498d17245a2d1d1",
   "797ecd0c6ecabbdd7a448d24ca9bc523",
@@ -6142,6 +6144,7 @@
   "dc3ca1cc96d612f05db160e5e63f5eb5",
   "3446c63c05ec8256baf0350ddeba9ff2",
   "d78dfd50ceae9d964a7d6303690a7aee",
-  "565ee8be250217921e9a1025e068c2c0"
+  "565ee8be250217921e9a1025e068c2c0",
+  "ff17000311184fd6a3157fc14079360d"
  ]
 }
