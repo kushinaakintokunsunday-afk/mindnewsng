@@ -6314,6 +6314,9 @@
   ],
   "ndlea-unodc-hails-nigeria-s-alternative-drug-control-model": [
    "2026-12-12T17:51:52.977221+00:00"
+  ],
+  "belarus-entry-visa-7-documents-foreigners-must-submit-for-applications": [
+   "2026-12-12T18:01:52.977376+00:00"
   ]
  },
  "days": {
@@ -6339,9 +6342,9 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 762
+  "2026-12-12": 763
  },
- "last_ts": "2026-12-12T17:51:52.977221+00:00",
+ "last_ts": "2026-12-12T18:01:52.977376+00:00",
  "nogood": 0,
  "img_hashes": [
   "d20cea898301a3b6ea1f64540cc50655",
