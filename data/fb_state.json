@@ -6185,6 +6185,9 @@
   ],
   "daura-emir-tourist-insists-palace-officials-were-aware-of-recording-glasses": [
    "2026-12-12T10:41:52.969802+00:00"
+  ],
+  "armed-forces-remembrance-day-fg-orders-top-officials-to-wear-emblem": [
+   "2026-12-12T10:51:52.969989+00:00"
   ]
  },
  "days": {
@@ -6210,12 +6213,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 719
+  "2026-12-12": 720
  },
- "last_ts": "2026-12-12T10:41:52.969802+00:00",
+ "last_ts": "2026-12-12T10:51:52.969989+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e6b75f6de0b75a29280558ab3d4e42c3",
   "f1226b22dc178ec900a11c188164fb95",
   "e4d27de8e4cec3625426f6611296de1f",
   "7b0cf14e659482e609bc4833ac666c13",
@@ -6274,6 +6276,7 @@
   "4b71cfc8088fd9a00a304fd5f3a0b873",
   "370002320fec8e8a0879e441c1817db5",
   "64390a57b4bb1075d174511f7c418f9e",
-  "b11e5846485fb46c5f23eb6b1ea37928"
+  "b11e5846485fb46c5f23eb6b1ea37928",
+  "f09cc0dccdb0f61814bc9d7fb6bb70ef"
  ]
 }
