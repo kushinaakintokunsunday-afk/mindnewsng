@@ -6365,6 +6365,9 @@
   ],
   "inec-cleans-up-national-register-of-voters-ahead-of-2027-elections": [
    "2026-12-12T20:41:52.980123+00:00"
+  ],
+  "aj-joins-ali-lewis-holyfield-boxing-s-three-time-heavyweight-world-champions": [
+   "2026-12-12T20:51:52.980281+00:00"
   ]
  },
  "days": {
@@ -6390,12 +6393,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 779
+  "2026-12-12": 780
  },
- "last_ts": "2026-12-12T20:41:52.980123+00:00",
+ "last_ts": "2026-12-12T20:51:52.980281+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cea56b2099b1ddeb7c91aac3899de544",
   "3a65753302dd64a43e0ea3f3e274b9af",
   "79423b602a31c99ee6cf428c9d794335",
   "daa1ac9f0e7b7c1660c79bdaa992fc3a",
@@ -6454,6 +6456,7 @@
   "29323c43205d90e8e6a0c2fa3cd2f1fb",
   "95c2ee6eb1d91e9b2518eec5f25398c7",
   "55717c77d7324e3ba20765153a0d42dd",
-  "7d0d43f96a94135f8dbed25848f20e95"
+  "7d0d43f96a94135f8dbed25848f20e95",
+  "53fad9f77f229947ecc4e59c27e91c08"
  ]
 }
