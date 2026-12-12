@@ -6308,6 +6308,9 @@
   ],
   "civil-war-chidoka-urges-tinubu-to-apologise-over-asaba-killings": [
    "2026-12-12T17:31:52.976892+00:00"
+  ],
+  "belgian-prime-minister-to-resubmit-resignation-to-king": [
+   "2026-12-12T17:41:52.977064+00:00"
   ]
  },
  "days": {
@@ -6333,12 +6336,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 760
+  "2026-12-12": 761
  },
- "last_ts": "2026-12-12T17:31:52.976892+00:00",
+ "last_ts": "2026-12-12T17:41:52.977064+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9bf5ef1081d649a16228c15fe67cad24",
   "9b1839df7b29de77869ef69f36b86273",
   "d20cea898301a3b6ea1f64540cc50655",
   "bbad60764c3b5c3b223eb3360ef0512f",
@@ -6397,6 +6399,7 @@
   "9ec2358ae05cd862072fde0d99599cf9",
   "f987b2c9de714b8478fc46023acdf413",
   "f0c80f8fe1af079e552d8a163b782961",
-  "38a3e574ce19d41e3788bdea7cd7c079"
+  "38a3e574ce19d41e3788bdea7cd7c079",
+  "70d3de1c91454150e3f744895ba29f7d"
  ]
 }
