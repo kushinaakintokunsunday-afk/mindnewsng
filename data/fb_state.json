@@ -6020,6 +6020,9 @@
   ],
   "multiple-feared-injured-in-shooting-at-milwaukee-mosque": [
    "2026-12-12T01:31:52.960052+00:00"
+  ],
+  "white-house-defends-trump-s-decision-to-host-g20-summit-at-own-golf-club": [
+   "2026-12-12T01:41:52.960229+00:00"
   ]
  },
  "days": {
@@ -6045,12 +6048,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 664
+  "2026-12-12": 665
  },
- "last_ts": "2026-12-12T01:31:52.960052+00:00",
+ "last_ts": "2026-12-12T01:41:52.960229+00:00",
  "nogood": 0,
  "img_hashes": [
-  "da4a7eb5b5aa89bbfa0167fcb4f0157a",
   "94df24320adf79ecaabc776c3f15b854",
   "a97cf2c3f8964a77d57166b9af023653",
   "82429134db57f8a922c97d5bd282cf74",
@@ -6109,6 +6111,7 @@
   "0156aab91bfbc5b08a99e62f1e4e8e3d",
   "79b0ad2cdde68615092b10a7ce6c1191",
   "f59f89b3a3d439332bbfa0bf5198a6ca",
-  "25332faa6b09d0a3900f9a0ca98555e9"
+  "25332faa6b09d0a3900f9a0ca98555e9",
+  "a0ee858d1f0aee21e2bcb61783161a2a"
  ]
 }
