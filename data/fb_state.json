@@ -6119,6 +6119,9 @@
   ],
   "fg-begins-payment-of-n70-000-transport-allowance-to-workers": [
    "2026-12-12T07:01:52.965946+00:00"
+  ],
+  "police-arrest-three-one-chance-robbers-rescue-female-victim-in-lagos": [
+   "2026-12-12T07:11:52.966122+00:00"
   ]
  },
  "days": {
@@ -6144,9 +6147,9 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 697
+  "2026-12-12": 698
  },
- "last_ts": "2026-12-12T07:01:52.965946+00:00",
+ "last_ts": "2026-12-12T07:11:52.966122+00:00",
  "nogood": 0,
  "img_hashes": [
   "bc2950c4c1fc2d9fb924e70ca2f92f05",
