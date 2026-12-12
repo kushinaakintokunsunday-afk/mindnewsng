@@ -6230,6 +6230,9 @@
   ],
   "canada-reduces-citizenship-certificate-wait-to-five-months-for-two-categories": [
    "2026-12-12T13:11:52.972519+00:00"
+  ],
+  "pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza": [
+   "2026-12-12T13:21:52.972687+00:00"
   ]
  },
  "days": {
@@ -6255,12 +6258,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 734
+  "2026-12-12": 735
  },
- "last_ts": "2026-12-12T13:11:52.972519+00:00",
+ "last_ts": "2026-12-12T13:21:52.972687+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0b64d9f81c4e2dab7d33500ef97bbd40",
   "b3b09ca30607a48208cc1bba9bdb897d",
   "96b0bdaeea3b08555c1a5e3c5f77ed2d",
   "449b09c570602f0c444a4ae8d5b49239",
@@ -6319,6 +6321,7 @@
   "a19faf873c5bb7362a8f1c235dbd75dc",
   "1c35d37d30e61b7626f960719a43bb08",
   "1aba6d2756bb7f8d1edd9955fb1951a4",
-  "eef717c11f2b728cf08cf956ddf070af"
+  "eef717c11f2b728cf08cf956ddf070af",
+  "81720cdf1fd053c0b379e725a52afab3"
  ]
 }
