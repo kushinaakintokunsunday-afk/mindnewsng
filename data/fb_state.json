@@ -6116,6 +6116,9 @@
   ],
   "undp-tetfund-move-to-strengthen-leadership-of-university-innovation-hubs": [
    "2026-12-12T06:51:52.965776+00:00"
+  ],
+  "fg-begins-payment-of-n70-000-transport-allowance-to-workers": [
+   "2026-12-12T07:01:52.965946+00:00"
   ]
  },
  "days": {
@@ -6141,12 +6144,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 696
+  "2026-12-12": 697
  },
- "last_ts": "2026-12-12T06:51:52.965776+00:00",
+ "last_ts": "2026-12-12T07:01:52.965946+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b8f1d59638f1bd332e9a1e9b1a04a1b0",
   "bc2950c4c1fc2d9fb924e70ca2f92f05",
   "0457e5ad6598d15584a877beeff30333",
   "49022c8d6377b232c6c4f1430e31c800",
@@ -6205,6 +6207,7 @@
   "d20cea898301a3b6ea1f64540cc50655",
   "bbad60764c3b5c3b223eb3360ef0512f",
   "229a5ee3e572298ad9e7b34c32bf6c68",
-  "ce35bdc4b613b39f1f78a2de2b8aa818"
+  "ce35bdc4b613b39f1f78a2de2b8aa818",
+  "030a8f29342e0fe49ce337577dff9e47"
  ]
 }
