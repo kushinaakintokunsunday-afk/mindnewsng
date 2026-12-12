@@ -6419,6 +6419,9 @@
   ],
   "emotional-joshua-pays-tribute-to-late-friend-after-defeating-tyson-fury": [
    "2026-12-12T23:41:52.983404+00:00"
+  ],
+  "chinese-envoy-congratulates-nan-editor-on-winning-outstanding-media-award": [
+   "2026-12-12T23:51:52.983582+00:00"
   ]
  },
  "days": {
@@ -6444,12 +6447,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 797
+  "2026-12-12": 798
  },
- "last_ts": "2026-12-12T23:41:52.983404+00:00",
+ "last_ts": "2026-12-12T23:51:52.983582+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3baed1b95959abbd80221bcda50846ed",
   "b75fabb9eab8ccb0541b62028bd811e0",
   "25694bd86a188d1bf086b50b5cad290f",
   "d3a5a1cc289fe7a962e033617a2cc0d3",
@@ -6508,6 +6510,7 @@
   "52e58afd3f37893a70f8e42c1b32b640",
   "457abd751387c4cb5ce6bf5c5271f24c",
   "8d055301378b6bd28b7f7e85383ba5dd",
-  "2e82d119044868d6253824f2c1e0685e"
+  "2e82d119044868d6253824f2c1e0685e",
+  "0de5a3fc5cf5f69c7e16d6f1d8dddba4"
  ]
 }
