@@ -6161,6 +6161,9 @@
   ],
   "gunmen-shot-me-at-close-range-says-injured-ndc-supporter": [
    "2026-12-12T09:21:52.968464+00:00"
+  ],
+  "four-customs-officers-feared-killed-as-boko-haram-suspects-attack-police-station": [
+   "2026-12-12T09:31:52.968602+00:00"
   ]
  },
  "days": {
@@ -6186,12 +6189,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 711
+  "2026-12-12": 712
  },
- "last_ts": "2026-12-12T09:21:52.968464+00:00",
+ "last_ts": "2026-12-12T09:31:52.968602+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fa0ed905f61989fa8982c3e0430df450",
   "38d7447f16561186660d9e4e88a12921",
   "b8b8786e4c4508759a493d10f92b2348",
   "a5f7fa116e450266ae5c72eea8216654",
@@ -6250,6 +6252,7 @@
   "79423b602a31c99ee6cf428c9d794335",
   "daa1ac9f0e7b7c1660c79bdaa992fc3a",
   "d159a0cc791e7025d424bb11fc0415d8",
-  "cd0222fa7b88fcbac769fa7ab42993d0"
+  "cd0222fa7b88fcbac769fa7ab42993d0",
+  "b3cbd1d14f87be5ce4c746528d6c3a3a"
  ]
 }
