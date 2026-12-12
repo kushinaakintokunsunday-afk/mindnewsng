@@ -6206,6 +6206,9 @@
   ],
   "us-congress-passes-funding-bill-to-avert-christmas-shutdown": [
    "2026-12-12T11:51:52.971084+00:00"
+  ],
+  "residents-troop-out-as-ekiti-lg-election-voting-commences-photos": [
+   "2026-12-12T12:01:52.971237+00:00"
   ]
  },
  "days": {
@@ -6231,12 +6234,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 726
+  "2026-12-12": 727
  },
- "last_ts": "2026-12-12T11:51:52.971084+00:00",
+ "last_ts": "2026-12-12T12:01:52.971237+00:00",
  "nogood": 0,
  "img_hashes": [
-  "15361efcb69aed6053d9b50b028c688f",
   "0156aab91bfbc5b08a99e62f1e4e8e3d",
   "79b0ad2cdde68615092b10a7ce6c1191",
   "f59f89b3a3d439332bbfa0bf5198a6ca",
@@ -6295,6 +6297,7 @@
   "3baed1b95959abbd80221bcda50846ed",
   "b75fabb9eab8ccb0541b62028bd811e0",
   "25694bd86a188d1bf086b50b5cad290f",
-  "d3a5a1cc289fe7a962e033617a2cc0d3"
+  "d3a5a1cc289fe7a962e033617a2cc0d3",
+  "68a8a87c1a688a373c04ec5870f43770"
  ]
 }
