@@ -6320,6 +6320,9 @@
   ],
   "australia-mentions-3-key-reason-why-there-is-massive-worker-shortages-in-2026": [
    "2026-12-12T18:11:52.977553+00:00"
+  ],
+  "rivers-rally-adc-alleges-plot-to-stop-atiku-amaechi-cries-out-over-gunfire": [
+   "2026-12-12T18:21:52.977726+00:00"
   ]
  },
  "days": {
@@ -6345,12 +6348,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 764
+  "2026-12-12": 765
  },
- "last_ts": "2026-12-12T18:11:52.977553+00:00",
+ "last_ts": "2026-12-12T18:21:52.977726+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d20cea898301a3b6ea1f64540cc50655",
   "bbad60764c3b5c3b223eb3360ef0512f",
   "229a5ee3e572298ad9e7b34c32bf6c68",
   "ce35bdc4b613b39f1f78a2de2b8aa818",
@@ -6409,6 +6411,7 @@
   "f0c80f8fe1af079e552d8a163b782961",
   "38a3e574ce19d41e3788bdea7cd7c079",
   "70d3de1c91454150e3f744895ba29f7d",
-  "45f4aedef3f016cf0fe21620a0f9339e"
+  "45f4aedef3f016cf0fe21620a0f9339e",
+  "bb36370768397f79576583c2b829adf8"
  ]
 }
