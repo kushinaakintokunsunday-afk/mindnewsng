@@ -6140,6 +6140,9 @@
   ],
   "qatar-coach-lopetegui-falls-before-asian-cup-with-martinez-lined-up": [
    "2026-12-12T08:11:52.967233+00:00"
+  ],
+  "2027-obi-atiku-are-working-for-tinubu-says-apc-s-morka": [
+   "2026-12-12T08:21:52.967451+00:00"
   ]
  },
  "days": {
@@ -6165,12 +6168,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 704
+  "2026-12-12": 705
  },
- "last_ts": "2026-12-12T08:11:52.967233+00:00",
+ "last_ts": "2026-12-12T08:21:52.967451+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3d0063baa73c06a32abbbac1b19d958b",
   "ef1f458df0849ba11ae73454850d7c3f",
   "352b58cc24ea6841c0549114a2ced7dc",
   "96c4241bfd56b9a7a7b3dad03ac16635",
@@ -6229,6 +6231,7 @@
   "ef07a64962bdd5af12b7887ff38cef52",
   "b82dbddfbe48d0bf61635519079c8c4a",
   "87953f465ed7ad13b3ddd8d016d2e8f2",
-  "1c71dd0cf2cc64a02ed8705bf8730886"
+  "1c71dd0cf2cc64a02ed8705bf8730886",
+  "cea56b2099b1ddeb7c91aac3899de544"
  ]
 }
