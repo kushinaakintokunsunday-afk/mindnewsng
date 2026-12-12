@@ -6377,6 +6377,9 @@
   ],
   "russia-ukraine-agree-holiday-ceasefire-will-it-hold": [
    "2026-12-12T21:21:52.980777+00:00"
+  ],
+  "the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water": [
+   "2026-12-12T21:31:52.980957+00:00"
   ]
  },
  "days": {
@@ -6402,12 +6405,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 783
+  "2026-12-12": 784
  },
- "last_ts": "2026-12-12T21:21:52.980777+00:00",
+ "last_ts": "2026-12-12T21:31:52.980957+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d159a0cc791e7025d424bb11fc0415d8",
   "cd0222fa7b88fcbac769fa7ab42993d0",
   "b3cbd1d14f87be5ce4c746528d6c3a3a",
   "6e13c40ef06a327bf138d7721e5a5ff6",
@@ -6466,6 +6468,7 @@
   "53fad9f77f229947ecc4e59c27e91c08",
   "5ee8f7ae967e8485c3fccb183f7f2bf1",
   "3a25cae55f2405389920d3a661926b6e",
-  "14bdc0c541190ac8d02e54cedcca4a89"
+  "14bdc0c541190ac8d02e54cedcca4a89",
+  "ca611692bf06116adddd907bb6400013"
  ]
 }
