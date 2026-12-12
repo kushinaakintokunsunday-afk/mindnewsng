@@ -6134,6 +6134,9 @@
   ],
   "new-report-reveals-countries-leading-africa-s-visa-free-travel-drive": [
    "2026-12-12T07:51:52.966928+00:00"
+  ],
+  "firefighters-battle-truck-blaze-amid-high-winds-in-arkansas": [
+   "2026-12-12T08:01:52.967100+00:00"
   ]
  },
  "days": {
@@ -6159,12 +6162,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 702
+  "2026-12-12": 703
  },
- "last_ts": "2026-12-12T07:51:52.966928+00:00",
+ "last_ts": "2026-12-12T08:01:52.967100+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2d1db89ce1594ce6859fed603877872f",
   "f700eac29999ef678b1f92d139a69ec3",
   "3d0063baa73c06a32abbbac1b19d958b",
   "ef1f458df0849ba11ae73454850d7c3f",
@@ -6223,6 +6225,7 @@
   "030a8f29342e0fe49ce337577dff9e47",
   "05e95b74a79ead1204c457e538504346",
   "ef07a64962bdd5af12b7887ff38cef52",
-  "b82dbddfbe48d0bf61635519079c8c4a"
+  "b82dbddfbe48d0bf61635519079c8c4a",
+  "87953f465ed7ad13b3ddd8d016d2e8f2"
  ]
 }
