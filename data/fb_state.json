@@ -6071,6 +6071,9 @@
   ],
   "guinness-world-records-confirms-116-year-old-whitehead-as-world-s-oldest-person": [
    "2026-12-12T04:21:52.963092+00:00"
+  ],
+  "why-india-s-modi-visit-to-canada-is-dividing-the-diaspora": [
+   "2026-12-12T04:31:52.963242+00:00"
   ]
  },
  "days": {
@@ -6096,12 +6099,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 681
+  "2026-12-12": 682
  },
- "last_ts": "2026-12-12T04:21:52.963092+00:00",
+ "last_ts": "2026-12-12T04:31:52.963242+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a0be10960390a869f96831d68bc1f2cc",
   "6517ec7de14aa0641f03d0a382d7f0b4",
   "364d948a6a332b8d9eac160727253fa1",
   "030a8f29342e0fe49ce337577dff9e47",
@@ -6160,6 +6162,7 @@
   "a62d54f5166410d0f99bc83deebfdbc1",
   "bf0bdc08c7480bb4f3f368264bd3252e",
   "9063ac35ca353de85fb87d7ba38a2458",
-  "d7301ad597fb07e42f57581a454256ea"
+  "d7301ad597fb07e42f57581a454256ea",
+  "d7f70d38c37b4608e563eaa1ae939d91"
  ]
 }
