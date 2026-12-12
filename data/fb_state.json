@@ -6110,6 +6110,9 @@
   ],
   "us-police-responding-to-shooting-at-milwaukee-islamic-centre": [
    "2026-12-12T06:31:52.965370+00:00"
+  ],
+  "can-gadi-eisenkot-deliver-political-change-in-israel": [
+   "2026-12-12T06:41:52.965609+00:00"
   ]
  },
  "days": {
@@ -6135,12 +6138,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 694
+  "2026-12-12": 695
  },
- "last_ts": "2026-12-12T06:31:52.965370+00:00",
+ "last_ts": "2026-12-12T06:41:52.965609+00:00",
  "nogood": 0,
  "img_hashes": [
-  "793918e37726e4751fe9cdb65c63987c",
   "b8f1d59638f1bd332e9a1e9b1a04a1b0",
   "bc2950c4c1fc2d9fb924e70ca2f92f05",
   "0457e5ad6598d15584a877beeff30333",
@@ -6199,6 +6201,7 @@
   "9b1839df7b29de77869ef69f36b86273",
   "d20cea898301a3b6ea1f64540cc50655",
   "bbad60764c3b5c3b223eb3360ef0512f",
-  "229a5ee3e572298ad9e7b34c32bf6c68"
+  "229a5ee3e572298ad9e7b34c32bf6c68",
+  "ce35bdc4b613b39f1f78a2de2b8aa818"
  ]
 }
