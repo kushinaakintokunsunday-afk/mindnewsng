@@ -6395,6 +6395,9 @@
   ],
   "cross-river-moves-closer-to-cleaner-public-transportation-with-240kw-ev-charging": [
    "2026-12-12T22:21:52.981913+00:00"
+  ],
+  "nigeria-did-not-bid-to-host-2027-fiba-women-s-afrobasket-nbbf": [
+   "2026-12-12T22:31:52.982076+00:00"
   ]
  },
  "days": {
@@ -6420,12 +6423,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 789
+  "2026-12-12": 790
  },
- "last_ts": "2026-12-12T22:21:52.981913+00:00",
+ "last_ts": "2026-12-12T22:31:52.982076+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4b71cfc8088fd9a00a304fd5f3a0b873",
   "370002320fec8e8a0879e441c1817db5",
   "64390a57b4bb1075d174511f7c418f9e",
   "b11e5846485fb46c5f23eb6b1ea37928",
@@ -6484,6 +6486,7 @@
   "cc4db1243fea119d60a2d1479f0c358f",
   "1dca4a21766f2b6c3dcb40327e3e74e4",
   "3bbcbdae7573463fafacb8163a148188",
-  "6a120e03bd090cea29e67eace388f332"
+  "6a120e03bd090cea29e67eace388f332",
+  "0d86d3c4e309fbe3ac5b23dcbc6c10f1"
  ]
 }
