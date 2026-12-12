@@ -6353,6 +6353,9 @@
   ],
   "funke-akindele-s-the-four-grosses-88-658-in-uk-167-663-in-us-canada": [
    "2026-12-12T20:01:52.979366+00:00"
+  ],
+  "firstbank-apdc-train-200-women-on-entrepreneurship-financial-inclusion": [
+   "2026-12-12T20:11:52.979586+00:00"
   ]
  },
  "days": {
@@ -6378,12 +6381,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 775
+  "2026-12-12": 776
  },
- "last_ts": "2026-12-12T20:01:52.979366+00:00",
+ "last_ts": "2026-12-12T20:11:52.979586+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b82dbddfbe48d0bf61635519079c8c4a",
   "87953f465ed7ad13b3ddd8d016d2e8f2",
   "1c71dd0cf2cc64a02ed8705bf8730886",
   "cea56b2099b1ddeb7c91aac3899de544",
@@ -6442,6 +6444,7 @@
   "3b1b2164f3bc4415550f6296ac1a6b5b",
   "5d9455ad5b531a888e4cd8b32a9d50eb",
   "592c558f2c29582c21c02864cc6093f9",
-  "29323c43205d90e8e6a0c2fa3cd2f1fb"
+  "29323c43205d90e8e6a0c2fa3cd2f1fb",
+  "95c2ee6eb1d91e9b2518eec5f25398c7"
  ]
 }
