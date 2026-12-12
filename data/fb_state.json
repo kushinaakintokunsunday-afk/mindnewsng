@@ -6248,6 +6248,9 @@
   ],
   "singapore-migrant-domestic-workers-entitled-to-specific-rest-day-per-week-under-": [
    "2026-12-12T14:11:52.973576+00:00"
+  ],
+  "joshua-faces-x-ray-over-suspected-broken-jaw-after-fury-fight": [
+   "2026-12-12T14:21:52.973753+00:00"
   ]
  },
  "days": {
@@ -6273,12 +6276,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 740
+  "2026-12-12": 741
  },
- "last_ts": "2026-12-12T14:11:52.973576+00:00",
+ "last_ts": "2026-12-12T14:21:52.973753+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9d2843129084bd8f8446171f453b33a7",
   "93f477255a9d476a4d324c17f9ae4e87",
   "dc3ca1cc96d612f05db160e5e63f5eb5",
   "3446c63c05ec8256baf0350ddeba9ff2",
@@ -6337,6 +6339,7 @@
   "81720cdf1fd053c0b379e725a52afab3",
   "e5311a8cf4c539f74a88a839f426306a",
   "520690ffc0aca6a3828a62e6171c60ed",
-  "3b9d797cc1228d293ea6326b5c5ffc02"
+  "3b9d797cc1228d293ea6326b5c5ffc02",
+  "96fcdebb433b6b97f858a75e44cee266"
  ]
 }
