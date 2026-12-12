@@ -6203,6 +6203,9 @@
   ],
   "nsc-dg-olopade-hails-joshua-after-historic-victory-over-fury": [
    "2026-12-12T11:41:52.970900+00:00"
+  ],
+  "us-congress-passes-funding-bill-to-avert-christmas-shutdown": [
+   "2026-12-12T11:51:52.971084+00:00"
   ]
  },
  "days": {
@@ -6228,12 +6231,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 725
+  "2026-12-12": 726
  },
- "last_ts": "2026-12-12T11:41:52.970900+00:00",
+ "last_ts": "2026-12-12T11:51:52.971084+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ebd06975d89bebf35b6b671c3ca04360",
   "15361efcb69aed6053d9b50b028c688f",
   "0156aab91bfbc5b08a99e62f1e4e8e3d",
   "79b0ad2cdde68615092b10a7ce6c1191",
@@ -6292,6 +6294,7 @@
   "a027a8b5aa261d12254f44ed2e599677",
   "3baed1b95959abbd80221bcda50846ed",
   "b75fabb9eab8ccb0541b62028bd811e0",
-  "25694bd86a188d1bf086b50b5cad290f"
+  "25694bd86a188d1bf086b50b5cad290f",
+  "d3a5a1cc289fe7a962e033617a2cc0d3"
  ]
 }
