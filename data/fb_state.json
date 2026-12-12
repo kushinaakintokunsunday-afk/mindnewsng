@@ -6218,6 +6218,9 @@
   ],
   "tinubu-s-govt-facilitated-38-projects-in-kebbi-commissioner": [
    "2026-12-12T12:31:52.971813+00:00"
+  ],
+  "plateau-apc-resumes-campaign-after-security-concerns": [
+   "2026-12-12T12:41:52.971990+00:00"
   ]
  },
  "days": {
@@ -6243,12 +6246,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 730
+  "2026-12-12": 731
  },
- "last_ts": "2026-12-12T12:31:52.971813+00:00",
+ "last_ts": "2026-12-12T12:41:52.971990+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f59f89b3a3d439332bbfa0bf5198a6ca",
   "25332faa6b09d0a3900f9a0ca98555e9",
   "a0ee858d1f0aee21e2bcb61783161a2a",
   "0b64d9f81c4e2dab7d33500ef97bbd40",
@@ -6307,6 +6309,7 @@
   "d3a5a1cc289fe7a962e033617a2cc0d3",
   "68a8a87c1a688a373c04ec5870f43770",
   "61de28434e1c847b5d0e7e8fc10967b9",
-  "a19faf873c5bb7362a8f1c235dbd75dc"
+  "a19faf873c5bb7362a8f1c235dbd75dc",
+  "1c35d37d30e61b7626f960719a43bb08"
  ]
 }
