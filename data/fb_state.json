@@ -6287,6 +6287,9 @@
   ],
   "palestinian-triathlete-abdelrahman-tantish-sets-sights-on-2028-olympics": [
    "2026-12-12T16:21:52.975677+00:00"
+  ],
+  "tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts": [
+   "2026-12-12T16:31:52.975905+00:00"
   ]
  },
  "days": {
@@ -6312,12 +6315,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 753
+  "2026-12-12": 754
  },
- "last_ts": "2026-12-12T16:21:52.975677+00:00",
+ "last_ts": "2026-12-12T16:31:52.975905+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d7301ad597fb07e42f57581a454256ea",
   "d7f70d38c37b4608e563eaa1ae939d91",
   "0a40f6527c8c0798e3ddde55b4430d74",
   "13d5672b6651380e861be24c50a29be2",
@@ -6376,6 +6378,7 @@
   "e71e3a016827fe1ceb4bbbb8ffeefbdc",
   "fabaae683fb68b7a01eefe63b2f77cbb",
   "96c4241bfd56b9a7a7b3dad03ac16635",
-  "dba858ff9c3d60b35194f92bd4d57dcc"
+  "dba858ff9c3d60b35194f92bd4d57dcc",
+  "a5f70d892505a12a35c4ca4651db124d"
  ]
 }
