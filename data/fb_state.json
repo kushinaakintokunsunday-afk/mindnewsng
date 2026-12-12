@@ -6305,6 +6305,9 @@
   ],
   "tinubu-congratulates-anthony-joshua-on-historic-heavyweight-victory-over-tyson-f": [
    "2026-12-12T17:21:52.976735+00:00"
+  ],
+  "civil-war-chidoka-urges-tinubu-to-apologise-over-asaba-killings": [
+   "2026-12-12T17:31:52.976892+00:00"
   ]
  },
  "days": {
@@ -6330,12 +6333,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 759
+  "2026-12-12": 760
  },
- "last_ts": "2026-12-12T17:21:52.976735+00:00",
+ "last_ts": "2026-12-12T17:31:52.976892+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6994b3bd17f553272aed2b9ac36def66",
   "9bf5ef1081d649a16228c15fe67cad24",
   "9b1839df7b29de77869ef69f36b86273",
   "d20cea898301a3b6ea1f64540cc50655",
@@ -6394,6 +6396,7 @@
   "79820722aebb9c0d7001c6a8794a9d97",
   "9ec2358ae05cd862072fde0d99599cf9",
   "f987b2c9de714b8478fc46023acdf413",
-  "f0c80f8fe1af079e552d8a163b782961"
+  "f0c80f8fe1af079e552d8a163b782961",
+  "38a3e574ce19d41e3788bdea7cd7c079"
  ]
 }
