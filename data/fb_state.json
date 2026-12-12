@@ -6173,6 +6173,9 @@
   ],
   "us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff": [
    "2026-12-12T10:01:52.969153+00:00"
+  ],
+  "us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trump-s-dc-projects": [
+   "2026-12-12T10:11:52.969294+00:00"
   ]
  },
  "days": {
@@ -6198,12 +6201,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 715
+  "2026-12-12": 716
  },
- "last_ts": "2026-12-12T10:01:52.969153+00:00",
+ "last_ts": "2026-12-12T10:11:52.969294+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a5f7fa116e450266ae5c72eea8216654",
   "0d4863cc3994c95708b0b19b90b0a96d",
   "f4ec63564eacada77141870bed23a0b0",
   "3e920dc7043f87829c430631fa83d19a",
@@ -6262,6 +6264,7 @@
   "cd0222fa7b88fcbac769fa7ab42993d0",
   "b3cbd1d14f87be5ce4c746528d6c3a3a",
   "6e13c40ef06a327bf138d7721e5a5ff6",
-  "dc98e2286f5d256ae5e6c91ac573c4fb"
+  "dc98e2286f5d256ae5e6c91ac573c4fb",
+  "4b71cfc8088fd9a00a304fd5f3a0b873"
  ]
 }
