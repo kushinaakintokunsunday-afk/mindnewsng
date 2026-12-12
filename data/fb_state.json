@@ -6143,6 +6143,9 @@
   ],
   "2027-obi-atiku-are-working-for-tinubu-says-apc-s-morka": [
    "2026-12-12T08:21:52.967451+00:00"
+  ],
+  "tyson-fury-vs-anthony-joshua-live-wba-heavyweight-boxing-title-fight": [
+   "2026-12-12T08:31:52.967637+00:00"
   ]
  },
  "days": {
@@ -6168,12 +6171,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 705
+  "2026-12-12": 706
  },
- "last_ts": "2026-12-12T08:21:52.967451+00:00",
+ "last_ts": "2026-12-12T08:31:52.967637+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ef1f458df0849ba11ae73454850d7c3f",
   "352b58cc24ea6841c0549114a2ced7dc",
   "96c4241bfd56b9a7a7b3dad03ac16635",
   "85af33a7d08d529d171e3f0e4a47544a",
@@ -6232,6 +6234,7 @@
   "b82dbddfbe48d0bf61635519079c8c4a",
   "87953f465ed7ad13b3ddd8d016d2e8f2",
   "1c71dd0cf2cc64a02ed8705bf8730886",
-  "cea56b2099b1ddeb7c91aac3899de544"
+  "cea56b2099b1ddeb7c91aac3899de544",
+  "3a65753302dd64a43e0ea3f3e274b9af"
  ]
 }
