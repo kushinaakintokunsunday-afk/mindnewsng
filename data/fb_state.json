@@ -6362,6 +6362,9 @@
   ],
   "igp-orders-nationwide-crackdown-on-illegal-firearms-ahead-of-2027-general-electi": [
    "2026-12-12T20:31:52.979936+00:00"
+  ],
+  "inec-cleans-up-national-register-of-voters-ahead-of-2027-elections": [
+   "2026-12-12T20:41:52.980123+00:00"
   ]
  },
  "days": {
@@ -6387,12 +6390,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 778
+  "2026-12-12": 779
  },
- "last_ts": "2026-12-12T20:31:52.979936+00:00",
+ "last_ts": "2026-12-12T20:41:52.980123+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1c71dd0cf2cc64a02ed8705bf8730886",
   "cea56b2099b1ddeb7c91aac3899de544",
   "3a65753302dd64a43e0ea3f3e274b9af",
   "79423b602a31c99ee6cf428c9d794335",
@@ -6451,6 +6453,7 @@
   "592c558f2c29582c21c02864cc6093f9",
   "29323c43205d90e8e6a0c2fa3cd2f1fb",
   "95c2ee6eb1d91e9b2518eec5f25398c7",
-  "55717c77d7324e3ba20765153a0d42dd"
+  "55717c77d7324e3ba20765153a0d42dd",
+  "7d0d43f96a94135f8dbed25848f20e95"
  ]
 }
