@@ -6179,6 +6179,9 @@
   ],
   "tinubu-lauds-us-renewed-commitment-to-nigeria-s-fight-against-terrorism": [
    "2026-12-12T10:21:52.969452+00:00"
+  ],
+  "fg-moves-to-simplify-business-licensing-tackle-illegal-taxation": [
+   "2026-12-12T10:31:52.969650+00:00"
   ]
  },
  "days": {
@@ -6204,12 +6207,11 @@
   "2026-12-09": 366,
   "2026-12-10": 510,
   "2026-12-11": 654,
-  "2026-12-12": 717
+  "2026-12-12": 718
  },
- "last_ts": "2026-12-12T10:21:52.969452+00:00",
+ "last_ts": "2026-12-12T10:31:52.969650+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f4ec63564eacada77141870bed23a0b0",
   "3e920dc7043f87829c430631fa83d19a",
   "e6b75f6de0b75a29280558ab3d4e42c3",
   "f1226b22dc178ec900a11c188164fb95",
@@ -6268,6 +6270,7 @@
   "6e13c40ef06a327bf138d7721e5a5ff6",
   "dc98e2286f5d256ae5e6c91ac573c4fb",
   "4b71cfc8088fd9a00a304fd5f3a0b873",
-  "370002320fec8e8a0879e441c1817db5"
+  "370002320fec8e8a0879e441c1817db5",
+  "64390a57b4bb1075d174511f7c418f9e"
  ]
 }
