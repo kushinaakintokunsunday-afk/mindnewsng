@@ -6641,6 +6641,9 @@
   ],
   "ogunbote-begins-plateau-ultimatum-with-barau-test": [
    "2026-12-13T12:11:52.996381+00:00"
+  ],
+  "are-nigeria-s-police-judiciary-anti-media-by-tonnie-iredia": [
+   "2026-12-13T12:21:52.996536+00:00"
   ]
  },
  "days": {
@@ -6667,12 +6670,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 872
+  "2026-12-13": 873
  },
- "last_ts": "2026-12-13T12:11:52.996381+00:00",
+ "last_ts": "2026-12-13T12:21:52.996536+00:00",
  "nogood": 0,
  "img_hashes": [
-  "021bd5765afa2ef42826aaffa471f3db",
   "992dd5822936c86772964dbec8fc284d",
   "257d91008d1de5684bab7b02b9e3e2ee",
   "2615e0c1d59ee40a9d61b78ead16893d",
@@ -6731,6 +6733,7 @@
   "1fe05168c775b2493f34b6be58c2a792",
   "9233d9fcfba1b29b0ece0477b5e3ef73",
   "13529d0be145e69613fae65b0dc48ecf",
-  "fcaf9820260d4c9ff344219784005ac1"
+  "fcaf9820260d4c9ff344219784005ac1",
+  "a458459fd7fdd5f24810637c0aa44a9b"
  ]
 }
