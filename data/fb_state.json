@@ -6587,6 +6587,9 @@
   ],
   "marriage-was-never-designed-to-favour-women-angela-eguavoen": [
    "2026-12-13T09:11:52.993238+00:00"
+  ],
+  "protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot": [
+   "2026-12-13T09:21:52.993445+00:00"
   ]
  },
  "days": {
@@ -6613,12 +6616,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 854
+  "2026-12-13": 855
  },
- "last_ts": "2026-12-13T09:11:52.993238+00:00",
+ "last_ts": "2026-12-13T09:21:52.993445+00:00",
  "nogood": 0,
  "img_hashes": [
-  "14bdc0c541190ac8d02e54cedcca4a89",
   "ca611692bf06116adddd907bb6400013",
   "cc4db1243fea119d60a2d1479f0c358f",
   "1dca4a21766f2b6c3dcb40327e3e74e4",
@@ -6677,6 +6679,7 @@
   "a604836639c8b8c0fc70c7a1dad980d4",
   "62539d27c255d054c4992ad19bbb4706",
   "5e33d4de271c5629a7dddd217b7ac263",
-  "15011e658b1e896344dbf12afc194a01"
+  "15011e658b1e896344dbf12afc194a01",
+  "b08f6563a31784fd3fe391c488d7e480"
  ]
 }
