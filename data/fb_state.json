@@ -6758,6 +6758,9 @@
   ],
   "okrika-egini-and-udu-greatness-echoes-of-a-hero-s-journey-by-justice-iyasere": [
    "2026-12-13T18:31:53.003552+00:00"
+  ],
+  "high-transport-fares-threaten-families-festive-reunions": [
+   "2026-12-13T18:41:53.003759+00:00"
   ]
  },
  "days": {
@@ -6784,12 +6787,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 910
+  "2026-12-13": 911
  },
- "last_ts": "2026-12-13T18:31:53.003552+00:00",
+ "last_ts": "2026-12-13T18:41:53.003759+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c59fa364aa88d768eac67ec0c4c93a72",
   "a26fd5f26075260762fb669f6820546e",
   "a604836639c8b8c0fc70c7a1dad980d4",
   "62539d27c255d054c4992ad19bbb4706",
@@ -6848,6 +6850,7 @@
   "983eaf81b52ddc0f7ff72ba1a591345a",
   "d38c3837f98d942d1c6dd4a15f410d5c",
   "178183e12114acc397c7acbc286ce738",
-  "adb85fd777860bbae49b1e99b0a73b42"
+  "adb85fd777860bbae49b1e99b0a73b42",
+  "48f9aae228d91862f06e4818f6292224"
  ]
 }
