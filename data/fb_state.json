@@ -6665,6 +6665,9 @@
   ],
   "ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest": [
    "2026-12-13T13:31:52.998140+00:00"
+  ],
+  "state-police-mr-president-one-down-more-to-go": [
+   "2026-12-13T13:41:52.998293+00:00"
   ]
  },
  "days": {
@@ -6691,12 +6694,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 880
+  "2026-12-13": 881
  },
- "last_ts": "2026-12-13T13:31:52.998140+00:00",
+ "last_ts": "2026-12-13T13:41:52.998293+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f8c4e3040999db646437d957408cc098",
   "5f5a1c3288641275c52c95d5143a8c88",
   "57360988f137faf47baf6b6d6628519f",
   "febdf532a16d0bf92ef0388757c8ea5c",
@@ -6755,6 +6757,7 @@
   "2bbce3b9baac1f4c9e02e810fbedc88a",
   "a0f8d8cdd73f839a97d9551fe344a243",
   "e81fd98d7144aa5bf8876037ef224dd8",
-  "8413fb71c8026f0062118bfde49ddc11"
+  "8413fb71c8026f0062118bfde49ddc11",
+  "6dfe7709b81ff2ae6fa8e985b436ca66"
  ]
 }
