@@ -6611,6 +6611,9 @@
   ],
   "iran-war-live-tehran-says-air-defences-rebuilt-fighting-rages-in-yemen": [
    "2026-12-13T10:31:52.994661+00:00"
+  ],
+  "suspended-oyo-chairmen-reject-fraud-tag": [
+   "2026-12-13T10:41:52.994797+00:00"
   ]
  },
  "days": {
@@ -6637,12 +6640,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 862
+  "2026-12-13": 863
  },
- "last_ts": "2026-12-13T10:31:52.994661+00:00",
+ "last_ts": "2026-12-13T10:41:52.994797+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2ec5c777085e8494799bc626d4f12e7e",
   "52e58afd3f37893a70f8e42c1b32b640",
   "457abd751387c4cb5ce6bf5c5271f24c",
   "8d055301378b6bd28b7f7e85383ba5dd",
@@ -6701,6 +6703,7 @@
   "39adb964981ff77666c62b3e1d0c15af",
   "3214fa688ca511cd741b72cfc78411af",
   "a0dc4e34ce541077c25f44706e5f59d1",
-  "86a25f5d57aafec80baa6eed14d74f39"
+  "86a25f5d57aafec80baa6eed14d74f39",
+  "6c8ece24a24804b2f3a4186d7f98e314"
  ]
 }
