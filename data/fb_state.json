@@ -6788,6 +6788,9 @@
   ],
   "eisenkot-takes-over-as-autopilot-strikes-hit-gaza-s-shrinking-kill-zone": [
    "2026-12-13T20:11:53.005437+00:00"
+  ],
+  "ekiti-lg-poll-apc-clears-chairmanship-councillorship-positions": [
+   "2026-12-13T20:21:53.005599+00:00"
   ]
  },
  "days": {
@@ -6814,12 +6817,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 920
+  "2026-12-13": 921
  },
- "last_ts": "2026-12-13T20:11:53.005437+00:00",
+ "last_ts": "2026-12-13T20:21:53.005599+00:00",
  "nogood": 0,
  "img_hashes": [
-  "39adb964981ff77666c62b3e1d0c15af",
   "3214fa688ca511cd741b72cfc78411af",
   "a0dc4e34ce541077c25f44706e5f59d1",
   "86a25f5d57aafec80baa6eed14d74f39",
@@ -6878,6 +6880,7 @@
   "a9555060a2ace02445bbf2c2d2981d0e",
   "ff3b197ba2169088c1eca911d89d3d2e",
   "952479c3dffe21c855c39771e01f9214",
-  "11659d58732b5b6ac1a0115fce7fa1f3"
+  "11659d58732b5b6ac1a0115fce7fa1f3",
+  "ab4ed6ae97263aec511f0d2eb04156cf"
  ]
 }
