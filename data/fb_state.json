@@ -6749,6 +6749,9 @@
   ],
   "2face-rules-out-having-more-children-reacts-as-fans-chant-annie-s-name-at-lagos-": [
    "2026-12-13T18:01:53.002978+00:00"
+  ],
+  "lekjaa-wins-fourth-term-as-morocco-fa-president": [
+   "2026-12-13T18:11:53.003136+00:00"
   ]
  },
  "days": {
@@ -6775,12 +6778,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 907
+  "2026-12-13": 908
  },
- "last_ts": "2026-12-13T18:01:53.002978+00:00",
+ "last_ts": "2026-12-13T18:11:53.003136+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe7628970c1cefc8ba0a79516f2d41b6",
   "76e2da0bd7e7c2c87f6b8dc32550f4eb",
   "5c62162ce4e050adca428eb8320e5e77",
   "c59fa364aa88d768eac67ec0c4c93a72",
@@ -6839,6 +6841,7 @@
   "e5bf9ba496245a8807b5d01f53b5c77b",
   "e5b3fb1cc8cd4f6f21d1d829da5b2250",
   "fe4a0395726b1dc191006c5e6eb03116",
-  "983eaf81b52ddc0f7ff72ba1a591345a"
+  "983eaf81b52ddc0f7ff72ba1a591345a",
+  "d38c3837f98d942d1c6dd4a15f410d5c"
  ]
 }
