@@ -6743,6 +6743,9 @@
   ],
   "the-dangotisation-of-africa-and-the-aliko-dangote-phenomenon-by-dan-d-kunle": [
    "2026-12-13T17:41:53.002582+00:00"
+  ],
+  "yobe-residents-raise-concern-over-influx-of-mahamid-arabs-from-niger-republic": [
+   "2026-12-13T17:51:53.002783+00:00"
   ]
  },
  "days": {
@@ -6769,12 +6772,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 905
+  "2026-12-13": 906
  },
- "last_ts": "2026-12-13T17:41:53.002582+00:00",
+ "last_ts": "2026-12-13T17:51:53.002783+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fd7c940683ef7186c617ea84372eac81",
   "a6e2b188cbc7b20dedea81461b0a8bee",
   "fe7628970c1cefc8ba0a79516f2d41b6",
   "76e2da0bd7e7c2c87f6b8dc32550f4eb",
@@ -6833,6 +6835,7 @@
   "074b4ba9d69dc36208700ec2cf9bdbe7",
   "c9f8ea06cb1cf46abe887c1bbbf4a8b3",
   "e5bf9ba496245a8807b5d01f53b5c77b",
-  "e5b3fb1cc8cd4f6f21d1d829da5b2250"
+  "e5b3fb1cc8cd4f6f21d1d829da5b2250",
+  "fe4a0395726b1dc191006c5e6eb03116"
  ]
 }
