@@ -6431,6 +6431,9 @@
   ],
   "atiku-s-billboards-and-selective-amnesia-why-atiku-s-camp-should-know-better-tha": [
    "2026-12-13T00:31:52.984216+00:00"
+  ],
+  "wike-takes-governance-to-grassroots-orders-restoration-of-electricity-in-abaji": [
+   "2026-12-13T00:41:52.984385+00:00"
   ]
  },
  "days": {
@@ -6457,12 +6460,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 802
+  "2026-12-13": 803
  },
- "last_ts": "2026-12-13T00:31:52.984216+00:00",
+ "last_ts": "2026-12-13T00:41:52.984385+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d3a5a1cc289fe7a962e033617a2cc0d3",
   "68a8a87c1a688a373c04ec5870f43770",
   "61de28434e1c847b5d0e7e8fc10967b9",
   "a19faf873c5bb7362a8f1c235dbd75dc",
@@ -6521,6 +6523,7 @@
   "2e82d119044868d6253824f2c1e0685e",
   "0de5a3fc5cf5f69c7e16d6f1d8dddba4",
   "3f9cebd1b960fa0f4e99f01ff06d9f87",
-  "ba8ef73023f6fc8adee0249d3b36c01c"
+  "ba8ef73023f6fc8adee0249d3b36c01c",
+  "fff5c47e51b419e0a099912bd4ddc17d"
  ]
 }
