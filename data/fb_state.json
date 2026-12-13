@@ -6575,6 +6575,9 @@
   ],
   "visually-impaired-unilag-student-maduka-wins-campus-journalist-of-the-year": [
    "2026-12-13T08:31:52.992544+00:00"
+  ],
+  "haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs": [
+   "2026-12-13T08:41:52.992702+00:00"
   ]
  },
  "days": {
@@ -6601,12 +6604,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 850
+  "2026-12-13": 851
  },
- "last_ts": "2026-12-13T08:31:52.992544+00:00",
+ "last_ts": "2026-12-13T08:41:52.992702+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7d0d43f96a94135f8dbed25848f20e95",
   "53fad9f77f229947ecc4e59c27e91c08",
   "5ee8f7ae967e8485c3fccb183f7f2bf1",
   "3a25cae55f2405389920d3a661926b6e",
@@ -6665,6 +6667,7 @@
   "76e2da0bd7e7c2c87f6b8dc32550f4eb",
   "5c62162ce4e050adca428eb8320e5e77",
   "c59fa364aa88d768eac67ec0c4c93a72",
-  "a26fd5f26075260762fb669f6820546e"
+  "a26fd5f26075260762fb669f6820546e",
+  "a604836639c8b8c0fc70c7a1dad980d4"
  ]
 }
