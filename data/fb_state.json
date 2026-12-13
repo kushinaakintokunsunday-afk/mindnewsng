@@ -6482,6 +6482,9 @@
   ],
   "tinubu-s-economic-reforms-need-time-to-manifest-bago": [
    "2026-12-13T03:21:52.987189+00:00"
+  ],
+  "state-police-stakeholders-split-on-operational-modalities": [
+   "2026-12-13T03:31:52.987375+00:00"
   ]
  },
  "days": {
@@ -6508,12 +6511,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 819
+  "2026-12-13": 820
  },
- "last_ts": "2026-12-13T03:21:52.987189+00:00",
+ "last_ts": "2026-12-13T03:31:52.987375+00:00",
  "nogood": 0,
  "img_hashes": [
-  "716cbcec1e453222fcce9a36fded2e2a",
   "88ad1647c90842dac0cb693202d1a9bb",
   "fa15f4e80cbbdaaac9a259b3b7fa51eb",
   "ffdaf4aea11d5758bd3e072897b655e6",
@@ -6572,6 +6574,7 @@
   "f8c4e3040999db646437d957408cc098",
   "5f5a1c3288641275c52c95d5143a8c88",
   "57360988f137faf47baf6b6d6628519f",
-  "febdf532a16d0bf92ef0388757c8ea5c"
+  "febdf532a16d0bf92ef0388757c8ea5c",
+  "9f3c462d8e911be64d8ecdd5f43a74d6"
  ]
 }
