@@ -6698,6 +6698,9 @@
   ],
   "lockdown-gunmen-disrupt-atiku-s-rivers-campaign": [
    "2026-12-13T15:21:53.000011+00:00"
+  ],
+  "fg-agencies-must-remove-barriers-to-business-growth-pebec": [
+   "2026-12-13T15:31:53.000168+00:00"
   ]
  },
  "days": {
@@ -6724,12 +6727,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 891
+  "2026-12-13": 892
  },
- "last_ts": "2026-12-13T15:21:53.000011+00:00",
+ "last_ts": "2026-12-13T15:31:53.000168+00:00",
  "nogood": 0,
  "img_hashes": [
-  "837bac55743cfb41e4d79b6adecb7cfd",
   "769295fd76c7cd2de0c2b58ec2011bc2",
   "0c3190c88bd6c33d515b0e58c450e6f9",
   "7d9e489673e3454369803570e6eadaea",
@@ -6788,6 +6790,7 @@
   "19a19bdec8b174552c7d7b619c29161a",
   "2e3b48bdd96486289c2cc4c17ad064ff",
   "68da72c8a5242e48ed0c5a8fe145f64c",
-  "247efd0240c38764beb6179c7f0356a7"
+  "247efd0240c38764beb6179c7f0356a7",
+  "48011e31b7d690f98fd963cd1c1f2e3e"
  ]
 }
