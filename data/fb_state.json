@@ -6689,6 +6689,9 @@
   ],
   "london-diary-where-science-met-my-arsenal-passion": [
    "2026-12-13T14:51:52.999472+00:00"
+  ],
+  "apc-advert-trucks-in-miami-spark-obi-atiku-backlash": [
+   "2026-12-13T15:01:52.999637+00:00"
   ]
  },
  "days": {
@@ -6715,12 +6718,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 888
+  "2026-12-13": 889
  },
- "last_ts": "2026-12-13T14:51:52.999472+00:00",
+ "last_ts": "2026-12-13T15:01:52.999637+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0e3c4e008fd03168cc8f758e4aa17ecb",
   "162c67bc694bb3cb47a9ae9e9a5df956",
   "0c57357df503bda4a84b1429873c5097",
   "837bac55743cfb41e4d79b6adecb7cfd",
@@ -6779,6 +6781,7 @@
   "7e60fe19d5ab7c3c7b22647fbef38e49",
   "114e5e9399eb3cd94807bc04b41879be",
   "fb9fa9edfe5d9df2f46f3ccd178805ed",
-  "19a19bdec8b174552c7d7b619c29161a"
+  "19a19bdec8b174552c7d7b619c29161a",
+  "2e3b48bdd96486289c2cc4c17ad064ff"
  ]
 }
