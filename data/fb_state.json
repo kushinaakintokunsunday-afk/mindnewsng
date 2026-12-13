@@ -6593,6 +6593,9 @@
   ],
   "thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang": [
    "2026-12-13T09:31:52.993652+00:00"
+  ],
+  "israelis-hold-rival-rallies-for-and-against-eisenkot-s-new-government": [
+   "2026-12-13T09:41:52.993813+00:00"
   ]
  },
  "days": {
@@ -6619,12 +6622,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 856
+  "2026-12-13": 857
  },
- "last_ts": "2026-12-13T09:31:52.993652+00:00",
+ "last_ts": "2026-12-13T09:41:52.993813+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cc4db1243fea119d60a2d1479f0c358f",
   "1dca4a21766f2b6c3dcb40327e3e74e4",
   "3bbcbdae7573463fafacb8163a148188",
   "6a120e03bd090cea29e67eace388f332",
@@ -6683,6 +6685,7 @@
   "5e33d4de271c5629a7dddd217b7ac263",
   "15011e658b1e896344dbf12afc194a01",
   "b08f6563a31784fd3fe391c488d7e480",
-  "45b9488556900a62a034cd9b48493cfe"
+  "45b9488556900a62a034cd9b48493cfe",
+  "2018e5d4696bf8ed2c5c2a6ba52f54fa"
  ]
 }
