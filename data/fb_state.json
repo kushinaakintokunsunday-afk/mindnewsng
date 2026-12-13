@@ -6692,6 +6692,9 @@
   ],
   "apc-advert-trucks-in-miami-spark-obi-atiku-backlash": [
    "2026-12-13T15:01:52.999637+00:00"
+  ],
+  "how-ai-is-reshaping-nigerian-filmmaking": [
+   "2026-12-13T15:11:52.999823+00:00"
   ]
  },
  "days": {
@@ -6718,12 +6721,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 889
+  "2026-12-13": 890
  },
- "last_ts": "2026-12-13T15:01:52.999637+00:00",
+ "last_ts": "2026-12-13T15:11:52.999823+00:00",
  "nogood": 0,
  "img_hashes": [
-  "162c67bc694bb3cb47a9ae9e9a5df956",
   "0c57357df503bda4a84b1429873c5097",
   "837bac55743cfb41e4d79b6adecb7cfd",
   "769295fd76c7cd2de0c2b58ec2011bc2",
@@ -6782,6 +6784,7 @@
   "114e5e9399eb3cd94807bc04b41879be",
   "fb9fa9edfe5d9df2f46f3ccd178805ed",
   "19a19bdec8b174552c7d7b619c29161a",
-  "2e3b48bdd96486289c2cc4c17ad064ff"
+  "2e3b48bdd96486289c2cc4c17ad064ff",
+  "68da72c8a5242e48ed0c5a8fe145f64c"
  ]
 }
