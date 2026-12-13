@@ -6677,6 +6677,9 @@
   ],
   "xenophobia-another-nigerian-killed-abuja-yet-to-act": [
    "2026-12-13T14:11:52.998811+00:00"
+  ],
+  "30-pay-rise-won-t-stop-japa-doctors-nurses": [
+   "2026-12-13T14:21:52.998975+00:00"
   ]
  },
  "days": {
@@ -6703,12 +6706,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 884
+  "2026-12-13": 885
  },
- "last_ts": "2026-12-13T14:11:52.998811+00:00",
+ "last_ts": "2026-12-13T14:21:52.998975+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9f3c462d8e911be64d8ecdd5f43a74d6",
   "b8db26ba32f63af63a651d317b0c3b17",
   "c795e4bcab3c971d7a145ed2834903f1",
   "41abbb0e601b1428f88da6d2881e035a",
@@ -6767,6 +6769,7 @@
   "6dfe7709b81ff2ae6fa8e985b436ca66",
   "2d290fb8841d6f6b64c89897aabb3017",
   "1a3fa8101682d95d1b3a6af2fdb5a3ee",
-  "ff90c9ef3102ebece47ccb5780710029"
+  "ff90c9ef3102ebece47ccb5780710029",
+  "7e60fe19d5ab7c3c7b22647fbef38e49"
  ]
 }
