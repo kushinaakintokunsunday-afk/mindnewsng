@@ -6440,6 +6440,9 @@
   ],
   "kebbi-police-parade-serving-lawmaker-13-others-over-alleged-political-violence-t": [
    "2026-12-13T01:01:52.984742+00:00"
+  ],
+  "governor-abba-won-t-be-distracted-by-political-manipulation-will-focus-on-kano-f": [
+   "2026-12-13T01:11:52.984935+00:00"
   ]
  },
  "days": {
@@ -6466,12 +6469,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 805
+  "2026-12-13": 806
  },
- "last_ts": "2026-12-13T01:01:52.984742+00:00",
+ "last_ts": "2026-12-13T01:11:52.984935+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a19faf873c5bb7362a8f1c235dbd75dc",
   "1c35d37d30e61b7626f960719a43bb08",
   "1aba6d2756bb7f8d1edd9955fb1951a4",
   "eef717c11f2b728cf08cf956ddf070af",
@@ -6530,6 +6532,7 @@
   "ba8ef73023f6fc8adee0249d3b36c01c",
   "fff5c47e51b419e0a099912bd4ddc17d",
   "3e67f0e7d81cdeff7f0a5f80f862719f",
-  "021bd5765afa2ef42826aaffa471f3db"
+  "021bd5765afa2ef42826aaffa471f3db",
+  "992dd5822936c86772964dbec8fc284d"
  ]
 }
