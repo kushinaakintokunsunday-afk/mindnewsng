@@ -6425,6 +6425,9 @@
   ],
   "africatech-prize-a-new-era-for-african-innovation": [
    "2026-12-13T00:11:52.983914+00:00"
+  ],
+  "catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile": [
+   "2026-12-13T00:21:52.984062+00:00"
   ]
  },
  "days": {
@@ -6451,12 +6454,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 800
+  "2026-12-13": 801
  },
- "last_ts": "2026-12-13T00:11:52.983914+00:00",
+ "last_ts": "2026-12-13T00:21:52.984062+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b75fabb9eab8ccb0541b62028bd811e0",
   "25694bd86a188d1bf086b50b5cad290f",
   "d3a5a1cc289fe7a962e033617a2cc0d3",
   "68a8a87c1a688a373c04ec5870f43770",
@@ -6515,6 +6517,7 @@
   "457abd751387c4cb5ce6bf5c5271f24c",
   "8d055301378b6bd28b7f7e85383ba5dd",
   "2e82d119044868d6253824f2c1e0685e",
-  "0de5a3fc5cf5f69c7e16d6f1d8dddba4"
+  "0de5a3fc5cf5f69c7e16d6f1d8dddba4",
+  "3f9cebd1b960fa0f4e99f01ff06d9f87"
  ]
 }
