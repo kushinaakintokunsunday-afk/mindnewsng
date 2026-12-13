@@ -6833,6 +6833,9 @@
   ],
   "tennis-merit-petroleum-unveils-40m-prize-for-national-open-tournament": [
    "2026-12-13T22:41:53.007928+00:00"
+  ],
+  "campaign-shooting-rivers-adc-petitions-igp-inec-others-dismisses-police-denial": [
+   "2026-12-13T22:51:53.008074+00:00"
   ]
  },
  "days": {
@@ -6859,12 +6862,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 935
+  "2026-12-13": 936
  },
- "last_ts": "2026-12-13T22:41:53.007928+00:00",
+ "last_ts": "2026-12-13T22:51:53.008074+00:00",
  "nogood": 0,
  "img_hashes": [
-  "86ac0c66b1597c69ed0200206293c4f8",
   "5184c1d4ac82581c8ceab2fda81c21be",
   "2bbce3b9baac1f4c9e02e810fbedc88a",
   "a0f8d8cdd73f839a97d9551fe344a243",
@@ -6923,6 +6925,7 @@
   "485f4498a70048bdd02f21dd28c47b63",
   "00f011b708ff610c51cb9bfe988b6576",
   "b9b8dbaf0869d30e1197f109a0b69b6a",
-  "c52ffa8bedce0d13a74c6e961e4f9953"
+  "c52ffa8bedce0d13a74c6e961e4f9953",
+  "5397501139dbf2d81089d14f990d5dac"
  ]
 }
