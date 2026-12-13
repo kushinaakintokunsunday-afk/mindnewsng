@@ -6638,6 +6638,9 @@
   ],
   "reform-panel-warns-against-federal-state-police-rivalry": [
    "2026-12-13T12:01:52.996201+00:00"
+  ],
+  "ogunbote-begins-plateau-ultimatum-with-barau-test": [
+   "2026-12-13T12:11:52.996381+00:00"
   ]
  },
  "days": {
@@ -6664,12 +6667,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 871
+  "2026-12-13": 872
  },
- "last_ts": "2026-12-13T12:01:52.996201+00:00",
+ "last_ts": "2026-12-13T12:11:52.996381+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3e67f0e7d81cdeff7f0a5f80f862719f",
   "021bd5765afa2ef42826aaffa471f3db",
   "992dd5822936c86772964dbec8fc284d",
   "257d91008d1de5684bab7b02b9e3e2ee",
@@ -6728,6 +6730,7 @@
   "03518aba77e7a0bd39c00882af466b27",
   "1fe05168c775b2493f34b6be58c2a792",
   "9233d9fcfba1b29b0ece0477b5e3ef73",
-  "13529d0be145e69613fae65b0dc48ecf"
+  "13529d0be145e69613fae65b0dc48ecf",
+  "fcaf9820260d4c9ff344219784005ac1"
  ]
 }
