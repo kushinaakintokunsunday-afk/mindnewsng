@@ -6569,6 +6569,9 @@
   ],
   "escaped-tiger-recaptured-after-eight-day-search-in-india": [
    "2026-12-13T08:11:52.992249+00:00"
+  ],
+  "south-africa-probing-teen-s-flight-to-hong-kong-without-documents-check": [
+   "2026-12-13T08:21:52.992401+00:00"
   ]
  },
  "days": {
@@ -6595,12 +6598,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 848
+  "2026-12-13": 849
  },
- "last_ts": "2026-12-13T08:11:52.992249+00:00",
+ "last_ts": "2026-12-13T08:21:52.992401+00:00",
  "nogood": 0,
  "img_hashes": [
-  "95c2ee6eb1d91e9b2518eec5f25398c7",
   "55717c77d7324e3ba20765153a0d42dd",
   "7d0d43f96a94135f8dbed25848f20e95",
   "53fad9f77f229947ecc4e59c27e91c08",
@@ -6659,6 +6661,7 @@
   "a6e2b188cbc7b20dedea81461b0a8bee",
   "fe7628970c1cefc8ba0a79516f2d41b6",
   "76e2da0bd7e7c2c87f6b8dc32550f4eb",
-  "5c62162ce4e050adca428eb8320e5e77"
+  "5c62162ce4e050adca428eb8320e5e77",
+  "c59fa364aa88d768eac67ec0c4c93a72"
  ]
 }
