@@ -6515,6 +6515,9 @@
   ],
   "govt-shut-my-church-for-disturbing-witches-wizards-with-prayers-lagos-pastor": [
    "2026-12-13T05:11:52.989271+00:00"
+  ],
+  "i-abandoned-banking-jobs-to-become-lecturer-unilag-don-prof-adebisi": [
+   "2026-12-13T05:21:52.989412+00:00"
   ]
  },
  "days": {
@@ -6541,12 +6544,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 830
+  "2026-12-13": 831
  },
- "last_ts": "2026-12-13T05:11:52.989271+00:00",
+ "last_ts": "2026-12-13T05:21:52.989412+00:00",
  "nogood": 0,
  "img_hashes": [
-  "96c4241bfd56b9a7a7b3dad03ac16635",
   "dba858ff9c3d60b35194f92bd4d57dcc",
   "a5f70d892505a12a35c4ca4651db124d",
   "d9a13485dee1b3701fd90417f80e8b3c",
@@ -6605,6 +6607,7 @@
   "41abbb0e601b1428f88da6d2881e035a",
   "0e3c4e008fd03168cc8f758e4aa17ecb",
   "162c67bc694bb3cb47a9ae9e9a5df956",
-  "0c57357df503bda4a84b1429873c5097"
+  "0c57357df503bda4a84b1429873c5097",
+  "837bac55743cfb41e4d79b6adecb7cfd"
  ]
 }
