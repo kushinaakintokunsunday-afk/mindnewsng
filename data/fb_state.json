@@ -6734,6 +6734,9 @@
   ],
   "sec-approves-three-digital-exchanges-virtual-asset-service-providers": [
    "2026-12-13T17:11:53.002074+00:00"
+  ],
+  "nrs-honours-162-staff-offices-for-outstanding-performance": [
+   "2026-12-13T17:21:53.002228+00:00"
   ]
  },
  "days": {
@@ -6760,12 +6763,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 902
+  "2026-12-13": 903
  },
- "last_ts": "2026-12-13T17:11:53.002074+00:00",
+ "last_ts": "2026-12-13T17:21:53.002228+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4850b8b5f9c0b6a15d7a3d4ec1163ec3",
   "6aa13278909bda7d69d113b4f8e6ca95",
   "2b70cd2f99630e88977c48b026a1a098",
   "fd7c940683ef7186c617ea84372eac81",
@@ -6824,6 +6826,7 @@
   "65a4f903b22d6478794c0b748b5a9093",
   "fa406c4928ec1196c1c1e0dfb1515e80",
   "df68649187e68ef0aaf730fa04ffe23b",
-  "074b4ba9d69dc36208700ec2cf9bdbe7"
+  "074b4ba9d69dc36208700ec2cf9bdbe7",
+  "c9f8ea06cb1cf46abe887c1bbbf4a8b3"
  ]
 }
