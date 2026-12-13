@@ -6596,6 +6596,9 @@
   ],
   "israelis-hold-rival-rallies-for-and-against-eisenkot-s-new-government": [
    "2026-12-13T09:41:52.993813+00:00"
+  ],
+  "top-scorer-obioma-eyes-changi-boys-scalp": [
+   "2026-12-13T09:51:52.993973+00:00"
   ]
  },
  "days": {
@@ -6622,12 +6625,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 857
+  "2026-12-13": 858
  },
- "last_ts": "2026-12-13T09:41:52.993813+00:00",
+ "last_ts": "2026-12-13T09:51:52.993973+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1dca4a21766f2b6c3dcb40327e3e74e4",
   "3bbcbdae7573463fafacb8163a148188",
   "6a120e03bd090cea29e67eace388f332",
   "0d86d3c4e309fbe3ac5b23dcbc6c10f1",
@@ -6686,6 +6688,7 @@
   "15011e658b1e896344dbf12afc194a01",
   "b08f6563a31784fd3fe391c488d7e480",
   "45b9488556900a62a034cd9b48493cfe",
-  "2018e5d4696bf8ed2c5c2a6ba52f54fa"
+  "2018e5d4696bf8ed2c5c2a6ba52f54fa",
+  "4bb409f34d027902a3e32169b9502f46"
  ]
 }
