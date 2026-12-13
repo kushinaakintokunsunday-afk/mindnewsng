@@ -6683,6 +6683,9 @@
   ],
   "the-power-of-words-and-your-health": [
    "2026-12-13T14:31:52.999141+00:00"
+  ],
+  "2027-inec-opposition-on-collision-course-over-polling-agents": [
+   "2026-12-13T14:41:52.999288+00:00"
   ]
  },
  "days": {
@@ -6709,12 +6712,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 886
+  "2026-12-13": 887
  },
- "last_ts": "2026-12-13T14:31:52.999141+00:00",
+ "last_ts": "2026-12-13T14:41:52.999288+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c795e4bcab3c971d7a145ed2834903f1",
   "41abbb0e601b1428f88da6d2881e035a",
   "0e3c4e008fd03168cc8f758e4aa17ecb",
   "162c67bc694bb3cb47a9ae9e9a5df956",
@@ -6773,6 +6775,7 @@
   "1a3fa8101682d95d1b3a6af2fdb5a3ee",
   "ff90c9ef3102ebece47ccb5780710029",
   "7e60fe19d5ab7c3c7b22647fbef38e49",
-  "114e5e9399eb3cd94807bc04b41879be"
+  "114e5e9399eb3cd94807bc04b41879be",
+  "fb9fa9edfe5d9df2f46f3ccd178805ed"
  ]
 }
