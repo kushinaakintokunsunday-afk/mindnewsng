@@ -6578,6 +6578,9 @@
   ],
   "haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs": [
    "2026-12-13T08:41:52.992702+00:00"
+  ],
+  "trump-says-milwaukee-mosque-shooting-terrible-thing": [
+   "2026-12-13T08:51:52.992870+00:00"
   ]
  },
  "days": {
@@ -6604,12 +6607,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 851
+  "2026-12-13": 852
  },
- "last_ts": "2026-12-13T08:41:52.992702+00:00",
+ "last_ts": "2026-12-13T08:51:52.992870+00:00",
  "nogood": 0,
  "img_hashes": [
-  "53fad9f77f229947ecc4e59c27e91c08",
   "5ee8f7ae967e8485c3fccb183f7f2bf1",
   "3a25cae55f2405389920d3a661926b6e",
   "14bdc0c541190ac8d02e54cedcca4a89",
@@ -6668,6 +6670,7 @@
   "5c62162ce4e050adca428eb8320e5e77",
   "c59fa364aa88d768eac67ec0c4c93a72",
   "a26fd5f26075260762fb669f6820546e",
-  "a604836639c8b8c0fc70c7a1dad980d4"
+  "a604836639c8b8c0fc70c7a1dad980d4",
+  "62539d27c255d054c4992ad19bbb4706"
  ]
 }
