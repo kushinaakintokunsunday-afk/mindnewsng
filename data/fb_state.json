@@ -6779,6 +6779,9 @@
   ],
   "federal-high-court-voids-ndc-primaries-in-enugu": [
    "2026-12-13T19:41:53.004861+00:00"
+  ],
+  "2-injured-as-police-allegedly-fire-gunshots-teargas-at-anti-land-grabbing-protes": [
+   "2026-12-13T19:51:53.005049+00:00"
   ]
  },
  "days": {
@@ -6805,12 +6808,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 917
+  "2026-12-13": 918
  },
- "last_ts": "2026-12-13T19:41:53.004861+00:00",
+ "last_ts": "2026-12-13T19:51:53.005049+00:00",
  "nogood": 0,
  "img_hashes": [
-  "45b9488556900a62a034cd9b48493cfe",
   "2018e5d4696bf8ed2c5c2a6ba52f54fa",
   "4bb409f34d027902a3e32169b9502f46",
   "39adb964981ff77666c62b3e1d0c15af",
@@ -6869,6 +6871,7 @@
   "5ca4137edb6f94b090c8bb60d20bb0db",
   "4cf4ae7493bd029e224612f35f3fa1ea",
   "bdb7e8114e3ba78fa0f0372af396ab9f",
-  "a9555060a2ace02445bbf2c2d2981d0e"
+  "a9555060a2ace02445bbf2c2d2981d0e",
+  "ff3b197ba2169088c1eca911d89d3d2e"
  ]
 }
