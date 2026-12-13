@@ -6452,6 +6452,9 @@
   ],
   "katsina-rescues-thousands-of-children-through-unicef-supported-intervention": [
    "2026-12-13T01:41:52.985501+00:00"
+  ],
+  "2027-gwamna-unveils-manifesto-focuses-on-human-capital-development": [
+   "2026-12-13T01:51:52.985705+00:00"
   ]
  },
  "days": {
@@ -6478,12 +6481,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 809
+  "2026-12-13": 810
  },
- "last_ts": "2026-12-13T01:41:52.985501+00:00",
+ "last_ts": "2026-12-13T01:51:52.985705+00:00",
  "nogood": 0,
  "img_hashes": [
-  "eef717c11f2b728cf08cf956ddf070af",
   "81720cdf1fd053c0b379e725a52afab3",
   "e5311a8cf4c539f74a88a839f426306a",
   "520690ffc0aca6a3828a62e6171c60ed",
@@ -6542,6 +6544,7 @@
   "021bd5765afa2ef42826aaffa471f3db",
   "992dd5822936c86772964dbec8fc284d",
   "257d91008d1de5684bab7b02b9e3e2ee",
-  "2615e0c1d59ee40a9d61b78ead16893d"
+  "2615e0c1d59ee40a9d61b78ead16893d",
+  "519a5719924bc823c5a32e6796ce9713"
  ]
 }
