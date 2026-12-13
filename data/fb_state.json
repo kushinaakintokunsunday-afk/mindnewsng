@@ -6488,6 +6488,9 @@
   ],
   "inec-and-from-eec8a-for-2027-election-in-nigeria": [
    "2026-12-13T03:41:52.987544+00:00"
+  ],
+  "tommy-robinson-holds-christmas-rally-ahead-of-sentencing": [
+   "2026-12-13T03:51:52.987709+00:00"
   ]
  },
  "days": {
@@ -6514,12 +6517,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 821
+  "2026-12-13": 822
  },
- "last_ts": "2026-12-13T03:41:52.987544+00:00",
+ "last_ts": "2026-12-13T03:51:52.987709+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fa15f4e80cbbdaaac9a259b3b7fa51eb",
   "ffdaf4aea11d5758bd3e072897b655e6",
   "cc38eb9aeb4f6f2e4bd5fad5d6d153db",
   "e71e3a016827fe1ceb4bbbb8ffeefbdc",
@@ -6578,6 +6580,7 @@
   "57360988f137faf47baf6b6d6628519f",
   "febdf532a16d0bf92ef0388757c8ea5c",
   "9f3c462d8e911be64d8ecdd5f43a74d6",
-  "b8db26ba32f63af63a651d317b0c3b17"
+  "b8db26ba32f63af63a651d317b0c3b17",
+  "c795e4bcab3c971d7a145ed2834903f1"
  ]
 }
