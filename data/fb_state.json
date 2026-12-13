@@ -6671,6 +6671,9 @@
   ],
   "tinubu-gov-others-celebrate-as-joshua-conquers-fury": [
    "2026-12-13T13:51:52.998478+00:00"
+  ],
+  "kaduna-women-embrace-family-planning-as-community-leaders-drive-awareness": [
+   "2026-12-13T14:01:52.998638+00:00"
   ]
  },
  "days": {
@@ -6697,12 +6700,11 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 882
+  "2026-12-13": 883
  },
- "last_ts": "2026-12-13T13:51:52.998478+00:00",
+ "last_ts": "2026-12-13T14:01:52.998638+00:00",
  "nogood": 0,
  "img_hashes": [
-  "57360988f137faf47baf6b6d6628519f",
   "febdf532a16d0bf92ef0388757c8ea5c",
   "9f3c462d8e911be64d8ecdd5f43a74d6",
   "b8db26ba32f63af63a651d317b0c3b17",
@@ -6761,6 +6763,7 @@
   "e81fd98d7144aa5bf8876037ef224dd8",
   "8413fb71c8026f0062118bfde49ddc11",
   "6dfe7709b81ff2ae6fa8e985b436ca66",
-  "2d290fb8841d6f6b64c89897aabb3017"
+  "2d290fb8841d6f6b64c89897aabb3017",
+  "1a3fa8101682d95d1b3a6af2fdb5a3ee"
  ]
 }
