@@ -7070,6 +7070,9 @@
   ],
   "abiodun-s-aide-mourns-veteran-broadcaster-akeredolu-ale": [
    "2026-12-14T13:14:56.571749+00:00"
+  ],
+  "reporter-s-diary-at-uk-s-imperial-college-labs-science1-meets-nigeria-s-everyday": [
+   "2026-12-14T13:24:56.571923+00:00"
   ]
  },
  "days": {
@@ -7097,12 +7100,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1015
+  "2026-12-14": 1016
  },
- "last_ts": "2026-12-14T13:14:56.571749+00:00",
+ "last_ts": "2026-12-14T13:24:56.571923+00:00",
  "nogood": 0,
  "img_hashes": [
-  "df09c2069ed081f0c78d2d0411333cb4",
   "948e8316109c2bac11709e9d719007d9",
   "f58fc7ba4776cbbc4f0b97bfd48c3763",
   "f8ad291aa27109dba33161de71d23377",
@@ -7161,6 +7163,7 @@
   "daaddf1508fdfedacd63bda8a513af6f",
   "3536913cb1ca92d79b6d8c6d6462092f",
   "831b995b441d94fbb5519cc41280e662",
-  "bdc66c9dfb4e1638c39c2ce70c9068e2"
+  "bdc66c9dfb4e1638c39c2ce70c9068e2",
+  "d04740d3d437e647890424f90e590649"
  ]
 }
