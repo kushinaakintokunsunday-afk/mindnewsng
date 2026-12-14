@@ -7196,6 +7196,9 @@
   ],
   "ooni-condemns-kidnapping-incident-in-osun": [
    "2026-12-14T20:14:56.579374+00:00"
+  ],
+  "january-transfer-galatasaray-slam-huge-price-tag-on-osimhen": [
+   "2026-12-14T20:24:56.579524+00:00"
   ]
  },
  "days": {
@@ -7223,12 +7226,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1057
+  "2026-12-14": 1058
  },
- "last_ts": "2026-12-14T20:14:56.579374+00:00",
+ "last_ts": "2026-12-14T20:24:56.579524+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8e9ea79b96973ebd89adf1e60d57d704",
   "09f42ba5bce9809a1e4b3caa8c2b212d",
   "d6b8f566c77a60759366edbb4cdf580c",
   "cfa4900982ed6bd6c0ce5c158c944ba4",
@@ -7287,6 +7289,7 @@
   "41dee7c2c4dec7ef8944908dd50816af",
   "9ae00f80f11779668dca768f36d5b290",
   "2adda4060b670837c9950157b1695633",
-  "5a67dcefa99ea814c81ef94e2914901b"
+  "5a67dcefa99ea814c81ef94e2914901b",
+  "857ad173303a22a982b094f3e712bab3"
  ]
 }
