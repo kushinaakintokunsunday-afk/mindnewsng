@@ -6947,6 +6947,9 @@
   ],
   "opposition-coalition-questions-inec-s-readiness-for-2027-general-elections": [
    "2026-12-14T06:24:56.564725+00:00"
+  ],
+  "rebranding-israel-the-myth-of-moderate-eisenkot": [
+   "2026-12-14T06:34:56.564867+00:00"
   ]
  },
  "days": {
@@ -6974,12 +6977,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 974
+  "2026-12-14": 975
  },
- "last_ts": "2026-12-14T06:24:56.564725+00:00",
+ "last_ts": "2026-12-14T06:34:56.564867+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2883e523b7ba1be3f6569213d37a5b1a",
   "b57f7a15a22eab63b620457247948ef0",
   "2fbf0efb6ebf637b6fe614a446363531",
   "156b887877def2265dc17dcf4340c09c",
@@ -7038,6 +7040,7 @@
   "56eae7f984f8fecdeadf8c3e04e7d232",
   "467e37388d52bad762fbed977efc0660",
   "8e9ea79b96973ebd89adf1e60d57d704",
-  "09f42ba5bce9809a1e4b3caa8c2b212d"
+  "09f42ba5bce9809a1e4b3caa8c2b212d",
+  "d6b8f566c77a60759366edbb4cdf580c"
  ]
 }
