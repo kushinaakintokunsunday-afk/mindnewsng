@@ -6980,6 +6980,9 @@
   ],
   "apc-sweeps-ekiti-lg-polls-rights-group-hails-exercise": [
    "2026-12-14T08:14:56.566573+00:00"
+  ],
+  "man-stabs-28-year-old-to-death-over-dispute-in-lagos": [
+   "2026-12-14T08:24:56.566734+00:00"
   ]
  },
  "days": {
@@ -7007,12 +7010,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 985
+  "2026-12-14": 986
  },
- "last_ts": "2026-12-14T08:14:56.566573+00:00",
+ "last_ts": "2026-12-14T08:24:56.566734+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fa0ba7e349525d83842f4419b1cdb4f8",
   "4c1bc7a1c5a079383052c45d70f0aec9",
   "3f8f889a7a17b46dd3665c8ce1f930c5",
   "36a6e6482fb17f9e331dd29b1677e9d6",
@@ -7071,6 +7073,7 @@
   "f32b59b884b4fb5324dd4047e1c5af98",
   "dc17e17e4e7d0a0f07042def506059eb",
   "5590291d0245874df76186ef434e1b2c",
-  "40bc028e9fe3cc8c276f88cbdd1200bb"
+  "40bc028e9fe3cc8c276f88cbdd1200bb",
+  "a0d5edc2d0c8b2f6c7f834f2c1c9bce5"
  ]
 }
