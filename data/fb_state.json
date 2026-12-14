@@ -6986,6 +6986,9 @@
   ],
   "osun-cj-releases-51-inmates-in-major-decongestion-drive": [
    "2026-12-14T08:34:56.566899+00:00"
+  ],
+  "state-police-nigeria-has-decided-who-will-police-the-states-but-not-who-will-pay": [
+   "2026-12-14T08:44:56.567052+00:00"
   ]
  },
  "days": {
@@ -7013,12 +7016,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 987
+  "2026-12-14": 988
  },
- "last_ts": "2026-12-14T08:34:56.566899+00:00",
+ "last_ts": "2026-12-14T08:44:56.567052+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3f8f889a7a17b46dd3665c8ce1f930c5",
   "36a6e6482fb17f9e331dd29b1677e9d6",
   "d82728a0af3c2e73c3f64cc0e8416dde",
   "cf18730e242b8713dc694babd25c6afe",
@@ -7077,6 +7079,7 @@
   "5590291d0245874df76186ef434e1b2c",
   "40bc028e9fe3cc8c276f88cbdd1200bb",
   "a0d5edc2d0c8b2f6c7f834f2c1c9bce5",
-  "485f4498a70048bdd02f21dd28c47b63"
+  "485f4498a70048bdd02f21dd28c47b63",
+  "f2e36a5650949d37fe4e1cf00c9280aa"
  ]
 }
