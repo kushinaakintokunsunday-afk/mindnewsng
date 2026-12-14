@@ -7148,6 +7148,9 @@
   ],
   "stop-imposing-onerous-bail-conditions-fhc-cj-warns-judges": [
    "2026-12-14T17:34:56.576338+00:00"
+  ],
+  "adc-suspends-campaign-activities-over-death-of-2-supporters-in-rivers": [
+   "2026-12-14T17:44:56.576553+00:00"
   ]
  },
  "days": {
@@ -7175,12 +7178,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1041
+  "2026-12-14": 1042
  },
- "last_ts": "2026-12-14T17:34:56.576338+00:00",
+ "last_ts": "2026-12-14T17:44:56.576553+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3e313a2cc813c445220ffa650c739c2b",
   "0138ea7f4360796f59b0b36865a869ed",
   "7dd73294117df5aa0bced8e7dc007600",
   "85e43919e43e946bfdcd68cef14fe695",
@@ -7239,6 +7241,7 @@
   "94ba21f68c07161deeeaa134b3d85f4d",
   "3cb311c217c104da4e4587bc3fe6e0f0",
   "a767cc87dfb629e5717ad5e263d8e3f8",
-  "7f933274dda82f986f08881bd9325842"
+  "7f933274dda82f986f08881bd9325842",
+  "83cd46d34120c1e451ea79db8429413a"
  ]
 }
