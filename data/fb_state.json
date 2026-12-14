@@ -7034,6 +7034,9 @@
   ],
   "impostor-anambra-ndc-disowns-chair-chukwudifu-david-over-defection-to-adc": [
    "2026-12-14T11:14:56.569719+00:00"
+  ],
+  "serbia-bolsters-security-at-military-facilities-following-deadly-blast": [
+   "2026-12-14T11:24:56.569930+00:00"
   ]
  },
  "days": {
@@ -7061,12 +7064,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1003
+  "2026-12-14": 1004
  },
- "last_ts": "2026-12-14T11:14:56.569719+00:00",
+ "last_ts": "2026-12-14T11:24:56.569930+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fd8ff9527cab438dbeb9bf3178f36389",
   "a531154ce1c4adc189e503032c0aab60",
   "8392d2db7ea21a34a80dfc5a9ac4bcc0",
   "5a76448c2b08819510038b8b62046afa",
@@ -7125,6 +7127,7 @@
   "2f7f254edf8a4602232a3d1bdfb01c28",
   "7322dd96616b18fe7b15c1d7c9fef609",
   "784f2f572ae75d199afa704209c596c5",
-  "7495a46ad3e103877cd19156dcdb3994"
+  "7495a46ad3e103877cd19156dcdb3994",
+  "06c4a297581bd257a27dfd9aeb783ec8"
  ]
 }
