@@ -6851,6 +6851,9 @@
   ],
   "s-west-christian-leaders-seek-continuity-of-renewed-hope-agenda": [
    "2026-12-13T23:51:53.009067+00:00"
+  ],
+  "hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest": [
+   "2026-12-14T00:01:53.009235+00:00"
   ]
  },
  "days": {
@@ -6877,12 +6880,12 @@
   "2026-12-10": 510,
   "2026-12-11": 654,
   "2026-12-12": 798,
-  "2026-12-13": 942
+  "2026-12-13": 942,
+  "2026-12-14": 943
  },
- "last_ts": "2026-12-13T23:51:53.009067+00:00",
+ "last_ts": "2026-12-14T00:01:53.009235+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e81fd98d7144aa5bf8876037ef224dd8",
   "8413fb71c8026f0062118bfde49ddc11",
   "6dfe7709b81ff2ae6fa8e985b436ca66",
   "2d290fb8841d6f6b64c89897aabb3017",
@@ -6941,6 +6944,7 @@
   "5397501139dbf2d81089d14f990d5dac",
   "6e3f6a90425e83d508bc59c4bdce17be",
   "6d2509be1202c19c54af68657384c6bb",
-  "bdb38bfafd99b23bdee3054fae311222"
+  "bdb38bfafd99b23bdee3054fae311222",
+  "bf938f822222e953571eb5c90d0324d5"
  ]
 }
