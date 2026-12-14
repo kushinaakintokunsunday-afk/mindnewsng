@@ -7238,6 +7238,9 @@
   ],
   "security-fears-grip-yobe-as-new-arrivals-spark-tension": [
    "2026-12-14T22:34:56.581727+00:00"
+  ],
+  "credit-bureau-adopts-global-standards-to-protect-nigerians-financial-data": [
+   "2026-12-14T22:44:56.581892+00:00"
   ]
  },
  "days": {
@@ -7265,12 +7268,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1071
+  "2026-12-14": 1072
  },
- "last_ts": "2026-12-14T22:34:56.581727+00:00",
+ "last_ts": "2026-12-14T22:44:56.581892+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a0d5edc2d0c8b2f6c7f834f2c1c9bce5",
   "485f4498a70048bdd02f21dd28c47b63",
   "f2e36a5650949d37fe4e1cf00c9280aa",
   "efdb0f6285111a21c2685d4f330010b8",
@@ -7329,6 +7331,7 @@
   "4745f0309dbf578638aace382381d8b6",
   "d5f512168782ae8946f8044c36f2bd7b",
   "34fe034fc919fb2ef2f2ad4cb993f4df",
-  "e64d0e87436c3111e60f738fcb65c7ea"
+  "e64d0e87436c3111e60f738fcb65c7ea",
+  "a3a1ce8d13a8b69970594eb64f6eac42"
  ]
 }
