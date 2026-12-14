@@ -7235,6 +7235,9 @@
   ],
   "tinubu-approves-pension-scheme-for-nigerian-civil-war-veterans": [
    "2026-12-14T22:24:56.581474+00:00"
+  ],
+  "security-fears-grip-yobe-as-new-arrivals-spark-tension": [
+   "2026-12-14T22:34:56.581727+00:00"
   ]
  },
  "days": {
@@ -7262,12 +7265,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1070
+  "2026-12-14": 1071
  },
- "last_ts": "2026-12-14T22:24:56.581474+00:00",
+ "last_ts": "2026-12-14T22:34:56.581727+00:00",
  "nogood": 0,
  "img_hashes": [
-  "40bc028e9fe3cc8c276f88cbdd1200bb",
   "a0d5edc2d0c8b2f6c7f834f2c1c9bce5",
   "485f4498a70048bdd02f21dd28c47b63",
   "f2e36a5650949d37fe4e1cf00c9280aa",
@@ -7326,6 +7328,7 @@
   "e832c4248e037640b5c2878d967b50e0",
   "4745f0309dbf578638aace382381d8b6",
   "d5f512168782ae8946f8044c36f2bd7b",
-  "34fe034fc919fb2ef2f2ad4cb993f4df"
+  "34fe034fc919fb2ef2f2ad4cb993f4df",
+  "e64d0e87436c3111e60f738fcb65c7ea"
  ]
 }
