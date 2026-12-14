@@ -7142,6 +7142,9 @@
   ],
   "dss-coordinated-timipre-sylva-s-arrest-in-uk-over-alleged-coup-plot-efcc-source": [
    "2026-12-14T17:14:56.576049+00:00"
+  ],
+  "2027-inec-warns-security-agencies-against-partisanship": [
+   "2026-12-14T17:24:56.576180+00:00"
   ]
  },
  "days": {
@@ -7169,12 +7172,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1039
+  "2026-12-14": 1040
  },
- "last_ts": "2026-12-14T17:14:56.576049+00:00",
+ "last_ts": "2026-12-14T17:24:56.576180+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dff6e063ca31645d416f544572609e50",
   "f43ead64f1090c242f4d61b171cfdba2",
   "3e313a2cc813c445220ffa650c739c2b",
   "0138ea7f4360796f59b0b36865a869ed",
@@ -7233,6 +7235,7 @@
   "e4d27de8e4cec3625426f6611296de1f",
   "05f001d0ca1162a51645fcd33995eb34",
   "94ba21f68c07161deeeaa134b3d85f4d",
-  "3cb311c217c104da4e4587bc3fe6e0f0"
+  "3cb311c217c104da4e4587bc3fe6e0f0",
+  "a767cc87dfb629e5717ad5e263d8e3f8"
  ]
 }
