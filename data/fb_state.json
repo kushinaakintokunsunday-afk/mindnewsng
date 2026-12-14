@@ -7259,6 +7259,9 @@
   ],
   "gov-buni-confirms-influx-of-12-998-mahamid-arabs-into-yobe": [
    "2026-12-14T23:44:56.582936+00:00"
+  ],
+  "israel-s-new-prime-minister-announces-october-7-investigation": [
+   "2026-12-14T23:54:56.583087+00:00"
   ]
  },
  "days": {
@@ -7286,12 +7289,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1078
+  "2026-12-14": 1079
  },
- "last_ts": "2026-12-14T23:44:56.582936+00:00",
+ "last_ts": "2026-12-14T23:54:56.583087+00:00",
  "nogood": 0,
  "img_hashes": [
-  "87581e3d13ded278951597f82d36b957",
   "67809ca629a0d8893f5adf65b9cb638e",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "57922cc9c1960ceb91f952cfe1907daf",
@@ -7350,6 +7352,7 @@
   "a3a1ce8d13a8b69970594eb64f6eac42",
   "ec3ac241ecc1f2b7d848df79a54c3f1f",
   "36c04bbd33cbc13272b9507fb5daaa28",
-  "a61e8f754fb7579d31647e2097e8ddaa"
+  "a61e8f754fb7579d31647e2097e8ddaa",
+  "90485e7fa9ead36df42c5d75f7d92623"
  ]
 }
