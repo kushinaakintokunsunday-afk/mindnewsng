@@ -6923,6 +6923,9 @@
   ],
   "zamfara-adp-gov-candidate-isa-usman-pledges-to-tackle-insecurity": [
    "2026-12-14T03:51:53.013122+00:00"
+  ],
+  "ncos-opens-probe-as-delta-death-row-inmate-dies-4-days-after-judgment": [
+   "2026-12-14T04:01:53.013302+00:00"
   ]
  },
  "days": {
@@ -6950,12 +6953,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 966
+  "2026-12-14": 967
  },
- "last_ts": "2026-12-14T03:51:53.013122+00:00",
+ "last_ts": "2026-12-14T04:01:53.013302+00:00",
  "nogood": 0,
  "img_hashes": [
-  "65a4f903b22d6478794c0b748b5a9093",
   "fa406c4928ec1196c1c1e0dfb1515e80",
   "df68649187e68ef0aaf730fa04ffe23b",
   "074b4ba9d69dc36208700ec2cf9bdbe7",
@@ -7014,6 +7016,7 @@
   "307262e910e635fd9dc871c95098f33e",
   "97c6a8e4ecc9c41b8b9d5e7eefffbd33",
   "4c450fa0182003415f598178e9e8b480",
-  "292e9b16ed06869db84586cdffd80adf"
+  "292e9b16ed06869db84586cdffd80adf",
+  "80f26de15bfc0288662e26ae30a6de77"
  ]
 }
