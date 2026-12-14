@@ -6863,6 +6863,9 @@
   ],
   "how-footwear-failure-made-sanwo-olu-build-leather-hub": [
    "2026-12-14T00:31:53.009753+00:00"
+  ],
+  "nigeria-s-judicial-primary-season-by-chidi-anselm-odinkalu": [
+   "2026-12-14T00:41:53.009938+00:00"
   ]
  },
  "days": {
@@ -6890,12 +6893,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 946
+  "2026-12-14": 947
  },
- "last_ts": "2026-12-14T00:31:53.009753+00:00",
+ "last_ts": "2026-12-14T00:41:53.009938+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6dfe7709b81ff2ae6fa8e985b436ca66",
   "2d290fb8841d6f6b64c89897aabb3017",
   "1a3fa8101682d95d1b3a6af2fdb5a3ee",
   "ff90c9ef3102ebece47ccb5780710029",
@@ -6954,6 +6956,7 @@
   "6d2509be1202c19c54af68657384c6bb",
   "bdb38bfafd99b23bdee3054fae311222",
   "bf938f822222e953571eb5c90d0324d5",
-  "b3c8827a446b246b527274f9175bb7ef"
+  "b3c8827a446b246b527274f9175bb7ef",
+  "9ac5f798801c25acc0b67f33b5513d9d"
  ]
 }
