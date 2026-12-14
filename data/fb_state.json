@@ -7253,6 +7253,9 @@
   ],
   "dubai-conducts-successful-first-test-flight-of-flying-taxi": [
    "2026-12-14T23:24:56.582653+00:00"
+  ],
+  "fg-activates-national-single-window-export-track-targets-48-hour-clearance": [
+   "2026-12-14T23:34:56.582787+00:00"
   ]
  },
  "days": {
@@ -7280,12 +7283,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1076
+  "2026-12-14": 1077
  },
- "last_ts": "2026-12-14T23:24:56.582653+00:00",
+ "last_ts": "2026-12-14T23:34:56.582787+00:00",
  "nogood": 0,
  "img_hashes": [
-  "efdb0f6285111a21c2685d4f330010b8",
   "87581e3d13ded278951597f82d36b957",
   "67809ca629a0d8893f5adf65b9cb638e",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
@@ -7344,6 +7346,7 @@
   "e64d0e87436c3111e60f738fcb65c7ea",
   "a3a1ce8d13a8b69970594eb64f6eac42",
   "ec3ac241ecc1f2b7d848df79a54c3f1f",
-  "36c04bbd33cbc13272b9507fb5daaa28"
+  "36c04bbd33cbc13272b9507fb5daaa28",
+  "a61e8f754fb7579d31647e2097e8ddaa"
  ]
 }
