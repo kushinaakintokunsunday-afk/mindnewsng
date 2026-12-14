@@ -7052,6 +7052,9 @@
   ],
   "nigeria-ranked-world-s-second-deadliest-country-in-2026-one-person-killed-every-": [
    "2026-12-14T12:14:56.570716+00:00"
+  ],
+  "us-measles-outbreak-hits-amish-community": [
+   "2026-12-14T12:24:56.570892+00:00"
   ]
  },
  "days": {
@@ -7079,12 +7082,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1009
+  "2026-12-14": 1010
  },
- "last_ts": "2026-12-14T12:14:56.570716+00:00",
+ "last_ts": "2026-12-14T12:24:56.570892+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c75b8a9e06545e7785599b09cc31831d",
   "fcc60f8dad0f73ade8bd5609b6b63e00",
   "5d98407f9673dea784b385eb55cd07e3",
   "70e92ad56e899c9c691ea9dba6d04d6a",
@@ -7143,6 +7145,7 @@
   "27c3c4fb36a678336132dd0108d1a660",
   "56538c6a64316bee9d4b4d724e3511a2",
   "6d65c90fc30e7c49bcfb662e379d06bc",
-  "9a2036c8ebe5bae39bbc83d853c0dd8d"
+  "9a2036c8ebe5bae39bbc83d853c0dd8d",
+  "36faac089c01dd76f496d3893eefa4ac"
  ]
 }
