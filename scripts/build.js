@@ -1254,7 +1254,7 @@ function buildSeoPages(articles) {
 
   if (SITE.adsense) {
 
-    fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${SITE.adsense.replace('ca-pub-', '')}, DIRECT, f08c47fec0942fa0\n`);
+    fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${SITE.adsense.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
 
   } else {
 
