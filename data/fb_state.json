@@ -6968,6 +6968,9 @@
   ],
   "delta-ndc-senatorial-candidate-vows-to-appeal-ticket-nullification": [
    "2026-12-14T07:34:56.565955+00:00"
+  ],
+  "dollar-to-naira-exchange-rate-today-december-14-2026": [
+   "2026-12-14T07:44:56.566113+00:00"
   ]
  },
  "days": {
@@ -6995,12 +6998,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 981
+  "2026-12-14": 982
  },
- "last_ts": "2026-12-14T07:34:56.565955+00:00",
+ "last_ts": "2026-12-14T07:44:56.566113+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe2a553b36e7507716bdba19e66ba372",
   "4b6ff8c3a8273e9490c50e7da8d3d26f",
   "35c96cd67161ff8e9feef6c3cd59b4f6",
   "ce850b4a4588189ce8e8d51be3fc9fa9",
@@ -7059,6 +7061,7 @@
   "726e3ceb82198ba9230b7f8a462f30b5",
   "0dae38f39fbff5f66ba88818de30808f",
   "a64da7c8546e7a8c168a33173cfd198e",
-  "ecd22d09dd2d2b6004403024c2493a8b"
+  "ecd22d09dd2d2b6004403024c2493a8b",
+  "f32b59b884b4fb5324dd4047e1c5af98"
  ]
 }
