@@ -6875,6 +6875,9 @@
   ],
   "veteran-journalist-broadcast-executive-ladi-akeredolu-ale-dies": [
    "2026-12-14T01:11:53.010465+00:00"
+  ],
+  "anti-tinubu-campaign-in-us-may-expose-nigerians-abroad-to-ridicule-nidcom": [
+   "2026-12-14T01:21:53.010600+00:00"
   ]
  },
  "days": {
@@ -6902,12 +6905,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 950
+  "2026-12-14": 951
  },
- "last_ts": "2026-12-14T01:11:53.010465+00:00",
+ "last_ts": "2026-12-14T01:21:53.010600+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ff90c9ef3102ebece47ccb5780710029",
   "7e60fe19d5ab7c3c7b22647fbef38e49",
   "114e5e9399eb3cd94807bc04b41879be",
   "fb9fa9edfe5d9df2f46f3ccd178805ed",
@@ -6966,6 +6968,7 @@
   "b3c8827a446b246b527274f9175bb7ef",
   "9ac5f798801c25acc0b67f33b5513d9d",
   "e28412513bc2a83660f35cea0b5d9033",
-  "0ccd3bac08792d12eeac28d6c511b4b5"
+  "0ccd3bac08792d12eeac28d6c511b4b5",
+  "eed783f12247663f62524e98ce8bce17"
  ]
 }
