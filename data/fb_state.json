@@ -7250,6 +7250,9 @@
   ],
   "efcc-declares-woman-wanted-over-alleged-fraud": [
    "2026-12-14T23:14:56.582499+00:00"
+  ],
+  "dubai-conducts-successful-first-test-flight-of-flying-taxi": [
+   "2026-12-14T23:24:56.582653+00:00"
   ]
  },
  "days": {
@@ -7277,12 +7280,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1075
+  "2026-12-14": 1076
  },
- "last_ts": "2026-12-14T23:14:56.582499+00:00",
+ "last_ts": "2026-12-14T23:24:56.582653+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f2e36a5650949d37fe4e1cf00c9280aa",
   "efdb0f6285111a21c2685d4f330010b8",
   "87581e3d13ded278951597f82d36b957",
   "67809ca629a0d8893f5adf65b9cb638e",
@@ -7341,6 +7343,7 @@
   "34fe034fc919fb2ef2f2ad4cb993f4df",
   "e64d0e87436c3111e60f738fcb65c7ea",
   "a3a1ce8d13a8b69970594eb64f6eac42",
-  "ec3ac241ecc1f2b7d848df79a54c3f1f"
+  "ec3ac241ecc1f2b7d848df79a54c3f1f",
+  "36c04bbd33cbc13272b9507fb5daaa28"
  ]
 }
