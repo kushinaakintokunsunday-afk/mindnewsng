@@ -6893,6 +6893,9 @@
   ],
   "adc-pwd-condemns-port-harcourt-violence-seeks-probe": [
    "2026-12-14T02:11:53.011449+00:00"
+  ],
+  "are-altered-allegiances-affecting-the-ukraine-war": [
+   "2026-12-14T02:21:53.011594+00:00"
   ]
  },
  "days": {
@@ -6920,12 +6923,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 956
+  "2026-12-14": 957
  },
- "last_ts": "2026-12-14T02:11:53.011449+00:00",
+ "last_ts": "2026-12-14T02:21:53.011594+00:00",
  "nogood": 0,
  "img_hashes": [
-  "68da72c8a5242e48ed0c5a8fe145f64c",
   "247efd0240c38764beb6179c7f0356a7",
   "48011e31b7d690f98fd963cd1c1f2e3e",
   "360bd642ea5564f13c1b1ec48cbc3f22",
@@ -6984,6 +6986,7 @@
   "fb3f1405653671bc7824bdd374d736f9",
   "56538c6a64316bee9d4b4d724e3511a2",
   "fd3a1b30e9aa0787df693bbcf3df6633",
-  "a7000977aa8f581c1bd8c4324efcac06"
+  "a7000977aa8f581c1bd8c4324efcac06",
+  "dd34f5837df29ac90af8c468972decd4"
  ]
 }
