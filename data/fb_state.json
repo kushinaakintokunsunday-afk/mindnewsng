@@ -7013,6 +7013,9 @@
   ],
   "japan-to-start-revoking-permanent-residence-from-foreigners-in-2-categories-sets": [
    "2026-12-14T10:04:56.568401+00:00"
+  ],
+  "influx-of-nigerien-refugees-expel-them-now-shehu-sani-urges-fg": [
+   "2026-12-14T10:14:56.568549+00:00"
   ]
  },
  "days": {
@@ -7040,12 +7043,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 996
+  "2026-12-14": 997
  },
- "last_ts": "2026-12-14T10:04:56.568401+00:00",
+ "last_ts": "2026-12-14T10:14:56.568549+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d72ccb634e80e7cf6a0c253ba07c0198",
   "93047c2f2718edc8da8f203aa3688a7c",
   "1d907b9e220cb87c3468abb4f4a329d3",
   "1ab69c7b64e4f649d0bfa7c2e42ca8af",
@@ -7104,6 +7106,7 @@
   "67809ca629a0d8893f5adf65b9cb638e",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "57922cc9c1960ceb91f952cfe1907daf",
-  "c73292ee656de300e2a64fcbf0d96187"
+  "c73292ee656de300e2a64fcbf0d96187",
+  "8a3fc7e94cd81f2edda5465b6e85c8ac"
  ]
 }
