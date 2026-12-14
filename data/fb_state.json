@@ -7082,6 +7082,9 @@
   ],
   "full-list-lagos-tops-fg-s-2026-ease-of-doing-business-ranking": [
    "2026-12-14T13:54:56.572613+00:00"
+  ],
+  "even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked": [
+   "2026-12-14T14:04:56.572796+00:00"
   ]
  },
  "days": {
@@ -7109,12 +7112,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1019
+  "2026-12-14": 1020
  },
- "last_ts": "2026-12-14T13:54:56.572613+00:00",
+ "last_ts": "2026-12-14T14:04:56.572796+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f8ad291aa27109dba33161de71d23377",
   "a19faf873c5bb7362a8f1c235dbd75dc",
   "0ab47b5fad4abcc27da7c98920ab74c1",
   "e05a2967b7ed0bd50499af7a72aaf4be",
@@ -7173,6 +7175,7 @@
   "bdc66c9dfb4e1638c39c2ce70c9068e2",
   "d04740d3d437e647890424f90e590649",
   "7d43a229a03c195fb5d9d41c1b6968ef",
-  "80225b9862bb965752b739ea6a481206"
+  "80225b9862bb965752b739ea6a481206",
+  "d8e498b7b62fea19dd5e866a714b9a7b"
  ]
 }
