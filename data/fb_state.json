@@ -6908,6 +6908,9 @@
   ],
   "uk-4-reasons-foreigners-may-be-stopped-from-marrying-british-citizens": [
    "2026-12-14T03:01:53.012278+00:00"
+  ],
+  "top-nigerian-broadcaster-akeredolu-ale-is-dead": [
+   "2026-12-14T03:11:53.012438+00:00"
   ]
  },
  "days": {
@@ -6935,12 +6938,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 961
+  "2026-12-14": 962
  },
- "last_ts": "2026-12-14T03:01:53.012278+00:00",
+ "last_ts": "2026-12-14T03:11:53.012438+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a26506c0aa9328d3dc463f0b77cc8fcf",
   "3828b2b7f0088fcb9feba41ce416d3f0",
   "d7d601a0c758df2a9677042c175ff925",
   "65a4f903b22d6478794c0b748b5a9093",
@@ -6999,6 +7001,7 @@
   "0068f597945f759d1c58a4f29d6cfdb2",
   "d681d7ade324b19abad7e48e54e91dbb",
   "b25084ddf91d6b74605aae1c3e3ee0fa",
-  "307262e910e635fd9dc871c95098f33e"
+  "307262e910e635fd9dc871c95098f33e",
+  "97c6a8e4ecc9c41b8b9d5e7eefffbd33"
  ]
 }
