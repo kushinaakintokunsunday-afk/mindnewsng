@@ -6998,6 +6998,9 @@
   ],
   "g20-miami-summit-who-s-attending-who-s-not-and-what-s-on-the-agenda": [
    "2026-12-14T09:14:56.567556+00:00"
+  ],
+  "anambra-ndc-chairman-dumps-obi-defects-to-adc-with-party-leaders": [
+   "2026-12-14T09:24:56.567728+00:00"
   ]
  },
  "days": {
@@ -7025,12 +7028,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 991
+  "2026-12-14": 992
  },
- "last_ts": "2026-12-14T09:14:56.567556+00:00",
+ "last_ts": "2026-12-14T09:24:56.567728+00:00",
  "nogood": 0,
  "img_hashes": [
-  "96fcdebb433b6b97f858a75e44cee266",
   "90c92716a3097c836afcf4d056283a54",
   "33da41365b33aaa4b9b052039e6df253",
   "d72ccb634e80e7cf6a0c253ba07c0198",
@@ -7089,6 +7091,7 @@
   "f2e36a5650949d37fe4e1cf00c9280aa",
   "efdb0f6285111a21c2685d4f330010b8",
   "87581e3d13ded278951597f82d36b957",
-  "67809ca629a0d8893f5adf65b9cb638e"
+  "67809ca629a0d8893f5adf65b9cb638e",
+  "dbab14b8e13dfa6e56a1db7a46fa02c1"
  ]
 }
