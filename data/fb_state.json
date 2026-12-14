@@ -7061,6 +7061,9 @@
   ],
   "laspa-marks-5th-anniversary-with-sporting-fiesta-celebrates-staff": [
    "2026-12-14T12:44:56.571250+00:00"
+  ],
+  "can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026": [
+   "2026-12-14T12:54:56.571391+00:00"
   ]
  },
  "days": {
@@ -7088,12 +7091,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1012
+  "2026-12-14": 1013
  },
- "last_ts": "2026-12-14T12:44:56.571250+00:00",
+ "last_ts": "2026-12-14T12:54:56.571391+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5d98407f9673dea784b385eb55cd07e3",
   "70e92ad56e899c9c691ea9dba6d04d6a",
   "c0594230bf15b74b9b409841df37b0d8",
   "df09c2069ed081f0c78d2d0411333cb4",
@@ -7152,6 +7154,7 @@
   "6d65c90fc30e7c49bcfb662e379d06bc",
   "9a2036c8ebe5bae39bbc83d853c0dd8d",
   "36faac089c01dd76f496d3893eefa4ac",
-  "daaddf1508fdfedacd63bda8a513af6f"
+  "daaddf1508fdfedacd63bda8a513af6f",
+  "3536913cb1ca92d79b6d8c6d6462092f"
  ]
 }
