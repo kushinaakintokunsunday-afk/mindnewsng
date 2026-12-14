@@ -7184,6 +7184,9 @@
   ],
   "uk-rules-4-salary-categories-migrants-must-meet-for-permanent-residency": [
    "2026-12-14T19:34:56.578707+00:00"
+  ],
+  "senate-backs-single-window-for-1tr-dollar-economy": [
+   "2026-12-14T19:44:56.578859+00:00"
   ]
  },
  "days": {
@@ -7211,12 +7214,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1053
+  "2026-12-14": 1054
  },
- "last_ts": "2026-12-14T19:34:56.578707+00:00",
+ "last_ts": "2026-12-14T19:44:56.578859+00:00",
  "nogood": 0,
  "img_hashes": [
-  "56eae7f984f8fecdeadf8c3e04e7d232",
   "467e37388d52bad762fbed977efc0660",
   "8e9ea79b96973ebd89adf1e60d57d704",
   "09f42ba5bce9809a1e4b3caa8c2b212d",
@@ -7275,6 +7277,7 @@
   "fbdce7215922d776bd318ff5d6f77766",
   "e27799fd78a3a4d2bfede0f62e88fd7c",
   "41dee7c2c4dec7ef8944908dd50816af",
-  "9ae00f80f11779668dca768f36d5b290"
+  "9ae00f80f11779668dca768f36d5b290",
+  "2adda4060b670837c9950157b1695633"
  ]
 }
