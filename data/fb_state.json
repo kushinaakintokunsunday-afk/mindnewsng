@@ -7175,6 +7175,9 @@
   ],
   "71-year-old-us-woman-land-in-jail-for-stealing-170-000-to-fund-online-lover": [
    "2026-12-14T19:04:56.578121+00:00"
+  ],
+  "34-000-foreign-care-workers-may-leave-uk-as-govt-tightens-residency-rules": [
+   "2026-12-14T19:14:56.578257+00:00"
   ]
  },
  "days": {
@@ -7202,12 +7205,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1050
+  "2026-12-14": 1051
  },
- "last_ts": "2026-12-14T19:04:56.578121+00:00",
+ "last_ts": "2026-12-14T19:14:56.578257+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8906d48967a4687822ac062cd96da8e4",
   "7da8a1d5a5d0f16be1c3d38cf00326cb",
   "56eae7f984f8fecdeadf8c3e04e7d232",
   "467e37388d52bad762fbed977efc0660",
@@ -7266,6 +7268,7 @@
   "d71d69d083819e8367c153674648a75f",
   "5a123ce62681b544bbd56e8e79c90aeb",
   "fbdce7215922d776bd318ff5d6f77766",
-  "e27799fd78a3a4d2bfede0f62e88fd7c"
+  "e27799fd78a3a4d2bfede0f62e88fd7c",
+  "41dee7c2c4dec7ef8944908dd50816af"
  ]
 }
