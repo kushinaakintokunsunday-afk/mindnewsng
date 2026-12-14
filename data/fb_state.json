@@ -7025,6 +7025,9 @@
   ],
   "nigeria-ranked-2nd-deadliest-conflict-hit-country-after-ukraine-in-2026": [
    "2026-12-14T10:44:56.569199+00:00"
+  ],
+  "aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel": [
+   "2026-12-14T10:54:56.569356+00:00"
   ]
  },
  "days": {
@@ -7052,12 +7055,11 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1000
+  "2026-12-14": 1001
  },
- "last_ts": "2026-12-14T10:44:56.569199+00:00",
+ "last_ts": "2026-12-14T10:54:56.569356+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1ab69c7b64e4f649d0bfa7c2e42ca8af",
   "beea9256e9adffbdfd8e1fa53c92d4e2",
   "fd8ff9527cab438dbeb9bf3178f36389",
   "a531154ce1c4adc189e503032c0aab60",
@@ -7116,6 +7118,7 @@
   "c73292ee656de300e2a64fcbf0d96187",
   "8a3fc7e94cd81f2edda5465b6e85c8ac",
   "2f7f254edf8a4602232a3d1bdfb01c28",
-  "7322dd96616b18fe7b15c1d7c9fef609"
+  "7322dd96616b18fe7b15c1d7c9fef609",
+  "784f2f572ae75d199afa704209c596c5"
  ]
 }
