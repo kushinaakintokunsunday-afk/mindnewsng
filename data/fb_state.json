@@ -7541,6 +7541,9 @@
   ],
   "sudan-s-army-bombs-rsf-military-headquarters-in-nyala": [
    "2026-12-15T15:34:56.599329+00:00"
+  ],
+  "king-of-lagos-nightlife-ken-caleb-olumese-his-rise-reign-legacy": [
+   "2026-12-15T15:44:56.599489+00:00"
   ]
  },
  "days": {
@@ -7569,12 +7572,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1173
+  "2026-12-15": 1174
  },
- "last_ts": "2026-12-15T15:34:56.599329+00:00",
+ "last_ts": "2026-12-15T15:44:56.599489+00:00",
  "nogood": 0,
  "img_hashes": [
-  "34baa64e0528809509819bce0b1884c5",
   "f01dae03e7fc975b4ef8bd94f7e27bca",
   "fe5d19328250965a67cbe716b7dc0e75",
   "80476996d3e6e27939c7feeb5f432f57",
@@ -7633,6 +7635,7 @@
   "4839d198d36989b8f72aa8216fd4c68c",
   "7f4992f4616f844d221cdf56a9f26f9a",
   "e0a78924e9b675488eaf92a99bdffdd1",
-  "6fbeb30b5058eddf89e737999bfad3a7"
+  "6fbeb30b5058eddf89e737999bfad3a7",
+  "4280879effb356c26bdee9f5f371ac31"
  ]
 }
