@@ -7553,6 +7553,9 @@
   ],
   "vanguard-award-peter-mbah-lifting-the-bar-of-governance-restoring-public-confide": [
    "2026-12-15T16:14:56.600066+00:00"
+  ],
+  "inside-atiku-s-campaign-in-rivers-state": [
+   "2026-12-15T16:24:56.600224+00:00"
   ]
  },
  "days": {
@@ -7581,12 +7584,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1177
+  "2026-12-15": 1178
  },
- "last_ts": "2026-12-15T16:14:56.600066+00:00",
+ "last_ts": "2026-12-15T16:24:56.600224+00:00",
  "nogood": 0,
  "img_hashes": [
-  "80476996d3e6e27939c7feeb5f432f57",
   "afc9e1a58ab391cc1a7e410be7689e66",
   "341a3372a20ba98e3262010b2016f533",
   "81b3f4d402126e6c30de7f16ea13dbf4",
@@ -7645,6 +7647,7 @@
   "6fbeb30b5058eddf89e737999bfad3a7",
   "4280879effb356c26bdee9f5f371ac31",
   "7ab2df9ec71d32b64ca849da0864aadc",
-  "08721c4dc0c099ef00ebdb4f57839483"
+  "08721c4dc0c099ef00ebdb4f57839483",
+  "38ed6e6e21f4ed4fa55e410154c622fe"
  ]
 }
