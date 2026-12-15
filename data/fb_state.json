@@ -7448,6 +7448,9 @@
   ],
   "north-korea-says-will-bolster-nuclear-posture-due-to-threats": [
    "2026-12-15T10:24:56.593744+00:00"
+  ],
+  "2027-ndc-urges-diri-to-sustain-peace-warns-against-electoral-violence-in-bayelsa": [
+   "2026-12-15T10:34:56.593905+00:00"
   ]
  },
  "days": {
@@ -7476,12 +7479,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1142
+  "2026-12-15": 1143
  },
- "last_ts": "2026-12-15T10:24:56.593744+00:00",
+ "last_ts": "2026-12-15T10:34:56.593905+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e832c4248e037640b5c2878d967b50e0",
   "4745f0309dbf578638aace382381d8b6",
   "d5f512168782ae8946f8044c36f2bd7b",
   "34fe034fc919fb2ef2f2ad4cb993f4df",
@@ -7540,6 +7542,7 @@
   "0a1093a9e5cb5f65b6fbdd5254672005",
   "471016c1ee198b28725ce6fb10c77be4",
   "177d3efb70e52b9ed34f4e65f5031c59",
-  "bc34b63ab786c19b793a4735b39e79c6"
+  "bc34b63ab786c19b793a4735b39e79c6",
+  "ee381007857d9d962952bee7bc9fe5db"
  ]
 }
