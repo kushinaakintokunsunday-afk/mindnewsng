@@ -7508,6 +7508,9 @@
   ],
   "vanguard-award-dorry-okojie-driving-investment-creating-jobs-building-business-c": [
    "2026-12-15T13:44:56.597396+00:00"
+  ],
+  "qatar-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz": [
+   "2026-12-15T13:54:56.597642+00:00"
   ]
  },
  "days": {
@@ -7536,12 +7539,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1162
+  "2026-12-15": 1163
  },
- "last_ts": "2026-12-15T13:44:56.597396+00:00",
+ "last_ts": "2026-12-15T13:54:56.597642+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c7d91b19e53ef16f499a98fea6dfb3bd",
   "2d0ac4efc3fd457379ffc8bd371d342b",
   "91c73fa7bdd006aff2d2a0512da2155c",
   "1a9e4f9ef16b3fd82ae47097c87366b5",
@@ -7600,6 +7602,7 @@
   "1ec6c0b736e5c27dbaa41aa29c235e57",
   "a51509f11dcd8351e69487bc99a11e00",
   "ae80e73b47c9654ea79de2f469e4d8a6",
-  "6902fbfaf3a17f1d5abe75f207ae4754"
+  "6902fbfaf3a17f1d5abe75f207ae4754",
+  "ea18c9dd488bf36b3ca9dbcdc4dbc1d3"
  ]
 }
