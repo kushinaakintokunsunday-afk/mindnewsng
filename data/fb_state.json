@@ -7325,6 +7325,9 @@
   ],
   "north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise": [
    "2026-12-15T03:24:56.586532+00:00"
+  ],
+  "igp-deploys-aig-to-kogi-as-13-abducted-students-remain-in-captivity": [
+   "2026-12-15T03:34:56.586679+00:00"
   ]
  },
  "days": {
@@ -7353,12 +7356,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1100
+  "2026-12-15": 1101
  },
- "last_ts": "2026-12-15T03:24:56.586532+00:00",
+ "last_ts": "2026-12-15T03:34:56.586679+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3536913cb1ca92d79b6d8c6d6462092f",
   "831b995b441d94fbb5519cc41280e662",
   "bdc66c9dfb4e1638c39c2ce70c9068e2",
   "d04740d3d437e647890424f90e590649",
@@ -7417,6 +7419,7 @@
   "1a9e4f9ef16b3fd82ae47097c87366b5",
   "859fbe95c64cf8921691934f6254edf2",
   "d4ab6baf591cba87cb9963b08c73502e",
-  "4c37f582939e2287a1ac88bb12eab248"
+  "4c37f582939e2287a1ac88bb12eab248",
+  "c73292ee656de300e2a64fcbf0d96187"
  ]
 }
