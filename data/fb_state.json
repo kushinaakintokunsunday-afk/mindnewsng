@@ -7502,6 +7502,9 @@
   ],
   "veritas-hosts-pan-african-debating-championship-urges-african-youths-to-break-bo": [
    "2026-12-15T13:24:56.597034+00:00"
+  ],
+  "g20-leaders-to-wrestle-over-ai-ahead-of-trump-xi-dinner": [
+   "2026-12-15T13:34:56.597242+00:00"
   ]
  },
  "days": {
@@ -7530,12 +7533,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1160
+  "2026-12-15": 1161
  },
- "last_ts": "2026-12-15T13:24:56.597034+00:00",
+ "last_ts": "2026-12-15T13:34:56.597242+00:00",
  "nogood": 0,
  "img_hashes": [
-  "244e988776dfeef7e77d2d91054aed3b",
   "29b6e53c4e8f041bea0843fdc50fa591",
   "c7d91b19e53ef16f499a98fea6dfb3bd",
   "2d0ac4efc3fd457379ffc8bd371d342b",
@@ -7594,6 +7596,7 @@
   "6b300308ad5c8ae7ea1ae03f66784e3b",
   "4e9eebc9b1447be43f877a5b19780767",
   "1ec6c0b736e5c27dbaa41aa29c235e57",
-  "a51509f11dcd8351e69487bc99a11e00"
+  "a51509f11dcd8351e69487bc99a11e00",
+  "ae80e73b47c9654ea79de2f469e4d8a6"
  ]
 }
