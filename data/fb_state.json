@@ -7304,6 +7304,9 @@
   ],
   "several-killed-as-five-storey-building-collapses-in-dr-congo": [
    "2026-12-15T02:14:56.585419+00:00"
+  ],
+  "new-documentary-highlights-the-gambia-s-battle-over-fgm": [
+   "2026-12-15T02:24:56.585586+00:00"
   ]
  },
  "days": {
@@ -7332,12 +7335,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1093
+  "2026-12-15": 1094
  },
- "last_ts": "2026-12-15T02:14:56.585419+00:00",
+ "last_ts": "2026-12-15T02:24:56.585586+00:00",
  "nogood": 0,
  "img_hashes": [
-  "27c3c4fb36a678336132dd0108d1a660",
   "56538c6a64316bee9d4b4d724e3511a2",
   "6d65c90fc30e7c49bcfb662e379d06bc",
   "9a2036c8ebe5bae39bbc83d853c0dd8d",
@@ -7396,6 +7398,7 @@
   "3a0f2a3085dba504bb16f4e66ddfe250",
   "244e988776dfeef7e77d2d91054aed3b",
   "29b6e53c4e8f041bea0843fdc50fa591",
-  "c7d91b19e53ef16f499a98fea6dfb3bd"
+  "c7d91b19e53ef16f499a98fea6dfb3bd",
+  "2d0ac4efc3fd457379ffc8bd371d342b"
  ]
 }
