@@ -7292,6 +7292,9 @@
   ],
   "videos-tinubu-arrives-at-trump-national-doral-for-g20-summit": [
    "2026-12-15T01:34:56.584731+00:00"
+  ],
+  "2027-elections-agf-cautions-judges-against-granting-disruptive-orders": [
+   "2026-12-15T01:44:56.584896+00:00"
   ]
  },
  "days": {
@@ -7320,12 +7323,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1089
+  "2026-12-15": 1090
  },
- "last_ts": "2026-12-15T01:34:56.584731+00:00",
+ "last_ts": "2026-12-15T01:44:56.584896+00:00",
  "nogood": 0,
  "img_hashes": [
-  "784f2f572ae75d199afa704209c596c5",
   "7495a46ad3e103877cd19156dcdb3994",
   "06c4a297581bd257a27dfd9aeb783ec8",
   "27c3c4fb36a678336132dd0108d1a660",
@@ -7384,6 +7386,7 @@
   "22eef2cb6bfbc1014530be8a0ca34fd4",
   "90f7973f4012fcfcce7a88c7adb6fc5b",
   "cc4db1243fea119d60a2d1479f0c358f",
-  "3a0f2a3085dba504bb16f4e66ddfe250"
+  "3a0f2a3085dba504bb16f4e66ddfe250",
+  "244e988776dfeef7e77d2d91054aed3b"
  ]
 }
