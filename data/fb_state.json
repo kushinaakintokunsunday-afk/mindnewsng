@@ -7367,6 +7367,9 @@
   ],
   "imo-adc-mobilises-for-atiku-s-visit-wednesday": [
    "2026-12-15T05:54:56.589135+00:00"
+  ],
+  "houthis-claim-dozens-killed-in-saudi-led-strike-on-prison": [
+   "2026-12-15T06:04:56.589326+00:00"
   ]
  },
  "days": {
@@ -7395,12 +7398,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1115
+  "2026-12-15": 1116
  },
- "last_ts": "2026-12-15T05:54:56.589135+00:00",
+ "last_ts": "2026-12-15T06:04:56.589326+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ca1a2df59d9f24051bbc5cc1c3ad042e",
   "bc12a7b8fa103ee92519f9b03d9d6910",
   "8c492f9d290ebc2fbdb469d78d12fed0",
   "c184576d4c4284206cac1ba41daa5e20",
@@ -7459,6 +7461,7 @@
   "34baa64e0528809509819bce0b1884c5",
   "f01dae03e7fc975b4ef8bd94f7e27bca",
   "fe5d19328250965a67cbe716b7dc0e75",
-  "80476996d3e6e27939c7feeb5f432f57"
+  "80476996d3e6e27939c7feeb5f432f57",
+  "afc9e1a58ab391cc1a7e410be7689e66"
  ]
 }
