@@ -7427,6 +7427,9 @@
   ],
   "again-us-court-orders-visa-review-for-nigeria-74-others": [
    "2026-12-15T09:14:56.592501+00:00"
+  ],
+  "abbas-seeks-public-access-to-legislative-records-from-1999": [
+   "2026-12-15T09:24:56.592706+00:00"
   ]
  },
  "days": {
@@ -7455,12 +7458,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1135
+  "2026-12-15": 1136
  },
- "last_ts": "2026-12-15T09:14:56.592501+00:00",
+ "last_ts": "2026-12-15T09:24:56.592706+00:00",
  "nogood": 0,
  "img_hashes": [
-  "857ad173303a22a982b094f3e712bab3",
   "e516ec2d23f5f7d65869ee47fc7ca05e",
   "bac34bd4eee277698825f39d21ef4286",
   "313adb8c941e5e4f47442ae6a7f6e52d",
@@ -7519,6 +7521,7 @@
   "146c4fa5eb41ee58c645a574b8bb7126",
   "9091ac0f172a5ddca4c52ac6a43132e6",
   "7bbdb7982b2e0b4d6cbd1c53d1ab8339",
-  "5a09d0d037970cdb061b4a7a887c9a9d"
+  "5a09d0d037970cdb061b4a7a887c9a9d",
+  "021296f5aa833d9f0a5592abd5819b0a"
  ]
 }
