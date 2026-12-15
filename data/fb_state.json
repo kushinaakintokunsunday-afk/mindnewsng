@@ -7595,6 +7595,9 @@
   ],
   "ebonyi-umahi-visits-amasiri-seeks-reconciliation-with-nwifuru": [
    "2026-12-15T18:34:56.602414+00:00"
+  ],
+  "2027-elections-northern-princes-back-tinubu-to-complete-8-year-tenure": [
+   "2026-12-15T18:44:56.602591+00:00"
   ]
  },
  "days": {
@@ -7623,12 +7626,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1191
+  "2026-12-15": 1192
  },
- "last_ts": "2026-12-15T18:34:56.602414+00:00",
+ "last_ts": "2026-12-15T18:44:56.602591+00:00",
  "nogood": 0,
  "img_hashes": [
-  "21a7706041129db9542b84a41946876f",
   "4849818169f1631f6a3842fa7572b178",
   "1be760e22151190338e0bc7f68f61d0b",
   "75bab0bd54a86bbc20e7aecc46595b1d",
@@ -7687,6 +7689,7 @@
   "7bb0caafaf80526654c8be35e77d7679",
   "8b4eaa9b1b622362aca62d9ca1b130ac",
   "3858409000f16bc44ee2d4d6fbe2aaa4",
-  "caa0e2e046f4a3dad755e79ee8ac94ba"
+  "caa0e2e046f4a3dad755e79ee8ac94ba",
+  "1cc5bf952d140f69380c7f9208db4238"
  ]
 }
