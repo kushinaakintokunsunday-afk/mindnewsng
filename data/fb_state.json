@@ -7430,6 +7430,9 @@
   ],
   "abbas-seeks-public-access-to-legislative-records-from-1999": [
    "2026-12-15T09:24:56.592706+00:00"
+  ],
+  "wike-disputes-atiku-attack-claim-questions-alleged-deaths": [
+   "2026-12-15T09:34:56.592923+00:00"
   ]
  },
  "days": {
@@ -7458,12 +7461,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1136
+  "2026-12-15": 1137
  },
- "last_ts": "2026-12-15T09:24:56.592706+00:00",
+ "last_ts": "2026-12-15T09:34:56.592923+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e516ec2d23f5f7d65869ee47fc7ca05e",
   "bac34bd4eee277698825f39d21ef4286",
   "313adb8c941e5e4f47442ae6a7f6e52d",
   "3d1c08325f5a569d5aa2f83b877f94df",
@@ -7522,6 +7524,7 @@
   "9091ac0f172a5ddca4c52ac6a43132e6",
   "7bbdb7982b2e0b4d6cbd1c53d1ab8339",
   "5a09d0d037970cdb061b4a7a887c9a9d",
-  "021296f5aa833d9f0a5592abd5819b0a"
+  "021296f5aa833d9f0a5592abd5819b0a",
+  "f70195b488d7337e47bb9b81147e50ed"
  ]
 }
