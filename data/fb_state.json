@@ -7268,6 +7268,9 @@
   ],
   "chile-releases-amount-foreigners-must-pay-to-become-citizens": [
    "2026-12-15T00:14:56.583403+00:00"
+  ],
+  "cbn-to-digitise-fiscal-data-collection-ahead-of-inflation-targeting": [
+   "2026-12-15T00:24:56.583573+00:00"
   ]
  },
  "days": {
@@ -7296,12 +7299,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1081
+  "2026-12-15": 1082
  },
- "last_ts": "2026-12-15T00:14:56.583403+00:00",
+ "last_ts": "2026-12-15T00:24:56.583573+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "57922cc9c1960ceb91f952cfe1907daf",
   "c73292ee656de300e2a64fcbf0d96187",
   "8a3fc7e94cd81f2edda5465b6e85c8ac",
@@ -7360,6 +7362,7 @@
   "36c04bbd33cbc13272b9507fb5daaa28",
   "a61e8f754fb7579d31647e2097e8ddaa",
   "90485e7fa9ead36df42c5d75f7d92623",
-  "a1df16ce5ff539656886cfbd9da7be29"
+  "a1df16ce5ff539656886cfbd9da7be29",
+  "f4270c8aa5736298533ce770b5a29098"
  ]
 }
