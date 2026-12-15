@@ -7661,6 +7661,9 @@
   ],
   "oil-prices-rise-again-after-reports-of-houthi-attacks-on-saudi-arabia": [
    "2026-12-15T22:14:56.606425+00:00"
+  ],
+  "nssec-adopts-performance-based-funding-for-state-secondary-schools": [
+   "2026-12-15T22:24:56.606582+00:00"
   ]
  },
  "days": {
@@ -7689,9 +7692,9 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1213
+  "2026-12-15": 1214
  },
- "last_ts": "2026-12-15T22:14:56.606425+00:00",
+ "last_ts": "2026-12-15T22:24:56.606582+00:00",
  "nogood": 0,
  "img_hashes": [
   "0a1093a9e5cb5f65b6fbdd5254672005",
