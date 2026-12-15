@@ -7262,6 +7262,9 @@
   ],
   "israel-s-new-prime-minister-announces-october-7-investigation": [
    "2026-12-14T23:54:56.583087+00:00"
+  ],
+  "kaduna-pitchside-watch-party-thrills-football-fans-with-fun-freebies": [
+   "2026-12-15T00:04:56.583263+00:00"
   ]
  },
  "days": {
@@ -7289,12 +7292,12 @@
   "2026-12-11": 654,
   "2026-12-12": 798,
   "2026-12-13": 942,
-  "2026-12-14": 1079
+  "2026-12-14": 1079,
+  "2026-12-15": 1080
  },
- "last_ts": "2026-12-14T23:54:56.583087+00:00",
+ "last_ts": "2026-12-15T00:04:56.583263+00:00",
  "nogood": 0,
  "img_hashes": [
-  "67809ca629a0d8893f5adf65b9cb638e",
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "57922cc9c1960ceb91f952cfe1907daf",
   "c73292ee656de300e2a64fcbf0d96187",
@@ -7353,6 +7356,7 @@
   "ec3ac241ecc1f2b7d848df79a54c3f1f",
   "36c04bbd33cbc13272b9507fb5daaa28",
   "a61e8f754fb7579d31647e2097e8ddaa",
-  "90485e7fa9ead36df42c5d75f7d92623"
+  "90485e7fa9ead36df42c5d75f7d92623",
+  "a1df16ce5ff539656886cfbd9da7be29"
  ]
 }
