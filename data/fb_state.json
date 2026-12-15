@@ -7631,6 +7631,9 @@
   ],
   "dangote-refinery-extends-african-reach-with-10-million-botswana-stock-exchange-l": [
    "2026-12-15T20:34:56.604642+00:00"
+  ],
+  "nigeria-s-oil-production-rises-to-1-522mbpd-beats-opec-quota-again": [
+   "2026-12-15T20:44:56.604831+00:00"
   ]
  },
  "days": {
@@ -7659,12 +7662,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1203
+  "2026-12-15": 1204
  },
- "last_ts": "2026-12-15T20:34:56.604642+00:00",
+ "last_ts": "2026-12-15T20:44:56.604831+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9091ac0f172a5ddca4c52ac6a43132e6",
   "7bbdb7982b2e0b4d6cbd1c53d1ab8339",
   "5a09d0d037970cdb061b4a7a887c9a9d",
   "021296f5aa833d9f0a5592abd5819b0a",
@@ -7723,6 +7725,7 @@
   "3c481eb761c43b4d67c80efd5771e9d4",
   "15b6174b8c1b7f6395da8f8ca2229b22",
   "d74829eaea24fb9d407c3aa82ff727d2",
-  "808bb085f7acfb1d0da0efa1924ee1d5"
+  "808bb085f7acfb1d0da0efa1924ee1d5",
+  "eeee59c676346ad990e7754e3e4d72cb"
  ]
 }
