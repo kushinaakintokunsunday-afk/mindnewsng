@@ -7301,6 +7301,9 @@
   ],
   "100m-property-demolition-two-arraigned-over-alleged-damage-in-abia": [
    "2026-12-15T02:04:56.585242+00:00"
+  ],
+  "several-killed-as-five-storey-building-collapses-in-dr-congo": [
+   "2026-12-15T02:14:56.585419+00:00"
   ]
  },
  "days": {
@@ -7329,12 +7332,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1092
+  "2026-12-15": 1093
  },
- "last_ts": "2026-12-15T02:04:56.585242+00:00",
+ "last_ts": "2026-12-15T02:14:56.585419+00:00",
  "nogood": 0,
  "img_hashes": [
-  "06c4a297581bd257a27dfd9aeb783ec8",
   "27c3c4fb36a678336132dd0108d1a660",
   "56538c6a64316bee9d4b4d724e3511a2",
   "6d65c90fc30e7c49bcfb662e379d06bc",
@@ -7393,6 +7395,7 @@
   "cc4db1243fea119d60a2d1479f0c358f",
   "3a0f2a3085dba504bb16f4e66ddfe250",
   "244e988776dfeef7e77d2d91054aed3b",
-  "29b6e53c4e8f041bea0843fdc50fa591"
+  "29b6e53c4e8f041bea0843fdc50fa591",
+  "c7d91b19e53ef16f499a98fea6dfb3bd"
  ]
 }
