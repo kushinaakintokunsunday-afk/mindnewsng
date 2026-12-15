@@ -7664,6 +7664,9 @@
   ],
   "nssec-adopts-performance-based-funding-for-state-secondary-schools": [
    "2026-12-15T22:24:56.606582+00:00"
+  ],
+  "frsc-vows-to-prosecute-motorists-over-overloading-mix-loading": [
+   "2026-12-15T22:34:56.606735+00:00"
   ]
  },
  "days": {
@@ -7692,12 +7695,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1214
+  "2026-12-15": 1215
  },
- "last_ts": "2026-12-15T22:24:56.606582+00:00",
+ "last_ts": "2026-12-15T22:34:56.606735+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0a1093a9e5cb5f65b6fbdd5254672005",
   "471016c1ee198b28725ce6fb10c77be4",
   "177d3efb70e52b9ed34f4e65f5031c59",
   "bc34b63ab786c19b793a4735b39e79c6",
@@ -7756,6 +7758,7 @@
   "a309a69cb8d259c7625b7f545bc7ec47",
   "24cc3cb1b59d7203f476afb41da4c140",
   "fcb9b627369a399639a1dcd1460b3def",
-  "58af26688455b38cf710e4300a3afb4b"
+  "58af26688455b38cf710e4300a3afb4b",
+  "08204e3207fdfbfc8a5702713d9e8be1"
  ]
 }
