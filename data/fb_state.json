@@ -7628,6 +7628,9 @@
   ],
   "2027-apc-reps-candidate-pledges-federal-projects-for-ekiti-if-elected": [
    "2026-12-15T20:24:56.604463+00:00"
+  ],
+  "dangote-refinery-extends-african-reach-with-10-million-botswana-stock-exchange-l": [
+   "2026-12-15T20:34:56.604642+00:00"
   ]
  },
  "days": {
@@ -7656,12 +7659,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1202
+  "2026-12-15": 1203
  },
- "last_ts": "2026-12-15T20:24:56.604463+00:00",
+ "last_ts": "2026-12-15T20:34:56.604642+00:00",
  "nogood": 0,
  "img_hashes": [
-  "146c4fa5eb41ee58c645a574b8bb7126",
   "9091ac0f172a5ddca4c52ac6a43132e6",
   "7bbdb7982b2e0b4d6cbd1c53d1ab8339",
   "5a09d0d037970cdb061b4a7a887c9a9d",
@@ -7720,6 +7722,7 @@
   "1bfd77fe8211b4c077e72dd60a55be5f",
   "3c481eb761c43b4d67c80efd5771e9d4",
   "15b6174b8c1b7f6395da8f8ca2229b22",
-  "d74829eaea24fb9d407c3aa82ff727d2"
+  "d74829eaea24fb9d407c3aa82ff727d2",
+  "808bb085f7acfb1d0da0efa1924ee1d5"
  ]
 }
