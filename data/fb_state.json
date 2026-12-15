@@ -7379,6 +7379,9 @@
   ],
   "borno-lgs-constitute-committee-on-child-protection-laws": [
    "2026-12-15T06:34:56.589790+00:00"
+  ],
+  "police-arrest-two-suspected-one-chance-robbers-in-enugu": [
+   "2026-12-15T06:44:56.589934+00:00"
   ]
  },
  "days": {
@@ -7407,12 +7410,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1119
+  "2026-12-15": 1120
  },
- "last_ts": "2026-12-15T06:34:56.589790+00:00",
+ "last_ts": "2026-12-15T06:44:56.589934+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e4d27de8e4cec3625426f6611296de1f",
   "05f001d0ca1162a51645fcd33995eb34",
   "94ba21f68c07161deeeaa134b3d85f4d",
   "3cb311c217c104da4e4587bc3fe6e0f0",
@@ -7471,6 +7473,7 @@
   "afc9e1a58ab391cc1a7e410be7689e66",
   "341a3372a20ba98e3262010b2016f533",
   "81b3f4d402126e6c30de7f16ea13dbf4",
-  "cf57e949ef2647eb8099122d0c64ddef"
+  "cf57e949ef2647eb8099122d0c64ddef",
+  "0fce74617018da211d33fe2b2d1bbae1"
  ]
 }
