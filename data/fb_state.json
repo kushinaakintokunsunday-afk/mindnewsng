@@ -7439,6 +7439,9 @@
   ],
   "jamb-to-onboard-hnd-admissions-on-pre-registration-platform": [
    "2026-12-15T09:54:56.593252+00:00"
+  ],
+  "japan-city-seeks-to-overturn-recognition-of-overseas-same-sex-marriage": [
+   "2026-12-15T10:04:56.593419+00:00"
   ]
  },
  "days": {
@@ -7467,12 +7470,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1139
+  "2026-12-15": 1140
  },
- "last_ts": "2026-12-15T09:54:56.593252+00:00",
+ "last_ts": "2026-12-15T10:04:56.593419+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3d1c08325f5a569d5aa2f83b877f94df",
   "bce7944a3856b4d4a43d68147d159345",
   "1d6bb401a6adfbcc3256c0a59bfea197",
   "e832c4248e037640b5c2878d967b50e0",
@@ -7531,6 +7533,7 @@
   "021296f5aa833d9f0a5592abd5819b0a",
   "f70195b488d7337e47bb9b81147e50ed",
   "058167b85720c652dd3cc3c63ada541c",
-  "0a1093a9e5cb5f65b6fbdd5254672005"
+  "0a1093a9e5cb5f65b6fbdd5254672005",
+  "471016c1ee198b28725ce6fb10c77be4"
  ]
 }
