@@ -7313,6 +7313,9 @@
   ],
   "new-tax-regime-raises-standards-for-tax-practice-as-citn-pushes-fiscal-governanc": [
    "2026-12-15T02:44:56.585912+00:00"
+  ],
+  "prembly-launches-50-million-teachers-making-a-difference-fund-to-back-teachers-n": [
+   "2026-12-15T02:54:56.586058+00:00"
   ]
  },
  "days": {
@@ -7341,12 +7344,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1096
+  "2026-12-15": 1097
  },
- "last_ts": "2026-12-15T02:44:56.585912+00:00",
+ "last_ts": "2026-12-15T02:54:56.586058+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6d65c90fc30e7c49bcfb662e379d06bc",
   "9a2036c8ebe5bae39bbc83d853c0dd8d",
   "36faac089c01dd76f496d3893eefa4ac",
   "daaddf1508fdfedacd63bda8a513af6f",
@@ -7405,6 +7407,7 @@
   "29b6e53c4e8f041bea0843fdc50fa591",
   "c7d91b19e53ef16f499a98fea6dfb3bd",
   "2d0ac4efc3fd457379ffc8bd371d342b",
-  "91c73fa7bdd006aff2d2a0512da2155c"
+  "91c73fa7bdd006aff2d2a0512da2155c",
+  "1a9e4f9ef16b3fd82ae47097c87366b5"
  ]
 }
