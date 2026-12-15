@@ -7637,6 +7637,9 @@
   ],
   "2027-how-imposition-of-candidates-caused-cancellation-of-all-ndc-primaries-in-en": [
    "2026-12-15T20:54:56.605038+00:00"
+  ],
+  "keepalive-takes-emergency-preparedness-campaign-to-lagos-communities": [
+   "2026-12-15T21:04:56.605230+00:00"
   ]
  },
  "days": {
@@ -7665,12 +7668,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1205
+  "2026-12-15": 1206
  },
- "last_ts": "2026-12-15T20:54:56.605038+00:00",
+ "last_ts": "2026-12-15T21:04:56.605230+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7bbdb7982b2e0b4d6cbd1c53d1ab8339",
   "5a09d0d037970cdb061b4a7a887c9a9d",
   "021296f5aa833d9f0a5592abd5819b0a",
   "f70195b488d7337e47bb9b81147e50ed",
@@ -7729,6 +7731,7 @@
   "15b6174b8c1b7f6395da8f8ca2229b22",
   "d74829eaea24fb9d407c3aa82ff727d2",
   "808bb085f7acfb1d0da0efa1924ee1d5",
-  "eeee59c676346ad990e7754e3e4d72cb"
+  "eeee59c676346ad990e7754e3e4d72cb",
+  "c344556d945327703d2b0bbb34e50290"
  ]
 }
