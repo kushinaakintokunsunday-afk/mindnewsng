@@ -7571,6 +7571,9 @@
   ],
   "vanguard-award-babajide-sanwo-olu-finishing-strong": [
    "2026-12-15T17:14:56.601096+00:00"
+  ],
+  "african-union-says-south-africa-s-absence-hurts-g20-bloc": [
+   "2026-12-15T17:24:56.601255+00:00"
   ]
  },
  "days": {
@@ -7599,12 +7602,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1183
+  "2026-12-15": 1184
  },
- "last_ts": "2026-12-15T17:14:56.601096+00:00",
+ "last_ts": "2026-12-15T17:24:56.601255+00:00",
  "nogood": 0,
  "img_hashes": [
-  "81b3f4d402126e6c30de7f16ea13dbf4",
   "cf57e949ef2647eb8099122d0c64ddef",
   "0fce74617018da211d33fe2b2d1bbae1",
   "fbe864a511142a9953b28a7172687123",
@@ -7663,6 +7665,7 @@
   "08721c4dc0c099ef00ebdb4f57839483",
   "38ed6e6e21f4ed4fa55e410154c622fe",
   "ed7c200bd317f6abfff2db7835277f09",
-  "39b539e7e30230ded3373ed63dd5502b"
+  "39b539e7e30230ded3373ed63dd5502b",
+  "e7b84d1dfae1e6379baa2d8b29a84b30"
  ]
 }
