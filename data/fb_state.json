@@ -7382,6 +7382,9 @@
   ],
   "police-arrest-two-suspected-one-chance-robbers-in-enugu": [
    "2026-12-15T06:44:56.589934+00:00"
+  ],
+  "dss-police-arrest-seven-over-plateau-community-attacks-recover-rifles": [
+   "2026-12-15T06:54:56.590107+00:00"
   ]
  },
  "days": {
@@ -7410,12 +7413,11 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1120
+  "2026-12-15": 1121
  },
- "last_ts": "2026-12-15T06:44:56.589934+00:00",
+ "last_ts": "2026-12-15T06:54:56.590107+00:00",
  "nogood": 0,
  "img_hashes": [
-  "05f001d0ca1162a51645fcd33995eb34",
   "94ba21f68c07161deeeaa134b3d85f4d",
   "3cb311c217c104da4e4587bc3fe6e0f0",
   "a767cc87dfb629e5717ad5e263d8e3f8",
@@ -7474,6 +7476,7 @@
   "341a3372a20ba98e3262010b2016f533",
   "81b3f4d402126e6c30de7f16ea13dbf4",
   "cf57e949ef2647eb8099122d0c64ddef",
-  "0fce74617018da211d33fe2b2d1bbae1"
+  "0fce74617018da211d33fe2b2d1bbae1",
+  "fbe864a511142a9953b28a7172687123"
  ]
 }
