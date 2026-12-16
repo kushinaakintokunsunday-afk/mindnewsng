@@ -8108,6 +8108,9 @@
   ],
   "atiku-s-lobbying-firm-accuses-bianca-ojukwu-of-sharing-ai-generated-photo-with-t": [
    "2026-12-16T23:14:56.632771+00:00"
+  ],
+  "dangote-cement-ends-2026-football-tournament-in-obajana-gboko": [
+   "2026-12-16T23:24:56.632981+00:00"
   ]
  },
  "days": {
@@ -8137,12 +8140,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1363
+  "2026-12-16": 1364
  },
- "last_ts": "2026-12-16T23:14:56.632771+00:00",
+ "last_ts": "2026-12-16T23:24:56.632981+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9163e05e4d7a4b6d79a53867613fc484",
   "f6235e5c0866a62591dc9c84092dcf54",
   "705b7a1ff5df98ba76668674f14e06f5",
   "f95f356793e851ee9e30036e3386562d",
@@ -8201,6 +8203,7 @@
   "f2aa8f442a141cfff3df152be1e37c73",
   "b4d9ec512ad5b5b7e53894513c074045",
   "3964138f215be30ff2abeed29fa1939f",
-  "1ae55e9f5565ae06ddaecf0a46cf7b4e"
+  "1ae55e9f5565ae06ddaecf0a46cf7b4e",
+  "6a9b5bb901f20119ce3c4879e6e3b6a3"
  ]
 }
