@@ -8003,6 +8003,9 @@
   ],
   "ogun-2027-election-court-grants-leave-to-compel-inec-to-release-adeola-s-credent": [
    "2026-12-16T17:24:56.626618+00:00"
+  ],
+  "fifa-moves-to-revamp-peace-prize-after-controversial-trump-award": [
+   "2026-12-16T17:34:56.626780+00:00"
   ]
  },
  "days": {
@@ -8032,12 +8035,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1328
+  "2026-12-16": 1329
  },
- "last_ts": "2026-12-16T17:24:56.626618+00:00",
+ "last_ts": "2026-12-16T17:34:56.626780+00:00",
  "nogood": 0,
  "img_hashes": [
-  "14aca3adca0379f4891f1ad5049c33a8",
   "c2ae0202036a3d0f761b3b437ba650cb",
   "de6f4a7f3a655b5a3f278a9812abb2a2",
   "179ea8f728321a0deb67d05eef496afd",
@@ -8096,6 +8098,7 @@
   "2327594d1d00ae82913b0e2fd625ca1b",
   "33619080b3bd11260c2917b75f984e0b",
   "09ae6be8f8932c83b40a49bd31c07ecd",
-  "b4e5527dd03ad8054060d10a0ae5ca85"
+  "b4e5527dd03ad8054060d10a0ae5ca85",
+  "b76e5f39bec55cacb8a3cac24ee818d8"
  ]
 }
