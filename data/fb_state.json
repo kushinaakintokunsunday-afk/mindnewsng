@@ -7691,6 +7691,9 @@
   ],
   "plateau-killings-ribadu-touts-security-gains-in-us-says-suspects-arrested": [
    "2026-12-15T23:54:56.608158+00:00"
+  ],
+  "s-p-global-wraps-up-acquisition-of-nigeria-s-agusto-co-to-deepen-african-coverag": [
+   "2026-12-16T00:04:56.608318+00:00"
   ]
  },
  "days": {
@@ -7719,12 +7722,12 @@
   "2026-12-12": 798,
   "2026-12-13": 942,
   "2026-12-14": 1079,
-  "2026-12-15": 1223
+  "2026-12-15": 1223,
+  "2026-12-16": 1224
  },
- "last_ts": "2026-12-15T23:54:56.608158+00:00",
+ "last_ts": "2026-12-16T00:04:56.608318+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e9223ea288c7d93e37efc31e9f6a2c41",
   "b22f2d52e7087e57cbc318011585ac40",
   "1c198c3c9f4e0b607e6b5e09fbfe57e5",
   "b7a2727b3e0e5671a95229ec897b878d",
@@ -7783,6 +7786,7 @@
   "9460c770cfd30b046af3c066688bce25",
   "cc9344b3cf09c393afd17114e6779ef6",
   "d9cbc3dde49c9e5d068e3c6d8f5d8d17",
-  "be8c7a610205e01e5ed9f1909efefb77"
+  "be8c7a610205e01e5ed9f1909efefb77",
+  "b6c584473e80337a331b7ad8c2686676"
  ]
 }
