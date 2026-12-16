@@ -7760,6 +7760,9 @@
   ],
   "abiodun-yayi-promise-ogun-poly-hospital-hostels-300-solar-lights": [
    "2026-12-16T03:54:56.612341+00:00"
+  ],
+  "russia-ukraine-swap-500-pows-in-first-part-of-largest-exchange": [
+   "2026-12-16T04:04:56.612561+00:00"
   ]
  },
  "days": {
@@ -7789,12 +7792,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1247
+  "2026-12-16": 1248
  },
- "last_ts": "2026-12-16T03:54:56.612341+00:00",
+ "last_ts": "2026-12-16T04:04:56.612561+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2b19c7428326df1ad6a297d4a72ce3f1",
   "7238ea450384d21d4b52da97906ad6d6",
   "4839d198d36989b8f72aa8216fd4c68c",
   "7f4992f4616f844d221cdf56a9f26f9a",
@@ -7853,6 +7855,7 @@
   "59d2eb6b5c5bdb0a04aee3aeeac8d90f",
   "0e4fd0f995499da054a320f92bcfc21b",
   "c41375fc6bc212981781853a9da0cefb",
-  "5eb604feb6ede0c8b28932250f930044"
+  "5eb604feb6ede0c8b28932250f930044",
+  "aaff77224a4f82496089b31663cc3de7"
  ]
 }
