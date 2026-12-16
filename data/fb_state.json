@@ -7796,6 +7796,9 @@
   ],
   "election-funding-ndc-unveils-platform-for-campaign-donations": [
    "2026-12-16T05:54:56.614459+00:00"
+  ],
+  "enenche-explains-why-it-s-difficult-to-name-and-shame-terror-sponsors-in-nigeria": [
+   "2026-12-16T06:04:56.614608+00:00"
   ]
  },
  "days": {
@@ -7825,12 +7828,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1259
+  "2026-12-16": 1260
  },
- "last_ts": "2026-12-16T05:54:56.614459+00:00",
+ "last_ts": "2026-12-16T06:04:56.614608+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ed7c200bd317f6abfff2db7835277f09",
   "39b539e7e30230ded3373ed63dd5502b",
   "e7b84d1dfae1e6379baa2d8b29a84b30",
   "72d6c06448cc577e608a6b21fa319d5b",
@@ -7889,6 +7891,7 @@
   "14aca3adca0379f4891f1ad5049c33a8",
   "c2ae0202036a3d0f761b3b437ba650cb",
   "de6f4a7f3a655b5a3f278a9812abb2a2",
-  "179ea8f728321a0deb67d05eef496afd"
+  "179ea8f728321a0deb67d05eef496afd",
+  "c8c5a185398cc909798204d5ff0bbc28"
  ]
 }
