@@ -7772,6 +7772,9 @@
   ],
   "anambra-records-200-new-erosion-sites-in-four-years-commissioner": [
    "2026-12-16T04:34:56.613053+00:00"
+  ],
+  "2027-massob-abandons-election-boycott-urges-ndigbo-to-vote": [
+   "2026-12-16T04:44:56.613236+00:00"
   ]
  },
  "days": {
@@ -7801,12 +7804,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1251
+  "2026-12-16": 1252
  },
- "last_ts": "2026-12-16T04:34:56.613053+00:00",
+ "last_ts": "2026-12-16T04:44:56.613236+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e0a78924e9b675488eaf92a99bdffdd1",
   "6fbeb30b5058eddf89e737999bfad3a7",
   "4280879effb356c26bdee9f5f371ac31",
   "7ab2df9ec71d32b64ca849da0864aadc",
@@ -7865,6 +7867,7 @@
   "aaff77224a4f82496089b31663cc3de7",
   "dbe5e1af6cd3b04b196a183061a9b7a0",
   "e0bba018964973e814ead20fcafc4259",
-  "4ee01ca4a3ca2d71153c85149f4599ca"
+  "4ee01ca4a3ca2d71153c85149f4599ca",
+  "4aaa1bf067717536c81f9358a2becfaa"
  ]
 }
