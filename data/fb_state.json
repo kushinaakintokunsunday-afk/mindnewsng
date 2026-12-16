@@ -8057,6 +8057,9 @@
   ],
   "fg-to-establish-20-additional-cng-centres-in-universities-other-tertiary-institu": [
    "2026-12-16T20:24:56.629710+00:00"
+  ],
+  "nwfl-edo-queens-humble-fc-robo-in-lagos": [
+   "2026-12-16T20:34:56.629892+00:00"
   ]
  },
  "days": {
@@ -8086,12 +8089,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1346
+  "2026-12-16": 1347
  },
- "last_ts": "2026-12-16T20:24:56.629710+00:00",
+ "last_ts": "2026-12-16T20:34:56.629892+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5ca1a555ec1c230fd83cc945dfcde915",
   "98bb50500ae4d705a1ae091dd042cfd7",
   "7812ef0dbb608af004fed06a0d3986f3",
   "3f43a41c77a5be6de9946b47e6070e7d",
@@ -8150,6 +8152,7 @@
   "45fe5415b7a2f38968709bfda79d9abf",
   "dcf79b7dad5c498805238268bd2a9e1d",
   "3103a089e23904adef13102dcc8c4897",
-  "be10b4c27e819fdb0ab7fcb730ac1cbd"
+  "be10b4c27e819fdb0ab7fcb730ac1cbd",
+  "ed6fe88a8fdf531f3a2b2f3905e1f75a"
  ]
 }
