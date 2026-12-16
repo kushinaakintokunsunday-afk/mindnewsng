@@ -7835,6 +7835,9 @@
   ],
   "tech-firms-say-they-busted-recruitment-campaign-for-russia-s-war-in-ukraine": [
    "2026-12-16T08:04:56.616903+00:00"
+  ],
+  "court-convicts-former-inec-official-on-n163-92m-money-laundering-charges": [
+   "2026-12-16T08:14:56.617075+00:00"
   ]
  },
  "days": {
@@ -7864,12 +7867,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1272
+  "2026-12-16": 1273
  },
- "last_ts": "2026-12-16T08:04:56.616903+00:00",
+ "last_ts": "2026-12-16T08:14:56.617075+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3c481eb761c43b4d67c80efd5771e9d4",
   "15b6174b8c1b7f6395da8f8ca2229b22",
   "d74829eaea24fb9d407c3aa82ff727d2",
   "808bb085f7acfb1d0da0efa1924ee1d5",
@@ -7928,6 +7930,7 @@
   "f2d2022d2be69e92594fce745f3ecc2a",
   "b34d04b228e41c13ec1aeec331c8a200",
   "31c9b13c623cac8b865e9d3bb4536bb6",
-  "5ca1a555ec1c230fd83cc945dfcde915"
+  "5ca1a555ec1c230fd83cc945dfcde915",
+  "98bb50500ae4d705a1ae091dd042cfd7"
  ]
 }
