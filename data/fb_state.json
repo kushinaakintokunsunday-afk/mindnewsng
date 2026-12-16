@@ -7811,6 +7811,9 @@
   ],
   "why-we-expelled-12-000-mahamid-arabs-from-niger-republic-diffa-gov": [
    "2026-12-16T06:44:56.615291+00:00"
+  ],
+  "colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine": [
+   "2026-12-16T06:54:56.615474+00:00"
   ]
  },
  "days": {
@@ -7840,12 +7843,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1264
+  "2026-12-16": 1265
  },
- "last_ts": "2026-12-16T06:44:56.615291+00:00",
+ "last_ts": "2026-12-16T06:54:56.615474+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7bb0caafaf80526654c8be35e77d7679",
   "8b4eaa9b1b622362aca62d9ca1b130ac",
   "3858409000f16bc44ee2d4d6fbe2aaa4",
   "caa0e2e046f4a3dad755e79ee8ac94ba",
@@ -7904,6 +7906,7 @@
   "f3a4fa014131e1adb8589f682904d75f",
   "dab8e6b6b1d99592d3482cbcf4b77f96",
   "1352fc5f5199606b632103bfd8e875ef",
-  "f6fc111c38a5fee30e8fece23005b1e2"
+  "f6fc111c38a5fee30e8fece23005b1e2",
+  "f309c20d71d191c21cb212e07eac48ba"
  ]
 }
