@@ -7964,6 +7964,9 @@
   ],
   "ogun-customs-seizes-15-080-bags-of-foreign-rice-34-701-wraps-of-indian-hemps-58-": [
    "2026-12-16T15:14:56.624393+00:00"
+  ],
+  "nigerian-newspapers-review-inec-parties-csos-clash-over-scrutiny-of-voters-regis": [
+   "2026-12-16T15:24:56.624550+00:00"
   ]
  },
  "days": {
@@ -7993,12 +7996,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1315
+  "2026-12-16": 1316
  },
- "last_ts": "2026-12-16T15:14:56.624393+00:00",
+ "last_ts": "2026-12-16T15:24:56.624550+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0e4fd0f995499da054a320f92bcfc21b",
   "c41375fc6bc212981781853a9da0cefb",
   "5eb604feb6ede0c8b28932250f930044",
   "aaff77224a4f82496089b31663cc3de7",
@@ -8057,6 +8059,7 @@
   "31ac42ab430aed5051eb1ac14d05f547",
   "a4e905a04bbade34e2b5972d3c428901",
   "993e312a84e95eb678fed87cc9529ca3",
-  "a4379bad115d9748232e4cc40622569e"
+  "a4379bad115d9748232e4cc40622569e",
+  "e9e0abf8a04e8b5dc33a2e01370316b8"
  ]
 }
