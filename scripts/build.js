@@ -988,7 +988,7 @@ function adBlock(size = '728x90') {
 
     const dims = size.split('x').map(Number);
 
-    return `<div class="ad"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:inline-block;width:${dims[0]}px;height:${dims[1]}px" data-ad-client="${esc(SITE.adsense)}" data-ad-slot="${size.replace('x', '').padEnd(5, '0')}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>`;
+    return `<div class="ad"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:inline-block;width:${dims[0]}px;height:${dims[1]}px" data-ad-client="${esc(SITE.adsense)}" data-ad-slot="3709671836" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>`;
 
   }
 
