@@ -7739,6 +7739,9 @@
   ],
   "lassa-fever-ncdc-identifies-kidney-complications-as-major-challenge-in-patient-m": [
    "2026-12-16T02:34:56.611023+00:00"
+  ],
+  "tinubu-boosts-national-security-with-21-battalion-barracks-in-anyigba-kogi": [
+   "2026-12-16T02:44:56.611200+00:00"
   ]
  },
  "days": {
@@ -7768,12 +7771,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1239
+  "2026-12-16": 1240
  },
- "last_ts": "2026-12-16T02:34:56.611023+00:00",
+ "last_ts": "2026-12-16T02:44:56.611200+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a51509f11dcd8351e69487bc99a11e00",
   "ae80e73b47c9654ea79de2f469e4d8a6",
   "6902fbfaf3a17f1d5abe75f207ae4754",
   "ea18c9dd488bf36b3ca9dbcdc4dbc1d3",
@@ -7832,6 +7834,7 @@
   "218a44fdb5ca58455f43b3e4e2f90093",
   "5b029677fec7f8e4163f06cbba457b9e",
   "1f636ae770a13da1582bddcd13d7ec1b",
-  "abce869dc95fa00b301dfc91dcae074e"
+  "abce869dc95fa00b301dfc91dcae074e",
+  "e63b619210849cd004727cd308fd1b03"
  ]
 }
