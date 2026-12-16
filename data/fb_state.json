@@ -7955,6 +7955,9 @@
   ],
   "fg-reaffirms-commitment-to-reposition-steel-ministry-for-jobs-creation": [
    "2026-12-16T14:44:56.623893+00:00"
+  ],
+  "environmental-group-asks-tinubu-mbah-to-halt-enugu-coal-power-project": [
+   "2026-12-16T14:54:56.624102+00:00"
   ]
  },
  "days": {
@@ -7984,12 +7987,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1312
+  "2026-12-16": 1313
  },
- "last_ts": "2026-12-16T14:44:56.623893+00:00",
+ "last_ts": "2026-12-16T14:54:56.624102+00:00",
  "nogood": 0,
  "img_hashes": [
-  "db4f0341390a0bf5fb7fb49a200136fe",
   "59d2eb6b5c5bdb0a04aee3aeeac8d90f",
   "0e4fd0f995499da054a320f92bcfc21b",
   "c41375fc6bc212981781853a9da0cefb",
@@ -8048,6 +8050,7 @@
   "8d42c5f7d7bb25229dc32c1ca2db94eb",
   "b943b6ae933f52820895d1567b19df8c",
   "31ac42ab430aed5051eb1ac14d05f547",
-  "a4e905a04bbade34e2b5972d3c428901"
+  "a4e905a04bbade34e2b5972d3c428901",
+  "993e312a84e95eb678fed87cc9529ca3"
  ]
 }
