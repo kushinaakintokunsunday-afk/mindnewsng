@@ -7832,6 +7832,9 @@
   ],
   "how-icpc-tracked-n22-64trn-projects-recovered-n20bn-from-pension-fraud": [
    "2026-12-16T07:54:56.616737+00:00"
+  ],
+  "tech-firms-say-they-busted-recruitment-campaign-for-russia-s-war-in-ukraine": [
+   "2026-12-16T08:04:56.616903+00:00"
   ]
  },
  "days": {
@@ -7861,12 +7864,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1271
+  "2026-12-16": 1272
  },
- "last_ts": "2026-12-16T07:54:56.616737+00:00",
+ "last_ts": "2026-12-16T08:04:56.616903+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1bfd77fe8211b4c077e72dd60a55be5f",
   "3c481eb761c43b4d67c80efd5771e9d4",
   "15b6174b8c1b7f6395da8f8ca2229b22",
   "d74829eaea24fb9d407c3aa82ff727d2",
@@ -7925,6 +7927,7 @@
   "9d85ee27736413dd502a4ecfd673751f",
   "f2d2022d2be69e92594fce745f3ecc2a",
   "b34d04b228e41c13ec1aeec331c8a200",
-  "31c9b13c623cac8b865e9d3bb4536bb6"
+  "31c9b13c623cac8b865e9d3bb4536bb6",
+  "5ca1a555ec1c230fd83cc945dfcde915"
  ]
 }
