@@ -7814,6 +7814,9 @@
   ],
   "colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine": [
    "2026-12-16T06:54:56.615474+00:00"
+  ],
+  "hamzat-rhodes-vivour-two-dohertys-in-battle-for-lagos": [
+   "2026-12-16T07:04:56.615634+00:00"
   ]
  },
  "days": {
@@ -7843,12 +7846,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1265
+  "2026-12-16": 1266
  },
- "last_ts": "2026-12-16T06:54:56.615474+00:00",
+ "last_ts": "2026-12-16T07:04:56.615634+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8b4eaa9b1b622362aca62d9ca1b130ac",
   "3858409000f16bc44ee2d4d6fbe2aaa4",
   "caa0e2e046f4a3dad755e79ee8ac94ba",
   "1cc5bf952d140f69380c7f9208db4238",
@@ -7907,6 +7909,7 @@
   "dab8e6b6b1d99592d3482cbcf4b77f96",
   "1352fc5f5199606b632103bfd8e875ef",
   "f6fc111c38a5fee30e8fece23005b1e2",
-  "f309c20d71d191c21cb212e07eac48ba"
+  "f309c20d71d191c21cb212e07eac48ba",
+  "4ba37a41467150b6bfad8997bb2870e2"
  ]
 }
