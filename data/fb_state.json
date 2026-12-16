@@ -7793,6 +7793,9 @@
   ],
   "activist-petitions-efcc-icpc-seeks-probe-into-alleged-diversion-of-funds-meant-f": [
    "2026-12-16T05:44:56.614292+00:00"
+  ],
+  "election-funding-ndc-unveils-platform-for-campaign-donations": [
+   "2026-12-16T05:54:56.614459+00:00"
   ]
  },
  "days": {
@@ -7822,9 +7825,9 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1258
+  "2026-12-16": 1259
  },
- "last_ts": "2026-12-16T05:44:56.614292+00:00",
+ "last_ts": "2026-12-16T05:54:56.614459+00:00",
  "nogood": 0,
  "img_hashes": [
   "ed7c200bd317f6abfff2db7835277f09",
