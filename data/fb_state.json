@@ -7940,6 +7940,9 @@
   ],
   "equal-pay-super-falcons-deserve-same-funding-as-super-eagles-oparanozie": [
    "2026-12-16T13:54:56.622981+00:00"
+  ],
+  "oyo-varsity-gets-n2-45bn-tetfund-office-academic-buildings": [
+   "2026-12-16T14:04:56.623153+00:00"
   ]
  },
  "days": {
@@ -7969,12 +7972,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1307
+  "2026-12-16": 1308
  },
- "last_ts": "2026-12-16T13:54:56.622981+00:00",
+ "last_ts": "2026-12-16T14:04:56.623153+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5b029677fec7f8e4163f06cbba457b9e",
   "1f636ae770a13da1582bddcd13d7ec1b",
   "abce869dc95fa00b301dfc91dcae074e",
   "e63b619210849cd004727cd308fd1b03",
@@ -8033,6 +8035,7 @@
   "e7d73934fdeadf585a299fdd97547e73",
   "b5d9b1939a7d6a882c48f062ac825648",
   "9f978c76d8c4937eda2bf62477e8b338",
-  "a26b1401c27229f5c7e913ab64b2f2bb"
+  "a26b1401c27229f5c7e913ab64b2f2bb",
+  "62fd29f37097bd17b2557086368894ad"
  ]
 }
