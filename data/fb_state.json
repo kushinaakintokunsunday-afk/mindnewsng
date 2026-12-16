@@ -7754,6 +7754,9 @@
   ],
   "social-commentator-cautions-against-use-of-ai-to-tarnish-pastor-bolaji-s-image": [
    "2026-12-16T03:24:56.611841+00:00"
+  ],
+  "cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi": [
+   "2026-12-16T03:34:56.612008+00:00"
   ]
  },
  "days": {
@@ -7783,12 +7786,11 @@
   "2026-12-13": 942,
   "2026-12-14": 1079,
   "2026-12-15": 1223,
-  "2026-12-16": 1244
+  "2026-12-16": 1245
  },
- "last_ts": "2026-12-16T03:24:56.611841+00:00",
+ "last_ts": "2026-12-16T03:34:56.612008+00:00",
  "nogood": 0,
  "img_hashes": [
-  "45d8f812fc4496bef504021f8b5ae4c4",
   "9e4b77447bf00e0093d9dc7521a3b68b",
   "2b19c7428326df1ad6a297d4a72ce3f1",
   "7238ea450384d21d4b52da97906ad6d6",
@@ -7847,6 +7849,7 @@
   "98ca582865567c30a3a5d2b381ac735d",
   "db4f0341390a0bf5fb7fb49a200136fe",
   "59d2eb6b5c5bdb0a04aee3aeeac8d90f",
-  "0e4fd0f995499da054a320f92bcfc21b"
+  "0e4fd0f995499da054a320f92bcfc21b",
+  "c41375fc6bc212981781853a9da0cefb"
  ]
 }
