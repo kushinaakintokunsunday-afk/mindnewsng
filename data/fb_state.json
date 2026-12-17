@@ -8273,6 +8273,9 @@
   ],
   "awoniyi-makes-u-turn-on-kwara-football-project-apologises-to-ilorin-emir": [
    "2026-12-17T08:24:56.641957+00:00"
+  ],
+  "nigeria-hit-by-nationwide-blackout-after-power-grid-collapse": [
+   "2026-12-17T08:34:56.642119+00:00"
   ]
  },
  "days": {
@@ -8303,12 +8306,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1418
+  "2026-12-17": 1419
  },
- "last_ts": "2026-12-17T08:24:56.641957+00:00",
+ "last_ts": "2026-12-17T08:34:56.642119+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0e4fd0f995499da054a320f92bcfc21b",
   "f1e16b7b0a31913c409758a2305d2bac",
   "75a9ae975cd846b5150cf84bcabd15c4",
   "349eb2ca91371e4bd78b1c00a1dcbd2b",
@@ -8367,6 +8369,7 @@
   "8522c45e1808d6f95b64c2279c54c22e",
   "3d3dfe61519cdde7e8f3666446cebfa9",
   "e1b63508bcaf7103d4597f2158531610",
-  "2ad6679c7287082e910e39322dfb1b97"
+  "2ad6679c7287082e910e39322dfb1b97",
+  "b4337b160faf1f6deeb666b1014dab49"
  ]
 }
