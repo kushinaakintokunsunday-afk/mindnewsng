@@ -8414,6 +8414,9 @@
   ],
   "court-vacates-order-restraining-inec-from-recognising-gwarzo-as-kano-ndc-governo": [
    "2026-12-17T16:24:56.650203+00:00"
+  ],
+  "tinubu-needs-second-term-to-complete-reforms-oluwo": [
+   "2026-12-17T16:34:56.650400+00:00"
   ]
  },
  "days": {
@@ -8444,12 +8447,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1466
+  "2026-12-17": 1467
  },
- "last_ts": "2026-12-17T16:24:56.650203+00:00",
+ "last_ts": "2026-12-17T16:34:56.650400+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c9be7715a811c83df1606490a2fc7ee4",
   "caab10bb746c54441a8f23b8bff81db1",
   "981294198f7a72932ea8fa3958d767f3",
   "5ed39cac5b46e90f0f029ae0fa55a12c",
@@ -8508,6 +8510,7 @@
   "b27b8f9ba165f38dd9663e9dd0940857",
   "f27af52f657661dc7d772f460ce7ec56",
   "d67d19a12dbfd8a8a510caa363125e2b",
-  "eca4e19770c95053ec4f84b806aa6fe6"
+  "eca4e19770c95053ec4f84b806aa6fe6",
+  "a19faf873c5bb7362a8f1c235dbd75dc"
  ]
 }
