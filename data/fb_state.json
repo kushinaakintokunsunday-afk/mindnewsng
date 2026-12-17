@@ -8378,6 +8378,9 @@
   ],
   "kebbi-gov-presents-n813-75bn-2027-budget-earmarks-73-for-capital-projects": [
    "2026-12-17T14:14:56.647904+00:00"
+  ],
+  "meet-three-african-youths-hired-by-chinese-firms-to-play-video-games": [
+   "2026-12-17T14:24:56.648076+00:00"
   ]
  },
  "days": {
@@ -8408,12 +8411,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1453
+  "2026-12-17": 1454
  },
- "last_ts": "2026-12-17T14:14:56.647904+00:00",
+ "last_ts": "2026-12-17T14:24:56.648076+00:00",
  "nogood": 0,
  "img_hashes": [
-  "47ddc5297d901fbfc61ceaf387207cbb",
   "74272ed877926a15eeb6bb37dbb8de3f",
   "7f933274dda82f986f08881bd9325842",
   "51fd9bef3d870042814960596faedffb",
@@ -8472,6 +8474,7 @@
   "100edc685a912650fa082d8162388349",
   "1309ce031672cb09f65677f6b94285ec",
   "a128bbe73de4abbc68b8e44b05a13c93",
-  "18cf70fd15e067ecbad49732d2ef51ef"
+  "18cf70fd15e067ecbad49732d2ef51ef",
+  "a5ac8be3c009f470e9ec44585045406a"
  ]
 }
