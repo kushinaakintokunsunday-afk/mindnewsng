@@ -8420,6 +8420,9 @@
   ],
   "breaking-nigeria-s-national-grid-suffers-second-collapse-in-two-days": [
    "2026-12-17T16:44:56.650582+00:00"
+  ],
+  "bad-weather-forces-postponement-of-tinubu-campaign-rally-in-taraba": [
+   "2026-12-17T16:54:56.650741+00:00"
   ]
  },
  "days": {
@@ -8450,12 +8453,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1468
+  "2026-12-17": 1469
  },
- "last_ts": "2026-12-17T16:44:56.650582+00:00",
+ "last_ts": "2026-12-17T16:54:56.650741+00:00",
  "nogood": 0,
  "img_hashes": [
-  "caab10bb746c54441a8f23b8bff81db1",
   "981294198f7a72932ea8fa3958d767f3",
   "5ed39cac5b46e90f0f029ae0fa55a12c",
   "34a2afebf0bd36f6fc3f7019612e9bfe",
@@ -8514,6 +8516,7 @@
   "f27af52f657661dc7d772f460ce7ec56",
   "d67d19a12dbfd8a8a510caa363125e2b",
   "eca4e19770c95053ec4f84b806aa6fe6",
-  "a19faf873c5bb7362a8f1c235dbd75dc"
+  "a19faf873c5bb7362a8f1c235dbd75dc",
+  "acdcd1e8b6e37a057cd6d9caf84a88d8"
  ]
 }
