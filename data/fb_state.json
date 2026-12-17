@@ -8390,6 +8390,9 @@
   ],
   "trump-vetoes-bill-demanding-full-release-of-epstein-files": [
    "2026-12-17T14:54:56.648676+00:00"
+  ],
+  "un-warns-niger-over-mass-expulsion-of-mahamid-arabs": [
+   "2026-12-17T15:14:56.649049+00:00"
   ]
  },
  "days": {
@@ -8420,12 +8423,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1458
+  "2026-12-17": 1459
  },
- "last_ts": "2026-12-17T15:04:56.648865+00:00",
+ "last_ts": "2026-12-17T15:14:56.649049+00:00",
  "nogood": 0,
  "img_hashes": [
-  "51fd9bef3d870042814960596faedffb",
   "92b89c39ace7e5141bffbea90cfbc443",
   "ce186dc443c3f666720b54f0a655e3eb",
   "d41b91860768c41e476aaaf2b224e95e",
@@ -8484,6 +8486,7 @@
   "18cf70fd15e067ecbad49732d2ef51ef",
   "a5ac8be3c009f470e9ec44585045406a",
   "2a9b922346764cb449032812e6c23d11",
-  "818ab3ee7e416e1d49df30505cbb7bb2"
+  "818ab3ee7e416e1d49df30505cbb7bb2",
+  "e404eeca45502ba60ea9ac62876be602"
  ]
 }
