@@ -8234,6 +8234,9 @@
   ],
   "investigation-the-fake-professor-leading-a-law-faculty-in-nigerian-university": [
    "2026-12-17T06:14:56.639788+00:00"
+  ],
+  "psg-beat-sundowns-to-retain-intercontinental-cup-title": [
+   "2026-12-17T06:24:56.639980+00:00"
   ]
  },
  "days": {
@@ -8264,12 +8267,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1405
+  "2026-12-17": 1406
  },
- "last_ts": "2026-12-17T06:14:56.639788+00:00",
+ "last_ts": "2026-12-17T06:24:56.639980+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dbc4055d9146cc6642b02dc74c0e691a",
   "2c517dffa79cf3ce31d2325047460b67",
   "7409924e30eb91a9c2773c1c249a1dbe",
   "f70b706868ce5d03d625fa396c532c7b",
@@ -8328,6 +8330,7 @@
   "4721d678361001096703d9b4269498d7",
   "31acc08f1d3a405ded9db6f96e01bcf5",
   "f6c2bd995ea8b4c284aba35e0db22fbc",
-  "4ced5a99c2dbcc77c4a5dda050b28eef"
+  "4ced5a99c2dbcc77c4a5dda050b28eef",
+  "eb276e1c0cc9fa7286a549c1983129e0"
  ]
 }
