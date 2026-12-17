@@ -8306,6 +8306,9 @@
   ],
   "nigeria-punishes-workers-for-demanding-better-lives-drives-best-brains-abroad-od": [
    "2026-12-17T10:14:56.643749+00:00"
+  ],
+  "tunisia-is-in-revolt-again-but-this-time-it-is-different": [
+   "2026-12-17T10:24:56.643903+00:00"
   ]
  },
  "days": {
@@ -8336,12 +8339,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1429
+  "2026-12-17": 1430
  },
- "last_ts": "2026-12-17T10:14:56.643749+00:00",
+ "last_ts": "2026-12-17T10:24:56.643903+00:00",
  "nogood": 0,
  "img_hashes": [
-  "293354e1a81218fc56c2bfe7b20e7af2",
   "788ac9334fc912fd70f26f3f45c606c0",
   "5962136cc395799bfa1bc139e62867b7",
   "254a67e531e04f32d4cac5078d60975b",
@@ -8400,6 +8402,7 @@
   "57018079f2dbeb1ca387e74d179a1f67",
   "a1d044d66c1716063ebf6dbbe71c1d79",
   "a90627859f0638a0e593db3613ca0335",
-  "e40a190e4d8b13760702a4e87e3bc103"
+  "e40a190e4d8b13760702a4e87e3bc103",
+  "842da66d5fa66180b5cbcd8746ebd732"
  ]
 }
