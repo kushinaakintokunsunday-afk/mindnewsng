@@ -8543,6 +8543,9 @@
   ],
   "everton-crush-arsenal-giant-killers-fleetwood-to-reach-league-cup-semi-finals": [
    "2026-12-17T23:34:56.657599+00:00"
+  ],
+  "federal-polytechnics-now-empowered-to-award-b-tech-degrees-alausa": [
+   "2026-12-17T23:44:56.657772+00:00"
   ]
  },
  "days": {
@@ -8573,12 +8576,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1509
+  "2026-12-17": 1510
  },
- "last_ts": "2026-12-17T23:34:56.657599+00:00",
+ "last_ts": "2026-12-17T23:44:56.657772+00:00",
  "nogood": 0,
  "img_hashes": [
-  "06a70aa565cce15086d3249405114cd6",
   "24b094fe376f9b34ae4bb05df01c770b",
   "979c3ffce1860b898b91c0e362403ddb",
   "8522c45e1808d6f95b64c2279c54c22e",
@@ -8637,6 +8639,7 @@
   "8f4366df094d8d3a6aea72c7bee52f25",
   "bf0e578035393fa1719f013a6400f76d",
   "723aa5375be030a07d50ff4fcc8e1172",
-  "b6f42cd4869df84d1b26b7396fa28ae8"
+  "b6f42cd4869df84d1b26b7396fa28ae8",
+  "4038e9d7551ea8f92b19f78e1c930702"
  ]
 }
