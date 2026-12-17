@@ -8162,6 +8162,9 @@
   ],
   "israeli-attack-on-un-troops-raises-questions-over-syria-mission": [
    "2026-12-17T02:14:56.635714+00:00"
+  ],
+  "us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test": [
+   "2026-12-17T02:24:56.635864+00:00"
   ]
  },
  "days": {
@@ -8192,12 +8195,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1381
+  "2026-12-17": 1382
  },
- "last_ts": "2026-12-17T02:14:56.635714+00:00",
+ "last_ts": "2026-12-17T02:24:56.635864+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b943b6ae933f52820895d1567b19df8c",
   "31ac42ab430aed5051eb1ac14d05f547",
   "a4e905a04bbade34e2b5972d3c428901",
   "993e312a84e95eb678fed87cc9529ca3",
@@ -8256,6 +8258,7 @@
   "51fd9bef3d870042814960596faedffb",
   "92b89c39ace7e5141bffbea90cfbc443",
   "ce186dc443c3f666720b54f0a655e3eb",
-  "d41b91860768c41e476aaaf2b224e95e"
+  "d41b91860768c41e476aaaf2b224e95e",
+  "cfc7ce438a755649810aa3b3ef1d2631"
  ]
 }
