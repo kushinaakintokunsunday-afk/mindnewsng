@@ -8477,6 +8477,9 @@
   ],
   "1-6bn-oil-fraud-efcc-arrests-fleeing-businessman-to-serve-jail-term": [
    "2026-12-17T19:54:56.653806+00:00"
+  ],
+  "2027-elections-upload-my-name-in-your-portal-sdp-factional-presidential-candidat": [
+   "2026-12-17T20:04:56.654048+00:00"
   ]
  },
  "days": {
@@ -8507,12 +8510,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1487
+  "2026-12-17": 1488
  },
- "last_ts": "2026-12-17T19:54:56.653806+00:00",
+ "last_ts": "2026-12-17T20:04:56.654048+00:00",
  "nogood": 0,
  "img_hashes": [
-  "98c4a531ac19da253d2cb4d3925b4a76",
   "90c9fda7bb1b75f9a180f39570fbe28f",
   "2a6fadc78f15366632037fe6350fb2fb",
   "0d53ba7ff50778cb2ab8f00833a39304",
@@ -8571,6 +8573,7 @@
   "9a29c750eb8c8b9a694bb1125094c493",
   "4bef9a789b58f102ace3cb574ab77224",
   "703f8faa474ef3895ab3e1cb3678725b",
-  "9a5c32f08c73cf7f365d46f7a7e5cfa8"
+  "9a5c32f08c73cf7f365d46f7a7e5cfa8",
+  "b3ad5a638df0bbfb0f211d6c0c5ae405"
  ]
 }
