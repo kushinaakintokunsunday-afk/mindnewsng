@@ -8255,6 +8255,9 @@
   ],
   "far-right-tommy-robinson-avoids-jail-for-harassing-journalists": [
    "2026-12-17T07:24:56.640991+00:00"
+  ],
+  "fg-ranking-to-show-top-performing-varsities-promote-competition-alausa": [
+   "2026-12-17T07:34:56.641147+00:00"
   ]
  },
  "days": {
@@ -8285,12 +8288,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1412
+  "2026-12-17": 1413
  },
- "last_ts": "2026-12-17T07:24:56.640991+00:00",
+ "last_ts": "2026-12-17T07:34:56.641147+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dcf79b7dad5c498805238268bd2a9e1d",
   "3103a089e23904adef13102dcc8c4897",
   "be10b4c27e819fdb0ab7fcb730ac1cbd",
   "ed6fe88a8fdf531f3a2b2f3905e1f75a",
@@ -8349,6 +8351,7 @@
   "c398e28b9aa6fc6518988f2ef9aa2735",
   "e21ddffb916f0d8985f369183c25ed3b",
   "06a70aa565cce15086d3249405114cd6",
-  "24b094fe376f9b34ae4bb05df01c770b"
+  "24b094fe376f9b34ae4bb05df01c770b",
+  "979c3ffce1860b898b91c0e362403ddb"
  ]
 }
