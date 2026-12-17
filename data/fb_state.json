@@ -8426,6 +8426,9 @@
   ],
   "adc-faults-ribadu-s-70-security-claim-cites-killings-kidnappings": [
    "2026-12-17T17:04:56.650907+00:00"
+  ],
+  "police-arrest-suspected-arms-courier-in-kwara-seize-three-ak-47-rifles": [
+   "2026-12-17T17:14:56.651072+00:00"
   ]
  },
  "days": {
@@ -8456,12 +8459,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1470
+  "2026-12-17": 1471
  },
- "last_ts": "2026-12-17T17:04:56.650907+00:00",
+ "last_ts": "2026-12-17T17:14:56.651072+00:00",
  "nogood": 0,
  "img_hashes": [
-  "981294198f7a72932ea8fa3958d767f3",
   "5ed39cac5b46e90f0f029ae0fa55a12c",
   "34a2afebf0bd36f6fc3f7019612e9bfe",
   "61462192f8fb55e454e6a677443079f1",
@@ -8520,6 +8522,7 @@
   "d67d19a12dbfd8a8a510caa363125e2b",
   "eca4e19770c95053ec4f84b806aa6fe6",
   "a19faf873c5bb7362a8f1c235dbd75dc",
-  "acdcd1e8b6e37a057cd6d9caf84a88d8"
+  "acdcd1e8b6e37a057cd6d9caf84a88d8",
+  "956e39c652deb719f25174a37772dc7d"
  ]
 }
