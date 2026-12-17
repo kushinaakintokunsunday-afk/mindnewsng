@@ -8153,6 +8153,9 @@
   ],
   "montessori-school-seeks-investment-in-child-development": [
    "2026-12-17T01:44:56.635212+00:00"
+  ],
+  "2027-polls-international-police-chaplains-civil-society-council-partner-on-natio": [
+   "2026-12-17T01:54:56.635383+00:00"
   ]
  },
  "days": {
@@ -8183,12 +8186,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1378
+  "2026-12-17": 1379
  },
- "last_ts": "2026-12-17T01:44:56.635212+00:00",
+ "last_ts": "2026-12-17T01:54:56.635383+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a26b1401c27229f5c7e913ab64b2f2bb",
   "62fd29f37097bd17b2557086368894ad",
   "8d42c5f7d7bb25229dc32c1ca2db94eb",
   "b943b6ae933f52820895d1567b19df8c",
@@ -8247,6 +8249,7 @@
   "47ddc5297d901fbfc61ceaf387207cbb",
   "74272ed877926a15eeb6bb37dbb8de3f",
   "7f933274dda82f986f08881bd9325842",
-  "51fd9bef3d870042814960596faedffb"
+  "51fd9bef3d870042814960596faedffb",
+  "92b89c39ace7e5141bffbea90cfbc443"
  ]
 }
