@@ -8252,6 +8252,9 @@
   ],
   "france-s-top-court-rejects-marine-le-pen-s-graft-case-challenge": [
    "2026-12-17T07:14:56.640830+00:00"
+  ],
+  "far-right-tommy-robinson-avoids-jail-for-harassing-journalists": [
+   "2026-12-17T07:24:56.640991+00:00"
   ]
  },
  "days": {
@@ -8282,12 +8285,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1411
+  "2026-12-17": 1412
  },
- "last_ts": "2026-12-17T07:14:56.640830+00:00",
+ "last_ts": "2026-12-17T07:24:56.640991+00:00",
  "nogood": 0,
  "img_hashes": [
-  "45fe5415b7a2f38968709bfda79d9abf",
   "dcf79b7dad5c498805238268bd2a9e1d",
   "3103a089e23904adef13102dcc8c4897",
   "be10b4c27e819fdb0ab7fcb730ac1cbd",
@@ -8346,6 +8348,7 @@
   "a4e2d72d4de73f910d37a28e22be765b",
   "c398e28b9aa6fc6518988f2ef9aa2735",
   "e21ddffb916f0d8985f369183c25ed3b",
-  "06a70aa565cce15086d3249405114cd6"
+  "06a70aa565cce15086d3249405114cd6",
+  "24b094fe376f9b34ae4bb05df01c770b"
  ]
 }
