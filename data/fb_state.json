@@ -8348,6 +8348,9 @@
   ],
   "2027-elections-alieru-rates-adc-low-confident-in-apc-s-victory": [
    "2026-12-17T12:34:56.646107+00:00"
+  ],
+  "2027-elections-ododo-declares-yahaya-bello-best-for-kogi-central-senatorial-seat": [
+   "2026-12-17T12:44:56.646308+00:00"
   ]
  },
  "days": {
@@ -8378,12 +8381,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1443
+  "2026-12-17": 1444
  },
- "last_ts": "2026-12-17T12:34:56.646107+00:00",
+ "last_ts": "2026-12-17T12:44:56.646308+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6a9b5bb901f20119ce3c4879e6e3b6a3",
   "1b56fd8dd1141058f99f18b6ec26817d",
   "072496806081283f085c97206b2c605d",
   "7d9e489673e3454369803570e6eadaea",
@@ -8442,6 +8444,7 @@
   "46647aa03fb512664d61c6e36db31ff5",
   "82d5730f211118ab2db74b00cdad5116",
   "b04b11b8a4e413e313de78296a7b8de9",
-  "d445aef7ebe423b4c9ceb09ca9bbf5a8"
+  "d445aef7ebe423b4c9ceb09ca9bbf5a8",
+  "30b58d0eb9f0d869b2bbcf2a2ba8bcb2"
  ]
 }
