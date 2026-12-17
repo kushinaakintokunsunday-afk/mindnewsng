@@ -8186,6 +8186,9 @@
   ],
   "immigration-probes-firms-over-alleged-migrant-smuggling": [
    "2026-12-17T03:34:56.637042+00:00"
+  ],
+  "nigeria-needs-courageous-leaders-to-make-tough-decisions-tinubu": [
+   "2026-12-17T03:44:56.637227+00:00"
   ]
  },
  "days": {
@@ -8216,12 +8219,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1389
+  "2026-12-17": 1390
  },
- "last_ts": "2026-12-17T03:34:56.637042+00:00",
+ "last_ts": "2026-12-17T03:44:56.637227+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d7db49a6055a79f16c7828aea66be838",
   "543340a6215e36ae069ac9b42d3b6fbd",
   "2327594d1d00ae82913b0e2fd625ca1b",
   "33619080b3bd11260c2917b75f984e0b",
@@ -8280,6 +8282,7 @@
   "5ed39cac5b46e90f0f029ae0fa55a12c",
   "34a2afebf0bd36f6fc3f7019612e9bfe",
   "61462192f8fb55e454e6a677443079f1",
-  "83c223d217b5f7cb9f1de0a2702dd570"
+  "83c223d217b5f7cb9f1de0a2702dd570",
+  "cffaf640dd576af19073c4d0a235be1a"
  ]
 }
