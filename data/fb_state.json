@@ -8516,6 +8516,9 @@
   ],
   "vanguard-award-eze-kalu-kalu-ogbu-iv-royal-mission-anchored-on-peace-and-develop": [
    "2026-12-17T22:04:56.656097+00:00"
+  ],
+  "nnpc-firm-partner-to-unveil-6mmscf-cng-station-in-abuja": [
+   "2026-12-17T22:14:56.656287+00:00"
   ]
  },
  "days": {
@@ -8546,12 +8549,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1500
+  "2026-12-17": 1501
  },
- "last_ts": "2026-12-17T22:04:56.656097+00:00",
+ "last_ts": "2026-12-17T22:14:56.656287+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f6c2bd995ea8b4c284aba35e0db22fbc",
   "4ced5a99c2dbcc77c4a5dda050b28eef",
   "eb276e1c0cc9fa7286a549c1983129e0",
   "a4e2d72d4de73f910d37a28e22be765b",
@@ -8610,6 +8612,7 @@
   "e5cb598b78ebf97a69fe5f99f0baaee4",
   "00e2a6841053e5e1a2040628ef9db6db",
   "1e47a2f8a49a6b8f22d46d14f9c45798",
-  "26355ac5bb1794a966ecd38a03c6c5a0"
+  "26355ac5bb1794a966ecd38a03c6c5a0",
+  "96fcdebb433b6b97f858a75e44cee266"
  ]
 }
