@@ -8405,6 +8405,9 @@
   ],
   "senate-votes-to-remove-philippine-vp-from-office": [
    "2026-12-17T15:54:56.649702+00:00"
+  ],
+  "live-congress-to-vote-as-trump-vows-repeated-vetoes-against-epstein-bills": [
+   "2026-12-17T16:04:56.649873+00:00"
   ]
  },
  "days": {
@@ -8435,12 +8438,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1463
+  "2026-12-17": 1464
  },
- "last_ts": "2026-12-17T15:54:56.649702+00:00",
+ "last_ts": "2026-12-17T16:04:56.649873+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cfc7ce438a755649810aa3b3ef1d2631",
   "c9be7715a811c83df1606490a2fc7ee4",
   "caab10bb746c54441a8f23b8bff81db1",
   "981294198f7a72932ea8fa3958d767f3",
@@ -8499,6 +8501,7 @@
   "e404eeca45502ba60ea9ac62876be602",
   "b27b8f9ba165f38dd9663e9dd0940857",
   "f27af52f657661dc7d772f460ce7ec56",
-  "d67d19a12dbfd8a8a510caa363125e2b"
+  "d67d19a12dbfd8a8a510caa363125e2b",
+  "eca4e19770c95053ec4f84b806aa6fe6"
  ]
 }
