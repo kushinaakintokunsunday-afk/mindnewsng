@@ -8471,6 +8471,9 @@
   ],
   "uk-says-residents-must-get-approval-before-adopting-children-from-nigeria": [
    "2026-12-17T19:34:56.653475+00:00"
+  ],
+  "joao-pedro-in-line-for-chelsea-return-after-injury-lay-off": [
+   "2026-12-17T19:44:56.653623+00:00"
   ]
  },
  "days": {
@@ -8501,12 +8504,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1485
+  "2026-12-17": 1486
  },
- "last_ts": "2026-12-17T19:34:56.653475+00:00",
+ "last_ts": "2026-12-17T19:44:56.653623+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b631f69e26fae74920443641a1275481",
   "2e8513ab750e959fb191199b5f390c32",
   "98c4a531ac19da253d2cb4d3925b4a76",
   "90c9fda7bb1b75f9a180f39570fbe28f",
@@ -8565,6 +8567,7 @@
   "58cf8ab01952d6a0ef76caa60d8ed5c8",
   "ff385027e1379106de7b04bcbc18b26c",
   "9a29c750eb8c8b9a694bb1125094c493",
-  "4bef9a789b58f102ace3cb574ab77224"
+  "4bef9a789b58f102ace3cb574ab77224",
+  "703f8faa474ef3895ab3e1cb3678725b"
  ]
 }
