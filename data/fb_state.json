@@ -8459,6 +8459,9 @@
   ],
   "disease-outbreaks-code-identifies-funding-delays-staff-shortages-in-6-states": [
    "2026-12-17T18:54:56.652739+00:00"
+  ],
+  "eu-announces-record-2bn-fine-against-tiktok-for-addictive-design": [
+   "2026-12-17T19:04:56.652929+00:00"
   ]
  },
  "days": {
@@ -8489,12 +8492,11 @@
   "2026-12-14": 1079,
   "2026-12-15": 1223,
   "2026-12-16": 1367,
-  "2026-12-17": 1481
+  "2026-12-17": 1482
  },
- "last_ts": "2026-12-17T18:54:56.652739+00:00",
+ "last_ts": "2026-12-17T19:04:56.652929+00:00",
  "nogood": 0,
  "img_hashes": [
-  "83c223d217b5f7cb9f1de0a2702dd570",
   "cffaf640dd576af19073c4d0a235be1a",
   "b631f69e26fae74920443641a1275481",
   "2e8513ab750e959fb191199b5f390c32",
@@ -8553,6 +8555,7 @@
   "956e39c652deb719f25174a37772dc7d",
   "1f47662facb18fb86cbc3d4fffb92b45",
   "58cf8ab01952d6a0ef76caa60d8ed5c8",
-  "ff385027e1379106de7b04bcbc18b26c"
+  "ff385027e1379106de7b04bcbc18b26c",
+  "9a29c750eb8c8b9a694bb1125094c493"
  ]
 }
