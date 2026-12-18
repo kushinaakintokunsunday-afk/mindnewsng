@@ -8555,6 +8555,9 @@
   ],
   "newsweek-sues-openai-alleging-copyright-violations-in-training-its-models": [
    "2026-12-18T00:14:56.658337+00:00"
+  ],
+  "soldiers-arrest-nine-suspects-recover-motorcycles-in-katsina-kebbi": [
+   "2026-12-18T00:24:56.658522+00:00"
   ]
  },
  "days": {
@@ -8586,12 +8589,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1513
+  "2026-12-18": 1514
  },
- "last_ts": "2026-12-18T00:14:56.658337+00:00",
+ "last_ts": "2026-12-18T00:24:56.658522+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8522c45e1808d6f95b64c2279c54c22e",
   "3d3dfe61519cdde7e8f3666446cebfa9",
   "e1b63508bcaf7103d4597f2158531610",
   "2ad6679c7287082e910e39322dfb1b97",
@@ -8650,6 +8652,7 @@
   "b6f42cd4869df84d1b26b7396fa28ae8",
   "4038e9d7551ea8f92b19f78e1c930702",
   "2e73356fa0bd477dbecea6d12eb8b8d7",
-  "e16df03c0963030c20b9c0d9650c96aa"
+  "e16df03c0963030c20b9c0d9650c96aa",
+  "723fd200fa4da64b0df3b8c9fb4ca981"
  ]
 }
