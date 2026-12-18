@@ -8624,6 +8624,9 @@
   ],
   "harmattan-fire-service-warns-gombe-residents-against-fireworks": [
    "2026-12-18T04:04:56.662076+00:00"
+  ],
+  "apc-postpones-taraba-presidential-rally-over-bad-weather": [
+   "2026-12-18T04:14:56.662251+00:00"
   ]
  },
  "days": {
@@ -8655,12 +8658,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1536
+  "2026-12-18": 1537
  },
- "last_ts": "2026-12-18T04:04:56.662076+00:00",
+ "last_ts": "2026-12-18T04:14:56.662251+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a128bbe73de4abbc68b8e44b05a13c93",
   "18cf70fd15e067ecbad49732d2ef51ef",
   "a5ac8be3c009f470e9ec44585045406a",
   "2a9b922346764cb449032812e6c23d11",
@@ -8719,6 +8721,7 @@
   "b06856c9049ab3ac96aa2c588aef0bfe",
   "7e10e8ef90b6237a7dd792471e848f99",
   "63add2db4d2574879df367b70e357f26",
-  "76c24efd78dc462f62befb056f2d6b39"
+  "76c24efd78dc462f62befb056f2d6b39",
+  "2adb0ae25e017fd4384d00e8d6c35da8"
  ]
 }
