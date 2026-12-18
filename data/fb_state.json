@@ -8588,6 +8588,9 @@
   ],
   "new-climate-fund-approves-first-tranche-of-84m-for-five-countries": [
    "2026-12-18T02:04:56.660117+00:00"
+  ],
+  "canada-suggests-iran-link-to-toronto-shootings-offers-few-details": [
+   "2026-12-18T02:14:56.660282+00:00"
   ]
  },
  "days": {
@@ -8619,12 +8622,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1524
+  "2026-12-18": 1525
  },
- "last_ts": "2026-12-18T02:04:56.660117+00:00",
+ "last_ts": "2026-12-18T02:14:56.660282+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae02eb77cb5d5bdecbc216319ba5f2ce",
   "a7469d8ac646c3ed142f7501fe0a7433",
   "46647aa03fb512664d61c6e36db31ff5",
   "82d5730f211118ab2db74b00cdad5116",
@@ -8683,6 +8685,7 @@
   "0f184ba92c2c5add9cc343389fc4c28c",
   "04cbd28455d7c715fea85faa0967f36f",
   "994bc1a91efe4af1e329f6db4b330673",
-  "f87d9aefdce6051b42fac1531771a99c"
+  "f87d9aefdce6051b42fac1531771a99c",
+  "8ec6ec5e57cb2862c9b092a3edf9443f"
  ]
 }
