@@ -8600,6 +8600,9 @@
   ],
   "information-minister-urges-media-to-embrace-digital-transformation": [
    "2026-12-18T02:44:56.660719+00:00"
+  ],
+  "budget-fg-banks-on-higher-oil-prices-for-extra-n2-2tn": [
+   "2026-12-18T02:54:56.660894+00:00"
   ]
  },
  "days": {
@@ -8631,12 +8634,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1528
+  "2026-12-18": 1529
  },
- "last_ts": "2026-12-18T02:44:56.660719+00:00",
+ "last_ts": "2026-12-18T02:54:56.660894+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b04b11b8a4e413e313de78296a7b8de9",
   "d445aef7ebe423b4c9ceb09ca9bbf5a8",
   "30b58d0eb9f0d869b2bbcf2a2ba8bcb2",
   "cd1405948461535193f2482d632dc4c8",
@@ -8695,6 +8697,7 @@
   "8ec6ec5e57cb2862c9b092a3edf9443f",
   "7a1eb0cbd1a6350387225a2dfda6393c",
   "df09c2069ed081f0c78d2d0411333cb4",
-  "1188b030104fbfaaa6d2aaec4ffb88aa"
+  "1188b030104fbfaaa6d2aaec4ffb88aa",
+  "e35f3977f715efcef7d68f952a306445"
  ]
 }
