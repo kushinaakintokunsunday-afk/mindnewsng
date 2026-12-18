@@ -8780,6 +8780,9 @@
   ],
   "indonesian-embassy-targets-youth-development-through-traditional-martial-art": [
    "2026-12-18T12:44:56.671254+00:00"
+  ],
+  "man-bags-life-jail-for-hiding-friend-s-dismembered-body-inside-freezer": [
+   "2026-12-18T12:54:56.671429+00:00"
   ]
  },
  "days": {
@@ -8811,12 +8814,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1588
+  "2026-12-18": 1589
  },
- "last_ts": "2026-12-18T12:44:56.671254+00:00",
+ "last_ts": "2026-12-18T12:54:56.671429+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0f184ba92c2c5add9cc343389fc4c28c",
   "04cbd28455d7c715fea85faa0967f36f",
   "994bc1a91efe4af1e329f6db4b330673",
   "f87d9aefdce6051b42fac1531771a99c",
@@ -8875,6 +8877,7 @@
   "3d260e917c674771cb9cdc7ca9a8f5e2",
   "6da3a900d80cd8714e18b1c557deecfb",
   "7090df381122afa18684d529254d924a",
-  "d3adc4788e775070876570e40a5f09cb"
+  "d3adc4788e775070876570e40a5f09cb",
+  "256e566ad10a6c3e1dc98d730575441f"
  ]
 }
