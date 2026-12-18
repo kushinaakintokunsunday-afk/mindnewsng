@@ -8654,6 +8654,9 @@
   ],
   "2027-hajj-nahcon-urges-early-preparation-for-new-saudi-rules": [
    "2026-12-18T05:44:56.663764+00:00"
+  ],
+  "panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds": [
+   "2026-12-18T05:54:56.663925+00:00"
   ]
  },
  "days": {
@@ -8685,12 +8688,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1546
+  "2026-12-18": 1547
  },
- "last_ts": "2026-12-18T05:44:56.663764+00:00",
+ "last_ts": "2026-12-18T05:54:56.663925+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a19faf873c5bb7362a8f1c235dbd75dc",
   "acdcd1e8b6e37a057cd6d9caf84a88d8",
   "956e39c652deb719f25174a37772dc7d",
   "1f47662facb18fb86cbc3d4fffb92b45",
@@ -8749,6 +8751,7 @@
   "271235d9553bde949ace62ea68e30559",
   "4f1f7c0aebf5b2d57e3e70600785ace8",
   "774d3a569dcd2d99818ab7c53577667c",
-  "aa3496f5ddd4f3cec304a7e91d8e02d3"
+  "aa3496f5ddd4f3cec304a7e91d8e02d3",
+  "917c4b2799efbf23f122790567b691ff"
  ]
 }
