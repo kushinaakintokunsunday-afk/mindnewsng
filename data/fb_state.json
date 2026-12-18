@@ -8861,6 +8861,9 @@
   ],
   "israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far": [
    "2026-12-18T17:24:56.676085+00:00"
+  ],
+  "man-city-open-to-january-signings-despite-uncertain-future": [
+   "2026-12-18T17:34:56.676254+00:00"
   ]
  },
  "days": {
@@ -8892,12 +8895,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1616
+  "2026-12-18": 1617
  },
- "last_ts": "2026-12-18T17:24:56.676085+00:00",
+ "last_ts": "2026-12-18T17:34:56.676254+00:00",
  "nogood": 0,
  "img_hashes": [
-  "efcc7fd52265c391406db30e312a8166",
   "aed7dfd21309fbb78188fe63e3ac255f",
   "30894504cbd737f0981bdf6a117e3080",
   "271235d9553bde949ace62ea68e30559",
@@ -8956,6 +8958,7 @@
   "c6115774edb4cc88f32da1301049dd36",
   "d7a361d32b6dd723d750d4a0ead5a501",
   "93b8933fb8b7ccf766c9797cee468519",
-  "f04549714aea292f33a523d2bc8281e8"
+  "f04549714aea292f33a523d2bc8281e8",
+  "fd8ff9527cab438dbeb9bf3178f36389"
  ]
 }
