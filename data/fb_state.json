@@ -8915,6 +8915,9 @@
   ],
   "us-government-to-extend-trump-tariff-refunds-to-small-importers": [
    "2026-12-18T23:21:29.882619+00:00"
+  ],
+  "china-launches-new-remote-sensing-satellite": [
+   "2026-12-18T23:31:29.882786+00:00"
   ]
  },
  "days": {
@@ -8946,12 +8949,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1634
+  "2026-12-18": 1635
  },
- "last_ts": "2026-12-18T23:21:29.882619+00:00",
+ "last_ts": "2026-12-18T23:31:29.882786+00:00",
  "nogood": 0,
  "img_hashes": [
-  "94546653ccb3d98d4c635f7e3fcd9390",
   "a19faf873c5bb7362a8f1c235dbd75dc",
   "131e3e0d96377231e1a8ed42915ba5ef",
   "01dc3f73df4ec27ef7379309979a089a",
@@ -9010,6 +9012,7 @@
   "22e1c25eb7a18ff3c4d35d48414e4980",
   "50b65d5d0c378315c8ba2c17c062a752",
   "209338c24cfda627a0fef28dc8f1046f",
-  "b5e772eef3d31dc3c93fe0cc1cdc0914"
+  "b5e772eef3d31dc3c93fe0cc1cdc0914",
+  "9813403357692ad85d37273ea91737fb"
  ]
 }
