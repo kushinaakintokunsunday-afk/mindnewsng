@@ -8552,6 +8552,9 @@
   ],
   "new-zealand-lists-30-jobs-that-qualify-foreigners-for-residency-after-2-years": [
    "2026-12-18T00:04:56.658176+00:00"
+  ],
+  "newsweek-sues-openai-alleging-copyright-violations-in-training-its-models": [
+   "2026-12-18T00:14:56.658337+00:00"
   ]
  },
  "days": {
@@ -8583,12 +8586,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1512
+  "2026-12-18": 1513
  },
- "last_ts": "2026-12-18T00:04:56.658176+00:00",
+ "last_ts": "2026-12-18T00:14:56.658337+00:00",
  "nogood": 0,
  "img_hashes": [
-  "979c3ffce1860b898b91c0e362403ddb",
   "8522c45e1808d6f95b64c2279c54c22e",
   "3d3dfe61519cdde7e8f3666446cebfa9",
   "e1b63508bcaf7103d4597f2158531610",
@@ -8647,6 +8649,7 @@
   "723aa5375be030a07d50ff4fcc8e1172",
   "b6f42cd4869df84d1b26b7396fa28ae8",
   "4038e9d7551ea8f92b19f78e1c930702",
-  "2e73356fa0bd477dbecea6d12eb8b8d7"
+  "2e73356fa0bd477dbecea6d12eb8b8d7",
+  "e16df03c0963030c20b9c0d9650c96aa"
  ]
 }
