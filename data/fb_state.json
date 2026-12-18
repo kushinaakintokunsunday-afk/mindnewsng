@@ -8558,6 +8558,9 @@
   ],
   "soldiers-arrest-nine-suspects-recover-motorcycles-in-katsina-kebbi": [
    "2026-12-18T00:24:56.658522+00:00"
+  ],
+  "swiss-pharma-marks-50-years-with-20m-factory-investment": [
+   "2026-12-18T00:34:56.658678+00:00"
   ]
  },
  "days": {
@@ -8589,12 +8592,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1514
+  "2026-12-18": 1515
  },
- "last_ts": "2026-12-18T00:24:56.658522+00:00",
+ "last_ts": "2026-12-18T00:34:56.658678+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3d3dfe61519cdde7e8f3666446cebfa9",
   "e1b63508bcaf7103d4597f2158531610",
   "2ad6679c7287082e910e39322dfb1b97",
   "b4337b160faf1f6deeb666b1014dab49",
@@ -8653,6 +8655,7 @@
   "4038e9d7551ea8f92b19f78e1c930702",
   "2e73356fa0bd477dbecea6d12eb8b8d7",
   "e16df03c0963030c20b9c0d9650c96aa",
-  "723fd200fa4da64b0df3b8c9fb4ca981"
+  "723fd200fa4da64b0df3b8c9fb4ca981",
+  "4a696c8314c0769955a92f6e0c61f3b9"
  ]
 }
