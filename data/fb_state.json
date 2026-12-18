@@ -8732,6 +8732,9 @@
   ],
   "group-warns-against-drug-alcohol-abuse": [
    "2026-12-18T10:04:56.668541+00:00"
+  ],
+  "how-afghan-women-are-resisting-the-medical-school-ban": [
+   "2026-12-18T10:14:56.668703+00:00"
   ]
  },
  "days": {
@@ -8763,12 +8766,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1572
+  "2026-12-18": 1573
  },
- "last_ts": "2026-12-18T10:04:56.668541+00:00",
+ "last_ts": "2026-12-18T10:14:56.668703+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4038e9d7551ea8f92b19f78e1c930702",
   "2e73356fa0bd477dbecea6d12eb8b8d7",
   "e16df03c0963030c20b9c0d9650c96aa",
   "723fd200fa4da64b0df3b8c9fb4ca981",
@@ -8827,6 +8829,7 @@
   "ddf06f2b55b5e1f7f14850fe08e9666b",
   "ebf397f68f412bdfb6564f6bbc2a9e12",
   "bf51d5bcfcc8c4a4a9cb208d610f86ee",
-  "edaa60c1b4e2a0acf81c1884ff03c461"
+  "edaa60c1b4e2a0acf81c1884ff03c461",
+  "6eea629ca04dc65c3a9ee99ccaf7b088"
  ]
 }
