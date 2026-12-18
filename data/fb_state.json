@@ -8885,6 +8885,9 @@
   ],
   "christmas-new-year-holidays-us-counties-announce-office-closure-dates": [
    "2026-12-18T18:44:56.677398+00:00"
+  ],
+  "arokodare-issues-apology-after-red-card-in-ajax-defeat": [
+   "2026-12-18T18:54:56.677575+00:00"
   ]
  },
  "days": {
@@ -8916,12 +8919,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1624
+  "2026-12-18": 1625
  },
- "last_ts": "2026-12-18T18:44:56.677398+00:00",
+ "last_ts": "2026-12-18T18:54:56.677575+00:00",
  "nogood": 0,
  "img_hashes": [
-  "774d3a569dcd2d99818ab7c53577667c",
   "aa3496f5ddd4f3cec304a7e91d8e02d3",
   "917c4b2799efbf23f122790567b691ff",
   "10a84591b884a7933afc5a0af56d88b7",
@@ -8980,6 +8982,7 @@
   "95a3d07ec37d13d0d02b26e3134acab7",
   "c667d4ec8341d9816d22b14fa05e58b0",
   "f82a0303fd6c2eba43f43a950b1878ea",
-  "463930ed5f8157b4b603a27bbd3e8141"
+  "463930ed5f8157b4b603a27bbd3e8141",
+  "a9a0e781e9280d0f8776be2eb17b3f96"
  ]
 }
