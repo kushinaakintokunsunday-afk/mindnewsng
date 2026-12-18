@@ -8678,6 +8678,9 @@
   ],
   "yobe-group-pledges-support-for-tinubu-baba-wali": [
    "2026-12-18T07:04:56.665107+00:00"
+  ],
+  "egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training": [
+   "2026-12-18T07:14:56.665271+00:00"
   ]
  },
  "days": {
@@ -8709,12 +8712,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1554
+  "2026-12-18": 1555
  },
- "last_ts": "2026-12-18T07:04:56.665107+00:00",
+ "last_ts": "2026-12-18T07:14:56.665271+00:00",
  "nogood": 0,
  "img_hashes": [
-  "703f8faa474ef3895ab3e1cb3678725b",
   "9a5c32f08c73cf7f365d46f7a7e5cfa8",
   "b3ad5a638df0bbfb0f211d6c0c5ae405",
   "010612f1e1347b169b608b4ff46a6b92",
@@ -8773,6 +8775,7 @@
   "5df6c937ffa247306ddf3960480f5805",
   "675d57a06ed9451d25ac93648bc5c8c1",
   "94546653ccb3d98d4c635f7e3fcd9390",
-  "a19faf873c5bb7362a8f1c235dbd75dc"
+  "a19faf873c5bb7362a8f1c235dbd75dc",
+  "131e3e0d96377231e1a8ed42915ba5ef"
  ]
 }
