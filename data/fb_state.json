@@ -8576,6 +8576,9 @@
   ],
   "photos-lagos-showcases-cultural-heritage-creative-economy-at-two-day-festivals": [
    "2026-12-18T01:24:56.659519+00:00"
+  ],
+  "whitecrust-disburses-n25bn-loans-to-over-50-000-customers": [
+   "2026-12-18T01:34:56.659683+00:00"
   ]
  },
  "days": {
@@ -8607,12 +8610,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1520
+  "2026-12-18": 1521
  },
- "last_ts": "2026-12-18T01:24:56.659519+00:00",
+ "last_ts": "2026-12-18T01:34:56.659683+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a90627859f0638a0e593db3613ca0335",
   "e40a190e4d8b13760702a4e87e3bc103",
   "842da66d5fa66180b5cbcd8746ebd732",
   "04449575372e77c9cb878f9c6b7ed4bc",
@@ -8671,6 +8673,7 @@
   "8a32611c7309b6615412d4d1bd991d32",
   "8854d795801cc87ceead30d211b5354e",
   "3ba4a8380f5e9ecaa2c6ff6a511a1b37",
-  "c097ea27df5aa740617196ba2659e5ce"
+  "c097ea27df5aa740617196ba2659e5ce",
+  "0f184ba92c2c5add9cc343389fc4c28c"
  ]
 }
