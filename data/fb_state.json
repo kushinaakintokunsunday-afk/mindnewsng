@@ -8696,6 +8696,9 @@
   ],
   "2027-elections-tinubu-s-campaign-rally-in-kano-gets-new-date": [
    "2026-12-18T08:04:56.666292+00:00"
+  ],
+  "comedian-craze-clown-speaks-on-pastor-bolaji-idowu-controversy": [
+   "2026-12-18T08:14:56.666452+00:00"
   ]
  },
  "days": {
@@ -8727,12 +8730,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1560
+  "2026-12-18": 1561
  },
- "last_ts": "2026-12-18T08:04:56.666292+00:00",
+ "last_ts": "2026-12-18T08:14:56.666452+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e5cb598b78ebf97a69fe5f99f0baaee4",
   "00e2a6841053e5e1a2040628ef9db6db",
   "1e47a2f8a49a6b8f22d46d14f9c45798",
   "26355ac5bb1794a966ecd38a03c6c5a0",
@@ -8791,6 +8793,7 @@
   "ae65f51aef65ab439ea4ab55e73e3766",
   "72726dd517160c810b4259eb85ff728f",
   "619b709efe786f51146bd2ace53b8f6c",
-  "178183e12114acc397c7acbc286ce738"
+  "178183e12114acc397c7acbc286ce738",
+  "782cab8237bc927b207cf57ce3d02083"
  ]
 }
