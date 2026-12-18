@@ -8738,6 +8738,9 @@
   ],
   "germany-names-14-countries-allowed-to-marry-without-visa-snubs-nigeria": [
    "2026-12-18T10:24:56.668859+00:00"
+  ],
+  "national-grid-niso-promises-full-restoration-after-fresh-disturbance": [
+   "2026-12-18T10:34:56.669018+00:00"
   ]
  },
  "days": {
@@ -8769,12 +8772,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1574
+  "2026-12-18": 1575
  },
- "last_ts": "2026-12-18T10:24:56.668859+00:00",
+ "last_ts": "2026-12-18T10:34:56.669018+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2e73356fa0bd477dbecea6d12eb8b8d7",
   "e16df03c0963030c20b9c0d9650c96aa",
   "723fd200fa4da64b0df3b8c9fb4ca981",
   "4a696c8314c0769955a92f6e0c61f3b9",
@@ -8833,6 +8835,7 @@
   "ebf397f68f412bdfb6564f6bbc2a9e12",
   "bf51d5bcfcc8c4a4a9cb208d610f86ee",
   "edaa60c1b4e2a0acf81c1884ff03c461",
-  "6eea629ca04dc65c3a9ee99ccaf7b088"
+  "6eea629ca04dc65c3a9ee99ccaf7b088",
+  "f707bef20247db8d54fb12498864e8d8"
  ]
 }
