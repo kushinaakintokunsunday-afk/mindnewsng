@@ -8609,6 +8609,9 @@
   ],
   "how-indigenous-smart-tech-is-addressing-climate-related-poultry-deaths": [
    "2026-12-18T03:14:56.661219+00:00"
+  ],
+  "nigeria-records-n9-58tr-non-oil-exports-in-9-months-agric-contributes-n2-64tr-cp": [
+   "2026-12-18T03:24:56.661384+00:00"
   ]
  },
  "days": {
@@ -8640,12 +8643,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1531
+  "2026-12-18": 1532
  },
- "last_ts": "2026-12-18T03:14:56.661219+00:00",
+ "last_ts": "2026-12-18T03:24:56.661384+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cd1405948461535193f2482d632dc4c8",
   "49ca14cc76d73018c9094735906a28e9",
   "07df56505b9033e599b771e2bfa21f09",
   "100edc685a912650fa082d8162388349",
@@ -8704,6 +8706,7 @@
   "1188b030104fbfaaa6d2aaec4ffb88aa",
   "e35f3977f715efcef7d68f952a306445",
   "b326a3954b95416ebb3c9f60d04acd36",
-  "31f2349ed5d0ba3b532d9d5a128ee5a0"
+  "31f2349ed5d0ba3b532d9d5a128ee5a0",
+  "9a83d06a732d2b6935ec9c2de97e7f3a"
  ]
 }
