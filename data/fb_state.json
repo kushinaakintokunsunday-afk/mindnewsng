@@ -8711,6 +8711,9 @@
   ],
   "south-east-ghost-villages-will-christmas-mass-return-bring-abandoned-communities": [
    "2026-12-18T08:54:56.667384+00:00"
+  ],
+  "at-yes4apc-s-grassroots-campaign-kurudu-residents-pledge-massive-votes-for-tinub": [
+   "2026-12-18T09:04:56.667533+00:00"
   ]
  },
  "days": {
@@ -8742,12 +8745,11 @@
   "2026-12-15": 1223,
   "2026-12-16": 1367,
   "2026-12-17": 1511,
-  "2026-12-18": 1565
+  "2026-12-18": 1566
  },
- "last_ts": "2026-12-18T08:54:56.667384+00:00",
+ "last_ts": "2026-12-18T09:04:56.667533+00:00",
  "nogood": 0,
  "img_hashes": [
-  "96fcdebb433b6b97f858a75e44cee266",
   "240f21d80cdc5a3ee7d47c35ea4f9302",
   "8f4366df094d8d3a6aea72c7bee52f25",
   "bf0e578035393fa1719f013a6400f76d",
@@ -8806,6 +8808,7 @@
   "782cab8237bc927b207cf57ce3d02083",
   "415ea690501939b422f59bb8a4fe1429",
   "a5364b2dd886f15ecb7687dbad150a58",
-  "960a4dde68492b9264665c1e9001985b"
+  "960a4dde68492b9264665c1e9001985b",
+  "05c4311c6214bf33f7689996e249061e"
  ]
 }
