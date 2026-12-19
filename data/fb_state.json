@@ -9233,6 +9233,9 @@
   ],
   "i-d-rather-educate-children-than-drive-luxury-cars-kukah": [
    "2026-12-19T17:11:29.901317+00:00"
+  ],
+  "kwara-labour-rejects-n50-000-transport-allowance-insists-on-n70-000": [
+   "2026-12-19T17:21:29.901471+00:00"
   ]
  },
  "days": {
@@ -9265,12 +9268,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1741
+  "2026-12-19": 1742
  },
- "last_ts": "2026-12-19T17:11:29.901317+00:00",
+ "last_ts": "2026-12-19T17:21:29.901471+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6f93acdaefc7ecd99b844afc59b243da",
   "4a5c02fff06d5617af31ac5b943f953d",
   "437f4d6df379a771043c2141010b876c",
   "2f13f20880f554e4c171a8c47b81a17a",
@@ -9329,6 +9331,7 @@
   "ae3f4d8caede6b9606eec132d98d5b3c",
   "44f9acd7598f2876f9a670d9dafa95d8",
   "7d30e5e1ed9fa31da1607991ccc21761",
-  "c83bfb32a70f121f246de7fb7955168f"
+  "c83bfb32a70f121f246de7fb7955168f",
+  "1596c1d5bc46289e4409ebe5303e07b1"
  ]
 }
