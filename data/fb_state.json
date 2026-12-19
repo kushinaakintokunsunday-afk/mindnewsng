@@ -9104,6 +9104,9 @@
   ],
   "nnpc-board-chair-kida-hails-tinubu-in-first-gas-delivery-to-abuja-via-akk-pipeli": [
    "2026-12-19T09:51:29.893319+00:00"
+  ],
+  "ex-psc-chair-okeke-to-south-east-governors-back-peter-obi-to-break-igbo-presiden": [
+   "2026-12-19T10:01:29.893480+00:00"
   ]
  },
  "days": {
@@ -9136,12 +9139,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1697
+  "2026-12-19": 1698
  },
- "last_ts": "2026-12-19T09:51:29.893319+00:00",
+ "last_ts": "2026-12-19T10:01:29.893480+00:00",
  "nogood": 0,
  "img_hashes": [
-  "95a3d07ec37d13d0d02b26e3134acab7",
   "c667d4ec8341d9816d22b14fa05e58b0",
   "f82a0303fd6c2eba43f43a950b1878ea",
   "463930ed5f8157b4b603a27bbd3e8141",
@@ -9200,6 +9202,7 @@
   "635204ef9e5277bb19bc3782b0683c9f",
   "cffaf640dd576af19073c4d0a235be1a",
   "2cfe95e7447c9616e191abf9b2f80e85",
-  "8c4db4a3835df52d64688a47322525c5"
+  "8c4db4a3835df52d64688a47322525c5",
+  "3da5def20e1309300316df25ea8a4e56"
  ]
 }
