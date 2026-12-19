@@ -9080,6 +9080,9 @@
   ],
   "laliga-lookman-resumes-atletico-madrid-training-after-injury-layoff": [
    "2026-12-19T08:31:29.891918+00:00"
+  ],
+  "that-ilorin-rally-and-apc-s-political-statement-in-kwara": [
+   "2026-12-19T08:41:29.892092+00:00"
   ]
  },
  "days": {
@@ -9112,12 +9115,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1689
+  "2026-12-19": 1690
  },
- "last_ts": "2026-12-19T08:31:29.891918+00:00",
+ "last_ts": "2026-12-19T08:41:29.892092+00:00",
  "nogood": 0,
  "img_hashes": [
-  "434788616a03baada24738ad24cf8051",
   "73cfa048cb224a1243afec939f56c603",
   "c6115774edb4cc88f32da1301049dd36",
   "d7a361d32b6dd723d750d4a0ead5a501",
@@ -9176,6 +9178,7 @@
   "10817fcb156db92a684a72102e2f4027",
   "1bf5ce54cd8e8bb00836fd68c8c333ee",
   "f972d642f956512e383415f004a304eb",
-  "82662ea309d9ed200c93c0a5a14f3a03"
+  "82662ea309d9ed200c93c0a5a14f3a03",
+  "1e31401b4fc031d7b94711cbffb404f9"
  ]
 }
