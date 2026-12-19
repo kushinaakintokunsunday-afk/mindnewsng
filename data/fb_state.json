@@ -9305,6 +9305,9 @@
   ],
   "nigeria-s-voice-matters-ibrahim-has-restored-africa-to-global-map-mohammed": [
    "2026-12-19T21:11:29.905561+00:00"
+  ],
+  "expert-warns-nigeria-to-prepare-for-major-cyberattack": [
+   "2026-12-19T21:21:29.905749+00:00"
   ]
  },
  "days": {
@@ -9337,12 +9340,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1765
+  "2026-12-19": 1766
  },
- "last_ts": "2026-12-19T21:11:29.905561+00:00",
+ "last_ts": "2026-12-19T21:21:29.905749+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cffaf640dd576af19073c4d0a235be1a",
   "2cfe95e7447c9616e191abf9b2f80e85",
   "8c4db4a3835df52d64688a47322525c5",
   "3da5def20e1309300316df25ea8a4e56",
@@ -9401,6 +9403,7 @@
   "a1758eb17ed2ae01b5ccebb52fb0c22d",
   "403884911fe3530ceebabc3acb597625",
   "63c4b6989fae4d8d885e743f06634f4a",
-  "14342f8b0397e778511350da25881ad6"
+  "14342f8b0397e778511350da25881ad6",
+  "605128c846ae6ca2ec32be7c3bedb092"
  ]
 }
