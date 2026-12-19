@@ -9278,6 +9278,9 @@
   ],
   "yuletide-nscdc-deploys-2-066-personnel-for-security-in-benue": [
    "2026-12-19T19:41:29.903752+00:00"
+  ],
+  "2027-why-anti-graft-agencies-must-probe-peter-obi-over-alleged-fake-bank-account": [
+   "2026-12-19T19:51:29.903890+00:00"
   ]
  },
  "days": {
@@ -9310,12 +9313,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1756
+  "2026-12-19": 1757
  },
- "last_ts": "2026-12-19T19:41:29.903752+00:00",
+ "last_ts": "2026-12-19T19:51:29.903890+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f972d642f956512e383415f004a304eb",
   "82662ea309d9ed200c93c0a5a14f3a03",
   "1e31401b4fc031d7b94711cbffb404f9",
   "5f311980d1922d5b54ae085c2f890675",
@@ -9374,6 +9376,7 @@
   "ce1d136105e7ceaa3e67eb311fcb953d",
   "6601bb22fb35edcf4cefedc78ae5514c",
   "d40e7535e48b8cfa794c92fabe48cb1b",
-  "afd066c48e3187218f59f7a777485594"
+  "afd066c48e3187218f59f7a777485594",
+  "9d6c7167ade2c626b161f9473b668ab7"
  ]
 }
