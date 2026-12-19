@@ -9344,6 +9344,9 @@
   ],
   "houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations": [
    "2026-12-19T23:21:29.907838+00:00"
+  ],
+  "spotify-wrapped-how-much-does-it-know-about-you": [
+   "2026-12-19T23:31:29.908007+00:00"
   ]
  },
  "days": {
@@ -9376,12 +9379,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1778
+  "2026-12-19": 1779
  },
- "last_ts": "2026-12-19T23:21:29.907838+00:00",
+ "last_ts": "2026-12-19T23:31:29.908007+00:00",
  "nogood": 0,
  "img_hashes": [
-  "06495abfb8bc0883cb0bae4565eecfca",
   "d3145db45f09604c6fa3adc88960757a",
   "71f0996f623c784f6de723c11be2cd03",
   "92da40bfff3cc8f7dcb8a6384226d0b5",
@@ -9440,6 +9442,7 @@
   "0a0388afab1d2c9d616866bf252c3a2b",
   "5db5b4e6de28b5bd2d72af26a1254bba",
   "3fd20f66bc19605c4135cce3dcdb8232",
-  "9039ec44c1a2b1c97f852cabadca0d6f"
+  "9039ec44c1a2b1c97f852cabadca0d6f",
+  "5071dec3eb559cadcebc9bf503c1ba4a"
  ]
 }
