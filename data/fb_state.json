@@ -8993,6 +8993,9 @@
   ],
   "i-feel-like-a-beggar-the-financial-burden-cancer-patients-face-in-kenya": [
    "2026-12-19T03:41:29.887034+00:00"
+  ],
+  "mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo": [
+   "2026-12-19T03:51:29.887213+00:00"
   ]
  },
  "days": {
@@ -9025,12 +9028,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1660
+  "2026-12-19": 1661
  },
- "last_ts": "2026-12-19T03:41:29.887034+00:00",
+ "last_ts": "2026-12-19T03:51:29.887213+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dad2c2fb75c34abd9413297fd84a16a2",
   "1566e53fdb83dcc712b6a3cf1d211d29",
   "a1234e5a33daa6f5159a13915d665d15",
   "25c23c4e8a4b5f3a518a5643415d94ad",
@@ -9089,6 +9091,7 @@
   "7ec682f13d7cb54bd0d75468809afe6b",
   "6c394f2dab61926a43ac681a8de2c135",
   "f8aa48749ccda7ea530d6c2cb3bef279",
-  "bcebc25df30fdd24b5201c75ac71d8f8"
+  "bcebc25df30fdd24b5201c75ac71d8f8",
+  "8a22ad52a8bd89971b4958905319f106"
  ]
 }
