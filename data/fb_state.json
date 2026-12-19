@@ -9167,6 +9167,9 @@
   ],
   "detty-december-lamata-extends-lagos-blue-line-services-to-11-40pm": [
    "2026-12-19T13:21:29.897520+00:00"
+  ],
+  "uba-sani-to-residents-kachia-is-my-second-home-give-apc-80-of-your-votes": [
+   "2026-12-19T13:31:29.897686+00:00"
   ]
  },
  "days": {
@@ -9199,12 +9202,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1718
+  "2026-12-19": 1719
  },
- "last_ts": "2026-12-19T13:21:29.897520+00:00",
+ "last_ts": "2026-12-19T13:31:29.897686+00:00",
  "nogood": 0,
  "img_hashes": [
-  "30401de1bbc2ee511fc0db1255a3d560",
   "c1ece6e03e6a241b755ac1e003712f29",
   "bb8f775b915b33b6a75b758db976c2cd",
   "16331e484cfbddc7f7d4d2f8cdc18b92",
@@ -9263,6 +9265,7 @@
   "56acea8722cde55f234207d75ca32083",
   "00c48404e8188a9246c74f2a240c5f38",
   "2117f52fb475aa04c01c2983582049b4",
-  "94a871ea19aa61bb43fee7200b1776f8"
+  "94a871ea19aa61bb43fee7200b1776f8",
+  "c5f39fe11628ae4b4c758f69137e5201"
  ]
 }
