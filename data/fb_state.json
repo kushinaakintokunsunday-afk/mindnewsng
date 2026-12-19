@@ -9062,6 +9062,9 @@
   ],
   "nigerian-owned-jr-farms-takes-over-moribund-eu-funded-coffee-nurseries-in-liberi": [
    "2026-12-19T07:31:29.890917+00:00"
+  ],
+  "troops-neutralise-terrorists-recover-eight-motorcycles-in-zamfara-kebbi": [
+   "2026-12-19T07:41:29.891075+00:00"
   ]
  },
  "days": {
@@ -9094,12 +9097,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1683
+  "2026-12-19": 1684
  },
- "last_ts": "2026-12-19T07:31:29.890917+00:00",
+ "last_ts": "2026-12-19T07:41:29.891075+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fbccacee1e5c77856bc0c3cc9b71c7ef",
   "6bc1b621c69ae78036dc18ce8c3d4e3d",
   "434788616a03baada24738ad24cf8051",
   "73cfa048cb224a1243afec939f56c603",
@@ -9158,6 +9160,7 @@
   "01a10dd191449542737ec261d41d91c5",
   "ce383998acf6a0a68ab80168677d8d6d",
   "10817fcb156db92a684a72102e2f4027",
-  "1bf5ce54cd8e8bb00836fd68c8c333ee"
+  "1bf5ce54cd8e8bb00836fd68c8c333ee",
+  "f972d642f956512e383415f004a304eb"
  ]
 }
