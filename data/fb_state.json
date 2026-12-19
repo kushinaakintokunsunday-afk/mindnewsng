@@ -9017,6 +9017,9 @@
   ],
   "n-hyppadec-commences-medical-outreach-to-vulnerable-persons-in-nasarawa": [
    "2026-12-19T05:01:29.888521+00:00"
+  ],
+  "who-will-speak-for-buhari-by-emmanuel-aziken": [
+   "2026-12-19T05:11:29.888669+00:00"
   ]
  },
  "days": {
@@ -9049,12 +9052,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1668
+  "2026-12-19": 1669
  },
- "last_ts": "2026-12-19T05:01:29.888521+00:00",
+ "last_ts": "2026-12-19T05:11:29.888669+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d3adc4788e775070876570e40a5f09cb",
   "256e566ad10a6c3e1dc98d730575441f",
   "38c841f5530eb27e623f345c31f17ac5",
   "489489d0a55c75ed6eee8767ce6f39b8",
@@ -9113,6 +9115,7 @@
   "1e154cd35f757cc99483e1452d4712e4",
   "4cf2071c1739d4b3d35f58b837b17bbc",
   "30a57a85efd3ad2239ba6dfe29dffe33",
-  "6f93acdaefc7ecd99b844afc59b243da"
+  "6f93acdaefc7ecd99b844afc59b243da",
+  "4a5c02fff06d5617af31ac5b943f953d"
  ]
 }
