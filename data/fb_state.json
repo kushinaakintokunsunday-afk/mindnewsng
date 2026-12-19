@@ -9347,6 +9347,9 @@
   ],
   "spotify-wrapped-how-much-does-it-know-about-you": [
    "2026-12-19T23:31:29.908007+00:00"
+  ],
+  "many-feared-dead-as-boat-with-over-200-passengers-capsizes-in-benue": [
+   "2026-12-19T23:41:29.908170+00:00"
   ]
  },
  "days": {
@@ -9379,12 +9382,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1779
+  "2026-12-19": 1780
  },
- "last_ts": "2026-12-19T23:31:29.908007+00:00",
+ "last_ts": "2026-12-19T23:41:29.908170+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d3145db45f09604c6fa3adc88960757a",
   "71f0996f623c784f6de723c11be2cd03",
   "92da40bfff3cc8f7dcb8a6384226d0b5",
   "809210c70a44469ae6b7a44eb7383f89",
@@ -9443,6 +9445,7 @@
   "5db5b4e6de28b5bd2d72af26a1254bba",
   "3fd20f66bc19605c4135cce3dcdb8232",
   "9039ec44c1a2b1c97f852cabadca0d6f",
-  "5071dec3eb559cadcebc9bf503c1ba4a"
+  "5071dec3eb559cadcebc9bf503c1ba4a",
+  "75a9ae975cd846b5150cf84bcabd15c4"
  ]
 }
