@@ -9173,6 +9173,9 @@
   ],
   "police-restrict-trailer-movement-in-borno-to-8-30pm": [
    "2026-12-19T13:41:29.897849+00:00"
+  ],
+  "kaduna-security-chiefs-to-adc-reschedule-atiku-s-rally-over-first-lady-s-visit": [
+   "2026-12-19T13:51:29.898010+00:00"
   ]
  },
  "days": {
@@ -9205,12 +9208,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1720
+  "2026-12-19": 1721
  },
- "last_ts": "2026-12-19T13:41:29.897849+00:00",
+ "last_ts": "2026-12-19T13:51:29.898010+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bb8f775b915b33b6a75b758db976c2cd",
   "16331e484cfbddc7f7d4d2f8cdc18b92",
   "03ddc83261520cd99702ab4e387be40b",
   "2039b51378aa3540ba7d84bb6ff65916",
@@ -9269,6 +9271,7 @@
   "2117f52fb475aa04c01c2983582049b4",
   "94a871ea19aa61bb43fee7200b1776f8",
   "c5f39fe11628ae4b4c758f69137e5201",
-  "1b9ad3f3b7bc7c829267656e01ffdbe7"
+  "1b9ad3f3b7bc7c829267656e01ffdbe7",
+  "afcaaf564204c09f920c7514239209cb"
  ]
 }
