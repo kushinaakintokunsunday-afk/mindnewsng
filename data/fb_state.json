@@ -9146,6 +9146,9 @@
   ],
   "wizkid-headlines-detty-december-fest-opening-night-in-lagos": [
    "2026-12-19T12:11:29.896319+00:00"
+  ],
+  "fg-promises-navy-fleet-modernisation-improved-capacity": [
+   "2026-12-19T12:21:29.896513+00:00"
   ]
  },
  "days": {
@@ -9178,12 +9181,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1711
+  "2026-12-19": 1712
  },
- "last_ts": "2026-12-19T12:11:29.896319+00:00",
+ "last_ts": "2026-12-19T12:21:29.896513+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8cc2290ba4103a2f1be933a0ddab1621",
   "ad8867ea86e33fa6dfa1040ac5320faf",
   "1db8946a3981715656343ceeb8f209b6",
   "a06e143c3ee1a8c66705cad148b7829d",
@@ -9242,6 +9244,7 @@
   "71f0996f623c784f6de723c11be2cd03",
   "92da40bfff3cc8f7dcb8a6384226d0b5",
   "809210c70a44469ae6b7a44eb7383f89",
-  "e84fa896cb5dd1782ec801ad9c1c6c10"
+  "e84fa896cb5dd1782ec801ad9c1c6c10",
+  "69a01ce4ee985d23acefcdbf7467f96f"
  ]
 }
