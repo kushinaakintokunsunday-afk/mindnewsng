@@ -9320,6 +9320,9 @@
   ],
   "2027-lagos-lg-mobilises-900-education-stakeholders-for-tinubu-hamzat": [
    "2026-12-19T22:01:29.906458+00:00"
+  ],
+  "nigerian-indicted-in-us-over-citizenship-fraud-multiple-marriages": [
+   "2026-12-19T22:11:29.906634+00:00"
   ]
  },
  "days": {
@@ -9352,12 +9355,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1770
+  "2026-12-19": 1771
  },
- "last_ts": "2026-12-19T22:01:29.906458+00:00",
+ "last_ts": "2026-12-19T22:11:29.906634+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9460c770cfd30b046af3c066688bce25",
   "83256ad21dc5ae1034a19dec5e49e1b6",
   "b3d1f6282dc8eacf0dbc981a60258716",
   "50615ac68588ce74e5f29278a4df142c",
@@ -9416,6 +9418,7 @@
   "605128c846ae6ca2ec32be7c3bedb092",
   "4edb41051052b116d852f301536d37da",
   "56742d2b7451ac91d70d51ed0049da11",
-  "a19faf873c5bb7362a8f1c235dbd75dc"
+  "a19faf873c5bb7362a8f1c235dbd75dc",
+  "a11e163d4d21fbb0daa6982549cc86be"
  ]
 }
