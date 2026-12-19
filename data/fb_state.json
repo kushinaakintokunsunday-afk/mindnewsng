@@ -9260,6 +9260,9 @@
   ],
   "stop-dumping-refuse-under-cele-bridge-lawma-tells-residents-traders": [
    "2026-12-19T18:41:29.902818+00:00"
+  ],
+  "soyinka-ai-nan-and-the-burden-of-verification-in-nigerian-press-by-oladeinde-ola": [
+   "2026-12-19T18:51:29.902974+00:00"
   ]
  },
  "days": {
@@ -9292,12 +9295,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1750
+  "2026-12-19": 1751
  },
- "last_ts": "2026-12-19T18:41:29.902818+00:00",
+ "last_ts": "2026-12-19T18:51:29.902974+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f7c2d3faa28d5af195f4584d9353dbb6",
   "c180f79faee905521439797562d3bad1",
   "01a10dd191449542737ec261d41d91c5",
   "ce383998acf6a0a68ab80168677d8d6d",
@@ -9356,6 +9358,7 @@
   "22a2e860d279b94bd9072e870dae7c1e",
   "a380246cbe47afc4d0c1fb2350a6782c",
   "38f530775f96e18893d6c99f2a17828b",
-  "213b690be393c433d89ed336c31c1c05"
+  "213b690be393c433d89ed336c31c1c05",
+  "15e48bba6d39be4203dbdd47b8af38c9"
  ]
 }
