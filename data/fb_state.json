@@ -9116,6 +9116,9 @@
   ],
   "nigeria-recorded-over-3-000-delegates-at-2026-wprf-neliaku": [
    "2026-12-19T10:31:29.894528+00:00"
+  ],
+  "oborevwori-peter-obi-ibori-okowa-imoke-niyi-adebayo-others-bid-uduaghan-farewell": [
+   "2026-12-19T10:41:29.894687+00:00"
   ]
  },
  "days": {
@@ -9148,12 +9151,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1701
+  "2026-12-19": 1702
  },
- "last_ts": "2026-12-19T10:31:29.894528+00:00",
+ "last_ts": "2026-12-19T10:41:29.894687+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a9a0e781e9280d0f8776be2eb17b3f96",
   "f7c1491fb913e265481a5b11a5364824",
   "8ac138912ece5cccbf026f2073365f78",
   "8d7cc43939ca85ef74d754ac4a6f1c33",
@@ -9212,6 +9214,7 @@
   "3da5def20e1309300316df25ea8a4e56",
   "9460c770cfd30b046af3c066688bce25",
   "83256ad21dc5ae1034a19dec5e49e1b6",
-  "b3d1f6282dc8eacf0dbc981a60258716"
+  "b3d1f6282dc8eacf0dbc981a60258716",
+  "50615ac68588ce74e5f29278a4df142c"
  ]
 }
