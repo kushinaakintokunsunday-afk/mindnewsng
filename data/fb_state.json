@@ -9008,6 +9008,9 @@
   ],
   "phccima-boss-decries-persistent-collapse-of-national-grid-urges-fg-s-interventio": [
    "2026-12-19T04:31:29.888001+00:00"
+  ],
+  "2027-women-make-up-less-than-20-of-major-parties-presidential-campaign-councils": [
+   "2026-12-19T04:41:29.888208+00:00"
   ]
  },
  "days": {
@@ -9040,12 +9043,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1665
+  "2026-12-19": 1666
  },
- "last_ts": "2026-12-19T04:31:29.888001+00:00",
+ "last_ts": "2026-12-19T04:41:29.888208+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3d260e917c674771cb9cdc7ca9a8f5e2",
   "6da3a900d80cd8714e18b1c557deecfb",
   "7090df381122afa18684d529254d924a",
   "d3adc4788e775070876570e40a5f09cb",
@@ -9104,6 +9106,7 @@
   "8a22ad52a8bd89971b4958905319f106",
   "96e520f3bd9d12f6f88027a117d00aac",
   "54a0bd64339d2726b7a61f204fd323b0",
-  "1e154cd35f757cc99483e1452d4712e4"
+  "1e154cd35f757cc99483e1452d4712e4",
+  "4cf2071c1739d4b3d35f58b837b17bbc"
  ]
 }
