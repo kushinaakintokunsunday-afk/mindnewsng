@@ -8954,6 +8954,9 @@
   ],
   "lg-autonomy-boosting-development-in-lagos-council-chair": [
    "2026-12-19T01:31:29.884835+00:00"
+  ],
+  "nigeria-votes-40-76-bilion-health-fund-plans-sickle-cell-intervention": [
+   "2026-12-19T01:41:29.884968+00:00"
   ]
  },
  "days": {
@@ -8986,12 +8989,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1647
+  "2026-12-19": 1648
  },
- "last_ts": "2026-12-19T01:31:29.884835+00:00",
+ "last_ts": "2026-12-19T01:41:29.884968+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5bdf8c099488e3541792c7de5b74c328",
   "ddf06f2b55b5e1f7f14850fe08e9666b",
   "ebf397f68f412bdfb6564f6bbc2a9e12",
   "bf51d5bcfcc8c4a4a9cb208d610f86ee",
@@ -9050,6 +9052,7 @@
   "bb8f775b915b33b6a75b758db976c2cd",
   "16331e484cfbddc7f7d4d2f8cdc18b92",
   "03ddc83261520cd99702ab4e387be40b",
-  "2039b51378aa3540ba7d84bb6ff65916"
+  "2039b51378aa3540ba7d84bb6ff65916",
+  "74e386294056e2e71849de54ae960fb1"
  ]
 }
