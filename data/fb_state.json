@@ -9050,6 +9050,9 @@
   ],
   "bolivian-teachers-clash-with-police-at-rally-against-education-reforms": [
    "2026-12-19T06:51:29.890284+00:00"
+  ],
+  "festival-oba-of-benin-rewards-dancers-with-scholarships": [
+   "2026-12-19T07:01:29.890441+00:00"
   ]
  },
  "days": {
@@ -9082,12 +9085,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1679
+  "2026-12-19": 1680
  },
- "last_ts": "2026-12-19T06:51:29.890284+00:00",
+ "last_ts": "2026-12-19T07:01:29.890441+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5c5dffd772dc89116cdd516b17fedca1",
   "b61e41d9afac88b53ee6c496d62dd6b2",
   "fbccacee1e5c77856bc0c3cc9b71c7ef",
   "6bc1b621c69ae78036dc18ce8c3d4e3d",
@@ -9146,6 +9148,7 @@
   "f7c2d3faa28d5af195f4584d9353dbb6",
   "c180f79faee905521439797562d3bad1",
   "01a10dd191449542737ec261d41d91c5",
-  "ce383998acf6a0a68ab80168677d8d6d"
+  "ce383998acf6a0a68ab80168677d8d6d",
+  "10817fcb156db92a684a72102e2f4027"
  ]
 }
