@@ -9266,6 +9266,9 @@
   ],
   "wike-backed-bayelsa-pdp-vows-to-deliver-votes-for-tinubu-reclaim-governorship": [
    "2026-12-19T19:01:29.903137+00:00"
+  ],
+  "ganduje-urges-kwankwaso-gawuna-to-return-to-apc": [
+   "2026-12-19T19:11:29.903299+00:00"
   ]
  },
  "days": {
@@ -9298,12 +9301,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1752
+  "2026-12-19": 1753
  },
- "last_ts": "2026-12-19T19:01:29.903137+00:00",
+ "last_ts": "2026-12-19T19:11:29.903299+00:00",
  "nogood": 0,
  "img_hashes": [
-  "01a10dd191449542737ec261d41d91c5",
   "ce383998acf6a0a68ab80168677d8d6d",
   "10817fcb156db92a684a72102e2f4027",
   "1bf5ce54cd8e8bb00836fd68c8c333ee",
@@ -9362,6 +9364,7 @@
   "38f530775f96e18893d6c99f2a17828b",
   "213b690be393c433d89ed336c31c1c05",
   "15e48bba6d39be4203dbdd47b8af38c9",
-  "1b683eec4d0e4e571ed30c8010e427cf"
+  "1b683eec4d0e4e571ed30c8010e427cf",
+  "ce1d136105e7ceaa3e67eb311fcb953d"
  ]
 }
