@@ -9251,6 +9251,9 @@
   ],
   "kano-trip-adc-pcc-mocks-apc-says-bad-governance-no-longer-needs-weather-forecast": [
    "2026-12-19T18:11:29.902334+00:00"
+  ],
+  "kano-seeks-fg-s-intervention-to-rehabilitate-expand-irrigation-infrastructure": [
+   "2026-12-19T18:21:29.902515+00:00"
   ]
  },
  "days": {
@@ -9283,12 +9286,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1747
+  "2026-12-19": 1748
  },
- "last_ts": "2026-12-19T18:11:29.902334+00:00",
+ "last_ts": "2026-12-19T18:21:29.902515+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a4956a43dd973f8b2ba6b48eb281643e",
   "087575f4df6de7b9c55df08f6ad4ea6d",
   "d4105893ae57f4ff29e037b09b83ab7f",
   "f7c2d3faa28d5af195f4584d9353dbb6",
@@ -9347,6 +9349,7 @@
   "1596c1d5bc46289e4409ebe5303e07b1",
   "355e2380b60b5f456f80113bcf948afc",
   "d90f2476e4f3e9e993f3e90d4c26eb96",
-  "22a2e860d279b94bd9072e870dae7c1e"
+  "22a2e860d279b94bd9072e870dae7c1e",
+  "a380246cbe47afc4d0c1fb2350a6782c"
  ]
 }
