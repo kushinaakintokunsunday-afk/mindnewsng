@@ -9341,6 +9341,9 @@
   ],
   "2027-elections-inec-chairman-amupitan-clarifies-legal-status-of-forms-ec8a-eec8a": [
    "2026-12-19T23:11:29.907677+00:00"
+  ],
+  "houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations": [
+   "2026-12-19T23:21:29.907838+00:00"
   ]
  },
  "days": {
@@ -9373,12 +9376,11 @@
   "2026-12-16": 1367,
   "2026-12-17": 1511,
   "2026-12-18": 1637,
-  "2026-12-19": 1777
+  "2026-12-19": 1778
  },
- "last_ts": "2026-12-19T23:11:29.907677+00:00",
+ "last_ts": "2026-12-19T23:21:29.907838+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ba6ae8d7429c4c80edbf24bc06338330",
   "06495abfb8bc0883cb0bae4565eecfca",
   "d3145db45f09604c6fa3adc88960757a",
   "71f0996f623c784f6de723c11be2cd03",
@@ -9437,6 +9439,7 @@
   "1674c9078972742db543883fdcde69fb",
   "0a0388afab1d2c9d616866bf252c3a2b",
   "5db5b4e6de28b5bd2d72af26a1254bba",
-  "3fd20f66bc19605c4135cce3dcdb8232"
+  "3fd20f66bc19605c4135cce3dcdb8232",
+  "9039ec44c1a2b1c97f852cabadca0d6f"
  ]
 }
