@@ -9668,6 +9668,9 @@
   ],
   "police-probe-woman-over-husband-s-stabbing-in-abuja": [
    "2026-12-20T17:31:29.926764+00:00"
+  ],
+  "palace-draw-sends-man-utd-bottom-of-premier-league": [
+   "2026-12-20T17:41:29.926947+00:00"
   ]
  },
  "days": {
@@ -9701,12 +9704,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1887
+  "2026-12-20": 1888
  },
- "last_ts": "2026-12-20T17:31:29.926764+00:00",
+ "last_ts": "2026-12-20T17:41:29.926947+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c9be7715a811c83df1606490a2fc7ee4",
   "69083f0275c2b9f61fc230cecd888a6b",
   "af57f8ca68baeda634f44b72bba0cfc1",
   "89b0e10bc18b58012800912caa34b001",
@@ -9765,6 +9767,7 @@
   "9afab8da4a32e00eaf04af28ceb6bec9",
   "1380bf58ed465912ed0f74870ba8200d",
   "e2510cad3caa50973851e4d863af6f3f",
-  "68355e47c9c0f1cb9cac76c42136bc22"
+  "68355e47c9c0f1cb9cac76c42136bc22",
+  "452f65ca13aaa28b0d694eb9bb99bea2"
  ]
 }
