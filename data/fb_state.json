@@ -9542,6 +9542,9 @@
   ],
   "fct-international-alert-takes-back-to-school-awareness-campaign-to-gwagwalada": [
    "2026-12-20T10:21:29.919340+00:00"
+  ],
+  "nigeria-cultural-diversity-require-proper-values-customs-fg": [
+   "2026-12-20T10:31:29.919539+00:00"
   ]
  },
  "days": {
@@ -9575,12 +9578,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1844
+  "2026-12-20": 1845
  },
- "last_ts": "2026-12-20T10:21:29.919340+00:00",
+ "last_ts": "2026-12-20T10:31:29.919539+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5db5b4e6de28b5bd2d72af26a1254bba",
   "3fd20f66bc19605c4135cce3dcdb8232",
   "9039ec44c1a2b1c97f852cabadca0d6f",
   "5071dec3eb559cadcebc9bf503c1ba4a",
@@ -9639,6 +9641,7 @@
   "c0cf2b5486f6370fe645986433a467d2",
   "a45959729f2f982c8da66648ba05e60f",
   "74103a9925d775610594acfe9d6c1aa3",
-  "8c05f0e52e7ea2dd5826db66a094bca2"
+  "8c05f0e52e7ea2dd5826db66a094bca2",
+  "1f3dfc9e13d550bb426012bcd33751fb"
  ]
 }
