@@ -9434,6 +9434,9 @@
   ],
   "thief-robs-brazilian-reporter-live-on-air": [
    "2026-12-20T04:21:29.913123+00:00"
+  ],
+  "lp-backs-egbanubi-for-kogi-west-senate-unveils-campaign-organisation": [
+   "2026-12-20T04:31:29.913301+00:00"
   ]
  },
  "days": {
@@ -9467,12 +9470,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1808
+  "2026-12-20": 1809
  },
- "last_ts": "2026-12-20T04:21:29.913123+00:00",
+ "last_ts": "2026-12-20T04:31:29.913301+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f9fd0a983a1ea905b79fa8927c151705",
   "86d2d37acf2929c62b567c05997f902f",
   "79cc013c3c9c0bb566979e24c20ec0b5",
   "178183e12114acc397c7acbc286ce738",
@@ -9531,6 +9533,7 @@
   "f094ef0f007f16dab84b987465dc80b9",
   "cb1772762bce232e4f4f2f72e5cc3f0a",
   "738f42ca2268d80a77f21b12e6a1d214",
-  "cca40b331a3ee7b7b1b33fc203804232"
+  "cca40b331a3ee7b7b1b33fc203804232",
+  "78c9d1c6e5a7e9a2133b1faa66cb324a"
  ]
 }
