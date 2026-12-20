@@ -9509,6 +9509,9 @@
   ],
   "nnpc-nmdpra-sign-mou-to-establish-strategic-petroleum-reserves": [
    "2026-12-20T08:31:29.917337+00:00"
+  ],
+  "electronic-result-template-has-same-legal-status-as-form-ec8a-amupitan": [
+   "2026-12-20T08:41:29.917504+00:00"
   ]
  },
  "days": {
@@ -9542,12 +9545,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1833
+  "2026-12-20": 1834
  },
- "last_ts": "2026-12-20T08:31:29.917337+00:00",
+ "last_ts": "2026-12-20T08:41:29.917504+00:00",
  "nogood": 0,
  "img_hashes": [
-  "403884911fe3530ceebabc3acb597625",
   "63c4b6989fae4d8d885e743f06634f4a",
   "14342f8b0397e778511350da25881ad6",
   "605128c846ae6ca2ec32be7c3bedb092",
@@ -9606,6 +9608,7 @@
   "bb341aea6b1a55acf0d572890a02a4f8",
   "4b9b86e07d0ea1fce5cb129347c4203c",
   "01c74c1d1695ded3997615a4a3afd7b6",
-  "5b02758cbb676243516e2ba6e4ea309a"
+  "5b02758cbb676243516e2ba6e4ea309a",
+  "3db8a3bea157fda54b6de0c4579974b6"
  ]
 }
