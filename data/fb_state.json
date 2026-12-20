@@ -9704,6 +9704,9 @@
   ],
   "2027-igbo-leaders-decry-rising-violence-query-kanu-s-sokoto-detention": [
    "2026-12-20T19:31:29.928812+00:00"
+  ],
+  "nnpc-seplat-donate-airstrip-three-aircraft-worth-6-16m-to-air-force": [
+   "2026-12-20T19:41:29.928995+00:00"
   ]
  },
  "days": {
@@ -9737,12 +9740,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1899
+  "2026-12-20": 1900
  },
- "last_ts": "2026-12-20T19:31:29.928812+00:00",
+ "last_ts": "2026-12-20T19:41:29.928995+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ab8531aab7d7de5c3ea0b33d25a1518e",
   "202a92734ea608c4b8663e5bba6197c0",
   "bb341aea6b1a55acf0d572890a02a4f8",
   "4b9b86e07d0ea1fce5cb129347c4203c",
@@ -9801,6 +9803,7 @@
   "b166dcd1f6bf0fb1a0c2c6f48535da6e",
   "a7abf47da9daac8893e823ccd53a9fa9",
   "399baf21640232c2a71ac23293220019",
-  "ab66e67b8176e5927be0cc44c75d0772"
+  "ab66e67b8176e5927be0cc44c75d0772",
+  "10bb8213c2d485e0a4bad712f12c73b8"
  ]
 }
