@@ -9725,6 +9725,9 @@
   ],
   "four-feared-killed-several-injured-as-bandits-attack-kogi-community": [
    "2026-12-20T20:41:29.929989+00:00"
+  ],
+  "businessman-excretes-67-cocaine-wraps-at-enugu-airport": [
+   "2026-12-20T20:51:29.930149+00:00"
   ]
  },
  "days": {
@@ -9758,12 +9761,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1906
+  "2026-12-20": 1907
  },
- "last_ts": "2026-12-20T20:41:29.929989+00:00",
+ "last_ts": "2026-12-20T20:51:29.930149+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5b02758cbb676243516e2ba6e4ea309a",
   "3db8a3bea157fda54b6de0c4579974b6",
   "af81f35f727dde0114d0861383b4fa52",
   "137663b9b85fe43c35e23fc9ba2c98e5",
@@ -9822,6 +9824,7 @@
   "64305965fefbadbc24bb49154de73930",
   "b06fd6b20204dac54056cb2498d76237",
   "67ad461f6d9985e41d10ec9a0212b85b",
-  "899d241b2cd7cce121d3569858ccbe2e"
+  "899d241b2cd7cce121d3569858ccbe2e",
+  "24d106278319122ee007da5c18f33b96"
  ]
 }
