@@ -9638,6 +9638,9 @@
   ],
   "inec-ugochinyere-hails-referral-of-54-officials-to-police-says-move-ll-strengthe": [
    "2026-12-20T15:51:29.924950+00:00"
+  ],
+  "accord-party-to-formally-endorse-tinubu-today": [
+   "2026-12-20T16:01:29.925116+00:00"
   ]
  },
  "days": {
@@ -9671,12 +9674,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1877
+  "2026-12-20": 1878
  },
- "last_ts": "2026-12-20T15:51:29.924950+00:00",
+ "last_ts": "2026-12-20T16:01:29.925116+00:00",
  "nogood": 0,
  "img_hashes": [
-  "78c9d1c6e5a7e9a2133b1faa66cb324a",
   "a10362b9c2be40ddc132c833b7d43c75",
   "2bfab9defbb6c4e5a6740886fca0fcd3",
   "6df83c56a66e23a1f83e9f0d44ef865f",
@@ -9735,6 +9737,7 @@
   "e27503e6399616a609584d21da263d65",
   "04bad7b12ddd5490955aa7186fd3a6c2",
   "fb66134fea5a0bac1c368061c691cac3",
-  "25d3602ad21f21218f1c0aba85306cbb"
+  "25d3602ad21f21218f1c0aba85306cbb",
+  "723dd1e29c50028b99342db88f1f433d"
  ]
 }
