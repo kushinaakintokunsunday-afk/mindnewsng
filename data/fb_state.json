@@ -9500,6 +9500,9 @@
   ],
   "africa-is-not-poor-but-much-of-its-wealth-goes-uncounted": [
    "2026-12-20T08:01:29.916836+00:00"
+  ],
+  "mexico-s-zapatistas-join-march-for-the-country-s-disappeared": [
+   "2026-12-20T08:11:29.917003+00:00"
   ]
  },
  "days": {
@@ -9533,12 +9536,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1830
+  "2026-12-20": 1831
  },
- "last_ts": "2026-12-20T08:01:29.916836+00:00",
+ "last_ts": "2026-12-20T08:11:29.917003+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9d6c7167ade2c626b161f9473b668ab7",
   "a8ab7b7b9eecd1bb1af52dde0503a756",
   "a1758eb17ed2ae01b5ccebb52fb0c22d",
   "403884911fe3530ceebabc3acb597625",
@@ -9597,6 +9599,7 @@
   "b932d630733354d87c6588a4ba47d7bc",
   "ab8531aab7d7de5c3ea0b33d25a1518e",
   "202a92734ea608c4b8663e5bba6197c0",
-  "bb341aea6b1a55acf0d572890a02a4f8"
+  "bb341aea6b1a55acf0d572890a02a4f8",
+  "4b9b86e07d0ea1fce5cb129347c4203c"
  ]
 }
