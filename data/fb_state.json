@@ -9548,6 +9548,9 @@
   ],
   "bayero-university-kano-tetfund-commissions-n10-billion-northwest-research-labora": [
    "2026-12-20T10:41:29.919705+00:00"
+  ],
+  "retired-nscdc-chief-allegedly-killed-by-wife-buried-in-gombe": [
+   "2026-12-20T10:51:29.919895+00:00"
   ]
  },
  "days": {
@@ -9581,12 +9584,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1846
+  "2026-12-20": 1847
  },
- "last_ts": "2026-12-20T10:41:29.919705+00:00",
+ "last_ts": "2026-12-20T10:51:29.919895+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9039ec44c1a2b1c97f852cabadca0d6f",
   "5071dec3eb559cadcebc9bf503c1ba4a",
   "75a9ae975cd846b5150cf84bcabd15c4",
   "50cd51958553442d6cca5bddab1d6696",
@@ -9645,6 +9647,7 @@
   "74103a9925d775610594acfe9d6c1aa3",
   "8c05f0e52e7ea2dd5826db66a094bca2",
   "1f3dfc9e13d550bb426012bcd33751fb",
-  "670a7810f7a67c1402927fc3b3935e70"
+  "670a7810f7a67c1402927fc3b3935e70",
+  "5e8d6ec66538d965f8d39d84488751b2"
  ]
 }
