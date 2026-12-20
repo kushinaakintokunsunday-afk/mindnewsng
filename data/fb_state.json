@@ -9464,6 +9464,9 @@
   ],
   "jordan-to-execute-three-men-for-deadly-church-attack-state-media-say": [
    "2026-12-20T06:01:29.914784+00:00"
+  ],
+  "group-rejects-arab-migrants-settlement-in-yobe": [
+   "2026-12-20T06:11:29.914946+00:00"
   ]
  },
  "days": {
@@ -9497,12 +9500,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1818
+  "2026-12-20": 1819
  },
- "last_ts": "2026-12-20T06:01:29.914784+00:00",
+ "last_ts": "2026-12-20T06:11:29.914946+00:00",
  "nogood": 0,
  "img_hashes": [
-  "355e2380b60b5f456f80113bcf948afc",
   "d90f2476e4f3e9e993f3e90d4c26eb96",
   "22a2e860d279b94bd9072e870dae7c1e",
   "a380246cbe47afc4d0c1fb2350a6782c",
@@ -9561,6 +9563,7 @@
   "f2c3460025010fd595f2e495c050f2cb",
   "1f379ad44f42015e367f0aab9e0d350f",
   "fd665e0cdbca658683e6f3eb43d29638",
-  "6df7c2a450078c52faccf3ac3900c592"
+  "6df7c2a450078c52faccf3ac3900c592",
+  "64f90dad775b53647cb4183ab84118d0"
  ]
 }
