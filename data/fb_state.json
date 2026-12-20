@@ -9554,6 +9554,9 @@
   ],
   "saudi-arabia-to-restrict-foreign-employment-in-16-occupations-from-june-2027": [
    "2026-12-20T11:01:29.920083+00:00"
+  ],
+  "my-offices-were-sprayed-with-bullets-olumide-akpata": [
+   "2026-12-20T11:11:29.920269+00:00"
   ]
  },
  "days": {
@@ -9587,12 +9590,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1848
+  "2026-12-20": 1849
  },
- "last_ts": "2026-12-20T11:01:29.920083+00:00",
+ "last_ts": "2026-12-20T11:11:29.920269+00:00",
  "nogood": 0,
  "img_hashes": [
-  "75a9ae975cd846b5150cf84bcabd15c4",
   "50cd51958553442d6cca5bddab1d6696",
   "8fe164219ac5cf89a406b9db9908a84b",
   "f7d4e71ae3f79658c33e6b36a42776a8",
@@ -9651,6 +9653,7 @@
   "1f3dfc9e13d550bb426012bcd33751fb",
   "670a7810f7a67c1402927fc3b3935e70",
   "5e8d6ec66538d965f8d39d84488751b2",
-  "96fcdebb433b6b97f858a75e44cee266"
+  "96fcdebb433b6b97f858a75e44cee266",
+  "6223d6dbf721536cc842850b67a938de"
  ]
 }
