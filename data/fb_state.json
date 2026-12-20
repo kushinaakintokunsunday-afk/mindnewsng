@@ -9443,6 +9443,9 @@
   ],
   "brazilian-justice-reduces-sentences-for-dozens-of-bolsonaro-s-supporters": [
    "2026-12-20T04:51:29.913662+00:00"
+  ],
+  "can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces": [
+   "2026-12-20T05:01:29.913821+00:00"
   ]
  },
  "days": {
@@ -9476,12 +9479,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1811
+  "2026-12-20": 1812
  },
- "last_ts": "2026-12-20T04:51:29.913662+00:00",
+ "last_ts": "2026-12-20T05:01:29.913821+00:00",
  "nogood": 0,
  "img_hashes": [
-  "178183e12114acc397c7acbc286ce738",
   "ae3f4d8caede6b9606eec132d98d5b3c",
   "44f9acd7598f2876f9a670d9dafa95d8",
   "7d30e5e1ed9fa31da1607991ccc21761",
@@ -9540,6 +9542,7 @@
   "cca40b331a3ee7b7b1b33fc203804232",
   "78c9d1c6e5a7e9a2133b1faa66cb324a",
   "a10362b9c2be40ddc132c833b7d43c75",
-  "2bfab9defbb6c4e5a6740886fca0fcd3"
+  "2bfab9defbb6c4e5a6740886fca0fcd3",
+  "6df83c56a66e23a1f83e9f0d44ef865f"
  ]
 }
