@@ -9698,6 +9698,9 @@
   ],
   "2027-tinubu-has-been-demystified-atiku-welcomes-bloomberg-projection-urges-niger": [
    "2026-12-20T19:11:29.928447+00:00"
+  ],
+  "2027-why-we-endorsed-tinubu-adeleke-accord": [
+   "2026-12-20T19:21:29.928648+00:00"
   ]
  },
  "days": {
@@ -9731,12 +9734,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1897
+  "2026-12-20": 1898
  },
- "last_ts": "2026-12-20T19:11:29.928447+00:00",
+ "last_ts": "2026-12-20T19:21:29.928648+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e465939a61555e0674aec17bb6b77065",
   "b932d630733354d87c6588a4ba47d7bc",
   "ab8531aab7d7de5c3ea0b33d25a1518e",
   "202a92734ea608c4b8663e5bba6197c0",
@@ -9795,6 +9797,7 @@
   "db3c827770dac08c7c1a43beef1ab097",
   "112ee645faffb4ecd73289864aac554d",
   "b166dcd1f6bf0fb1a0c2c6f48535da6e",
-  "a7abf47da9daac8893e823ccd53a9fa9"
+  "a7abf47da9daac8893e823ccd53a9fa9",
+  "399baf21640232c2a71ac23293220019"
  ]
 }
