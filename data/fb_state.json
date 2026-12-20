@@ -9440,6 +9440,9 @@
   ],
   "5-7-magnitude-earthquake-hits-eastern-turkiye": [
    "2026-12-20T04:41:29.913447+00:00"
+  ],
+  "brazilian-justice-reduces-sentences-for-dozens-of-bolsonaro-s-supporters": [
+   "2026-12-20T04:51:29.913662+00:00"
   ]
  },
  "days": {
@@ -9473,12 +9476,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1810
+  "2026-12-20": 1811
  },
- "last_ts": "2026-12-20T04:41:29.913447+00:00",
+ "last_ts": "2026-12-20T04:51:29.913662+00:00",
  "nogood": 0,
  "img_hashes": [
-  "79cc013c3c9c0bb566979e24c20ec0b5",
   "178183e12114acc397c7acbc286ce738",
   "ae3f4d8caede6b9606eec132d98d5b3c",
   "44f9acd7598f2876f9a670d9dafa95d8",
@@ -9537,6 +9539,7 @@
   "738f42ca2268d80a77f21b12e6a1d214",
   "cca40b331a3ee7b7b1b33fc203804232",
   "78c9d1c6e5a7e9a2133b1faa66cb324a",
-  "a10362b9c2be40ddc132c833b7d43c75"
+  "a10362b9c2be40ddc132c833b7d43c75",
+  "2bfab9defbb6c4e5a6740886fca0fcd3"
  ]
 }
