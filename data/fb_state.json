@@ -9479,6 +9479,9 @@
   ],
   "ekiti-monarch-urges-peaceful-2027-polls": [
    "2026-12-20T06:51:29.915571+00:00"
+  ],
+  "iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes": [
+   "2026-12-20T07:01:29.915743+00:00"
   ]
  },
  "days": {
@@ -9512,12 +9515,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1823
+  "2026-12-20": 1824
  },
- "last_ts": "2026-12-20T06:51:29.915571+00:00",
+ "last_ts": "2026-12-20T07:01:29.915743+00:00",
  "nogood": 0,
  "img_hashes": [
-  "213b690be393c433d89ed336c31c1c05",
   "15e48bba6d39be4203dbdd47b8af38c9",
   "1b683eec4d0e4e571ed30c8010e427cf",
   "ce1d136105e7ceaa3e67eb311fcb953d",
@@ -9576,6 +9578,7 @@
   "c9be7715a811c83df1606490a2fc7ee4",
   "69083f0275c2b9f61fc230cecd888a6b",
   "af57f8ca68baeda634f44b72bba0cfc1",
-  "89b0e10bc18b58012800912caa34b001"
+  "89b0e10bc18b58012800912caa34b001",
+  "d3ccd13f2738e088611f1c7babd61a3f"
  ]
 }
