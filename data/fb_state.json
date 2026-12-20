@@ -9707,6 +9707,9 @@
   ],
   "nnpc-seplat-donate-airstrip-three-aircraft-worth-6-16m-to-air-force": [
    "2026-12-20T19:41:29.928995+00:00"
+  ],
+  "2027-accord-endorses-tinubu-pledges-three-million-members": [
+   "2026-12-20T19:51:29.929148+00:00"
   ]
  },
  "days": {
@@ -9740,12 +9743,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1900
+  "2026-12-20": 1901
  },
- "last_ts": "2026-12-20T19:41:29.928995+00:00",
+ "last_ts": "2026-12-20T19:51:29.929148+00:00",
  "nogood": 0,
  "img_hashes": [
-  "202a92734ea608c4b8663e5bba6197c0",
   "bb341aea6b1a55acf0d572890a02a4f8",
   "4b9b86e07d0ea1fce5cb129347c4203c",
   "01c74c1d1695ded3997615a4a3afd7b6",
@@ -9804,6 +9806,7 @@
   "a7abf47da9daac8893e823ccd53a9fa9",
   "399baf21640232c2a71ac23293220019",
   "ab66e67b8176e5927be0cc44c75d0772",
-  "10bb8213c2d485e0a4bad712f12c73b8"
+  "10bb8213c2d485e0a4bad712f12c73b8",
+  "64305965fefbadbc24bb49154de73930"
  ]
 }
