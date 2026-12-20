@@ -9584,6 +9584,9 @@
   ],
   "hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies": [
    "2026-12-20T12:41:29.921859+00:00"
+  ],
+  "weakened-but-not-finished-lebanon-grapples-with-hezbollah-s-future": [
+   "2026-12-20T12:51:29.922041+00:00"
   ]
  },
  "days": {
@@ -9617,12 +9620,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1858
+  "2026-12-20": 1859
  },
- "last_ts": "2026-12-20T12:41:29.921859+00:00",
+ "last_ts": "2026-12-20T12:51:29.922041+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8413fb71c8026f0062118bfde49ddc11",
   "760b866c056d79a9d12fef6db06c9e0b",
   "36c523727a4533d6d777a793a8acc3d2",
   "ef5c16af762e524624f13b23eb407637",
@@ -9681,6 +9683,7 @@
   "fa60b2e8c0ed6ebb9b29988f344d54a3",
   "60531d074920dfd87c37101265bce938",
   "4ea73f1757f2024dd7d5b7e2f7647936",
-  "9f16b1f7eea2af28671b6b7a52fb13b3"
+  "9f16b1f7eea2af28671b6b7a52fb13b3",
+  "7217662637337278e73a611b297ba005"
  ]
 }
