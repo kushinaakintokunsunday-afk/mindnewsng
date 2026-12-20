@@ -9674,6 +9674,9 @@
   ],
   "2027-politics-watch-apc-s-vote-pledges-ndc-s-challenge-cdd-s-security-warning": [
    "2026-12-20T17:51:29.927116+00:00"
+  ],
+  "jordan-executes-nine-convicted-of-terrorist-crimes": [
+   "2026-12-20T18:01:29.927279+00:00"
   ]
  },
  "days": {
@@ -9707,12 +9710,11 @@
   "2026-12-17": 1511,
   "2026-12-18": 1637,
   "2026-12-19": 1781,
-  "2026-12-20": 1889
+  "2026-12-20": 1890
  },
- "last_ts": "2026-12-20T17:51:29.927116+00:00",
+ "last_ts": "2026-12-20T18:01:29.927279+00:00",
  "nogood": 0,
  "img_hashes": [
-  "af57f8ca68baeda634f44b72bba0cfc1",
   "89b0e10bc18b58012800912caa34b001",
   "d3ccd13f2738e088611f1c7babd61a3f",
   "c83bfb32a70f121f246de7fb7955168f",
@@ -9771,6 +9773,7 @@
   "e2510cad3caa50973851e4d863af6f3f",
   "68355e47c9c0f1cb9cac76c42136bc22",
   "452f65ca13aaa28b0d694eb9bb99bea2",
-  "451e067e25915494201e1ea9f7f46290"
+  "451e067e25915494201e1ea9f7f46290",
+  "db3c827770dac08c7c1a43beef1ab097"
  ]
 }
