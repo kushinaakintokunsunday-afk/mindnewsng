@@ -10070,6 +10070,9 @@
   ],
   "visa-free-africa-how-rwanda-seychelles-benin-and-the-gambia-are-leading-continen": [
    "2026-12-21T16:11:54.300384+00:00"
+  ],
+  "rubio-clears-way-to-deport-somali-refugees-without-permanent-residence": [
+   "2026-12-21T16:21:54.300591+00:00"
   ]
  },
  "days": {
@@ -10104,12 +10107,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2021
+  "2026-12-21": 2022
  },
- "last_ts": "2026-12-21T16:11:54.300384+00:00",
+ "last_ts": "2026-12-21T16:21:54.300591+00:00",
  "nogood": 0,
  "img_hashes": [
-  "24d106278319122ee007da5c18f33b96",
   "d6a9d549fab636197c2dbd8192a31716",
   "03be302b5fced83e25f42836c51681c2",
   "7c3513c6dab7d8cfb0e6282fb7792028",
@@ -10168,6 +10170,7 @@
   "738f42ca2268d80a77f21b12e6a1d214",
   "2d4ae657564b07c00bf766f0c6d32e7b",
   "8286b25ab0efc844a0e5ca96fee3ef7f",
-  "c8e26601368c6783481181ad511b40f2"
+  "c8e26601368c6783481181ad511b40f2",
+  "bd73bddf3f21a7aebaea9fdc6c090339"
  ]
 }
