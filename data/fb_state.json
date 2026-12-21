@@ -9932,6 +9932,9 @@
   ],
   "cyberattack-targets-libya-s-government-websites-disrupts-services": [
    "2026-12-21T08:31:54.292489+00:00"
+  ],
+  "yuletide-ekiti-students-stranded-as-travel-rush-hits-parks": [
+   "2026-12-21T08:41:54.292660+00:00"
   ]
  },
  "days": {
@@ -9966,12 +9969,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 1975
+  "2026-12-21": 1976
  },
- "last_ts": "2026-12-21T08:31:54.292489+00:00",
+ "last_ts": "2026-12-21T08:41:54.292660+00:00",
  "nogood": 0,
  "img_hashes": [
-  "452f65ca13aaa28b0d694eb9bb99bea2",
   "451e067e25915494201e1ea9f7f46290",
   "db3c827770dac08c7c1a43beef1ab097",
   "112ee645faffb4ecd73289864aac554d",
@@ -10030,6 +10032,7 @@
   "180b17acb2dece6967fab848bff52e55",
   "847b8c90b5183e34e8ab18f554d0b6c7",
   "2529331e54ce705512fc0adf42c19dbe",
-  "4f86f4e9ce29d00538d45c7cea02cf03"
+  "4f86f4e9ce29d00538d45c7cea02cf03",
+  "64c69a7f76615abfc9af19d96bc72f36"
  ]
 }
