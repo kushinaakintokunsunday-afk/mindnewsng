@@ -10109,6 +10109,9 @@
   ],
   "inec-to-ncc-ensure-no-polling-unit-result-is-delayed-due-to-network-failure": [
    "2026-12-21T18:31:54.302854+00:00"
+  ],
+  "nhia-records-24m-enrolments-nationwide-12-117-new-registrations-in-rivers": [
+   "2026-12-21T18:41:54.303007+00:00"
   ]
  },
  "days": {
@@ -10143,12 +10146,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2035
+  "2026-12-21": 2036
  },
- "last_ts": "2026-12-21T18:31:54.302854+00:00",
+ "last_ts": "2026-12-21T18:41:54.303007+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7dc6296d6aa1d1e253f1e65cf508c0e5",
   "e76835d08005047ad20bef07d151d622",
   "01a831cf6e55df9373c61ce0530cdbd0",
   "21b07f21222fe6d2d8d3177e4a77cbd5",
@@ -10207,6 +10209,7 @@
   "c380478427c79b8d6387d53dc4f72c15",
   "d7fb3adc2cf39c9aed4f14927acedfec",
   "0d20fde00b442796fa04db06ce1f5011",
-  "2f4d7c00ee26268d3fb6fa65da33c635"
+  "2f4d7c00ee26268d3fb6fa65da33c635",
+  "e758e66126765777e03c732dc7767bb5"
  ]
 }
