@@ -9881,6 +9881,9 @@
   ],
   "iraq-kurdish-authorities-reach-border-deal-amid-tensions": [
    "2026-12-21T05:41:54.289449+00:00"
+  ],
+  "election-related-activities-corporate-bulk-buying-drive-up-prices": [
+   "2026-12-21T05:51:54.289641+00:00"
   ]
  },
  "days": {
@@ -9915,12 +9918,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 1958
+  "2026-12-21": 1959
  },
- "last_ts": "2026-12-21T05:41:54.289449+00:00",
+ "last_ts": "2026-12-21T05:51:54.289641+00:00",
  "nogood": 0,
  "img_hashes": [
-  "723dd1e29c50028b99342db88f1f433d",
   "53efaccf10241b7ebaefd232aa81cccb",
   "2d4515cffc12d0871453f3d20234a808",
   "72a843545a3e030fe9aa62939644e101",
@@ -9979,6 +9981,7 @@
   "d1dd42cb91786c003213f6a41eaea943",
   "939faa04513939694a5501a19ff87a99",
   "cf35cee147f04863490921dce4de0ce0",
-  "a63bb6061198f09aa3f2b5a3d1e91863"
+  "a63bb6061198f09aa3f2b5a3d1e91863",
+  "e1138e415cd0ad789f1192f19dd0b664"
  ]
 }
