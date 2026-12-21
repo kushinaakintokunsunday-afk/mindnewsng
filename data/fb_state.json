@@ -10088,6 +10088,9 @@
   ],
   "uae-announces-3-categories-of-foreigners-eligible-for-5-year-abu-dhabi-green-vis": [
    "2026-12-21T17:11:54.301388+00:00"
+  ],
+  "only-2-african-countries-can-travel-to-europe-without-schengen-visa-full-list": [
+   "2026-12-21T17:21:54.301542+00:00"
   ]
  },
  "days": {
@@ -10122,12 +10125,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2027
+  "2026-12-21": 2028
  },
- "last_ts": "2026-12-21T17:11:54.301388+00:00",
+ "last_ts": "2026-12-21T17:21:54.301542+00:00",
  "nogood": 0,
  "img_hashes": [
-  "318bbef4ca2577b6e26de93652a0882b",
   "fa8f4395679cc8a68dafc4cc24bfb7e0",
   "4c720ec08be8af7476670e3d4331cbc7",
   "c92b4720a73ae399067ed2f00204aa77",
@@ -10186,6 +10188,7 @@
   "f65eeec360f54865a35d6755df56c973",
   "7090e96e49c3f6706188df195abb7b77",
   "5269acbd037b56d49caa58a777d6a658",
-  "462814c142c639906a6331c130e43d11"
+  "462814c142c639906a6331c130e43d11",
+  "994df426d4a333524f77f6ebdee5e320"
  ]
 }
