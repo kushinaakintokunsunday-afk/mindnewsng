@@ -3176,11 +3176,24 @@ function buildStaticPages() {
 
         <p><a href="index.html" class="btn">&larr; Back to Homepage</a></p>
 
+        <p id="redirect-hint" style="color:#02b290;font-weight:600"></p>
+
     </main>
 
     ${footer()}
 
     ${backToTopBtn()}
+
+    <script>/* Resolve renamed stories: map old slug -> current slug in data/redirects.json */
+(function(){try{
+  var m=location.pathname.match(/\\/(?:articles\\/)?([^\\/]+?)(?:\\.html)?$/);
+  if(!m)return;var slug=decodeURIComponent(m[1]);
+  fetch('/data/redirects.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(map){
+    if(!map)return;var t=map[slug];
+    if(t){document.getElementById('redirect-hint').textContent='Redirecting you to the story...';
+      location.replace(t.charAt(0)==='/'?t:'/articles/'+t+'.html');}
+  }).catch(function(){});
+}catch(e){}})();</script>
 
     <script src="js/main.js"></script>
 
@@ -3768,7 +3781,7 @@ function main() {
 
   // Static landing pages (ebooks)
 
-  const landingFiles = ['tiktok-viral-prompt-pack.html', 'rooted-praying.html', 'how-we-report.html', 'corrections.html', 'affiliate-disclosure.html'];
+  const landingFiles = ['tiktok-viral-prompt-pack.html', 'rooted-praying.html', 'World-Immigration-News.html', 'how-we-report.html', 'corrections.html', 'affiliate-disclosure.html'];
 
   for (const lf of landingFiles) {
 
