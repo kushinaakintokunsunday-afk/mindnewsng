@@ -9956,6 +9956,9 @@
   ],
   "2027-abiodun-kicks-off-senate-campaign-with-empowerment-drive": [
    "2026-12-21T09:51:54.293850+00:00"
+  ],
+  "ekiti-senator-lists-projects-seeks-second-term-mandate": [
+   "2026-12-21T10:01:54.294004+00:00"
   ]
  },
  "days": {
@@ -9990,12 +9993,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 1983
+  "2026-12-21": 1984
  },
- "last_ts": "2026-12-21T09:51:54.293850+00:00",
+ "last_ts": "2026-12-21T10:01:54.294004+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ab66e67b8176e5927be0cc44c75d0772",
   "10bb8213c2d485e0a4bad712f12c73b8",
   "64305965fefbadbc24bb49154de73930",
   "b06fd6b20204dac54056cb2498d76237",
@@ -10054,6 +10056,7 @@
   "963ff9d23739a3448dff5e9d08391a27",
   "0608bad24c9c0d8e2a98c54a04c9e73f",
   "01b2a5565bc828ffe1c48fbf8a6b1b88",
-  "104fe09ff46071c008333a7ac931b0fd"
+  "104fe09ff46071c008333a7ac931b0fd",
+  "0facbece32bfa6b67064979a6c8d2ab3"
  ]
 }
