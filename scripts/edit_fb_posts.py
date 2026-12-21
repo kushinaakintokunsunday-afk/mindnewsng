@@ -69,12 +69,30 @@ def inspect(value):
         print("comments failed:", e)
 
 
+def recent_posts(limit=300):
+    posts, url = [], f"{API}/{PAGE_ID}/posts?fields=id,message,created_time,permalink_url&limit=100&access_token={TOKEN}"
+    while url and len(posts) < limit:
+        d = http_json(url)
+        posts.extend(d.get("data", []))
+        url = (d.get("paging") or {}).get("next")
+    return posts
+
+
 def main():
     if not PAGE_ID or not TOKEN:
         print("FB_PAGE_ID / FB_PAGE_TOKEN missing")
         sys.exit(1)
     if "--inspect" in sys.argv:
         inspect(sys.argv[sys.argv.index("--inspect") + 1])
+        return
+    if "--grep" in sys.argv:
+        needle = sys.argv[sys.argv.index("--grep") + 1].lower()
+        for p in recent_posts():
+            msg = p.get("message") or ""
+            if needle in msg.lower():
+                print(f"ID {p['id']} {p.get('created_time')}")
+                print(msg)
+                print("---")
         return
     posts, url = [], f"{API}/{PAGE_ID}/posts?fields=id,message,created_time,permalink_url&limit=100&access_token={TOKEN}"
     while url and len(posts) < 300:
