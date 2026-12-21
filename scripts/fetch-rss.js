@@ -30,6 +30,30 @@ const RSS_FEEDS = [
 
   { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('nigeria (jobs abroad OR work visa OR relocation) when:7d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
 
+  // Opportunity feeds for Nigerians / Africans: visa openings, scholarships,
+
+  // work permits, sponsorship and relocation routes they can actually apply for.
+
+  // Visa openings for Nigerians / Africans
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(visa OR visas OR "visa-free" OR "visa free") (opportunities OR opens OR opening OR eligible OR requirements OR "how to apply" OR application) (Nigerians OR Africans OR Nigeria OR Africa) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  // Scholarships & fellowships for African students
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(scholarship OR scholarships OR fellowship OR "fully funded" OR grant) ("African students" OR Africans OR Nigerians OR Nigeria) (apply OR application OR deadline OR 2027) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  // Work permits, sponsorship & permanent residence
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("work permit" OR "work visa" OR "skilled worker visa" OR sponsorship OR "visa sponsorship" OR "permanent residence" OR residency OR relocation) (Nigeria OR Nigerians OR Africa OR Africans) (apply OR eligible OR opens OR requirements OR jobs OR opportunity) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  // Destination visa openings (Canada, UK, Australia, Europe, Gulf...)
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(Canada OR UK OR "United Kingdom" OR Australia OR Germany OR Italy OR UAE OR Dubai OR Ireland OR Portugal OR Saudi OR Qatar OR Europe) ("work visa" OR "work permit" OR "skilled worker" OR "permanent residence" OR sponsorship OR "visa opportunities") (Nigerians OR Africans OR Nigeria OR Africa) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  // Japa / relocation / work & study abroad opportunities
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(japa OR relocation OR relocate OR "work abroad" OR "jobs abroad" OR "study abroad") (Nigerians OR Africans) (visa OR permit OR scholarship OR opportunity OR openings OR apply) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
   { source: 'Google News', category: 'News',             url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('nigeria breaking news') + '&hl=en-NG&gl=NG&ceid=NG:en' },
 
   // Legit.ng mirror via Google News (their own RSS returns 403); English items only,

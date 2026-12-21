@@ -50,6 +50,47 @@ POLITICS_KW = ["politics", "election", "court", "governor", "candidate", "senato
 FALSE_POS = ["port harcourt", "port-harcourt"]
 
 
+# Immigration opportunities for Nigerians / Africans (visa openings,
+# scholarships, work permits, sponsorship, PR pathways). These are posted
+# BEFORE other auto-fetched stories so they never get buried under general news.
+OPPORTUNITY_RE = re.compile(
+    r"\b(visas?|visa[- ]free|work permits?|residence permits?|"
+    r"permanent residence|green card|citizenship|"
+    r"scholarships?|fellowships?|bursar(?:y|ies)|fully[- ]funded|"
+    r"sponsorship|sponsored|work visas?|skilled worker|shortage list|"
+    r"express entry|diversity visa|internships?|vacanc(?:y|ies)|"
+    r"work abroad|jobs abroad|study abroad|apply now|calls? for applications?|"
+    r"applications? (?:open|opens|now open)|opens? applications?|portal opens|"
+    r"registration opens|now open|"
+    r"opportunit(?:y|ies) (?:for|still open to|open to) (?:Nigerians?|Africans?))\b", re.I)
+# Crime / scam stories mention visas but are warnings, not opportunities.
+CRIME_RE = re.compile(
+    r"\b(fraud|fraudster|scam|scammer|arrest\w*|jailed?|sentenc\w*|remand\w*|"
+    r"defraud\w*|traffick\w*|smuggl\w*|suspect|nabbed|seized|fake|forg(?:e|ed|ery)|"
+    r"impersonat\w*|extort\w*|racket|victims?|tricked|duped)\b", re.I)
+SCHOLARSHIP_RE = re.compile(
+    r"\b(scholarships?|fellowships?|bursar(?:y|ies)|fully[- ]funded|"
+    r"study abroad|student visas?)\b", re.I)
+IMMIGRATION_RE = re.compile(
+    r"\b(visas?|immigrat\w*|work permits?|residence permits?|"
+    r"permanent residence|green card|citizenship|sponsor(?:ship|ed)?|"
+    r"skilled worker|shortage list|express entry|diversity visa|"
+    r"work abroad|jobs abroad|passport|deport\w*|asylum|refugee)\b", re.I)
+
+
+def is_opportunity(article):
+    """True when the headline is about a visa, scholarship, work permit or
+    similar opportunity Nigerians / Africans can act on (not visa-fraud news)."""
+    title = article.get("title") or ""
+    return bool(OPPORTUNITY_RE.search(title)) and not bool(CRIME_RE.search(title))
+
+
+def prioritize_opportunities(articles):
+    """Immigration-opportunity stories first, then everything else.
+    Python's sort is stable, so newest-first order inside each group is kept."""
+    return sorted(articles, key=lambda a: 0 if is_opportunity(a) else 1)
+
+
 def normalize_category(article):
     """Apply per-article overrides so category fixes persist across RSS regenerations."""
     slug = (article.get("slug") or article.get("id") or "").lower()
@@ -380,6 +421,8 @@ def fallback_card(title, category=""):
     if any(k in tlow for k in ("visa", "immigrat", "residen", "permit", "citizenship",
                                "asylum", "refugee", "migrant", "japa", "passport", "deport")):
         cat = "IMMIGRATION"
+    elif any(k in tlow for k in ("scholarship", "fellowship", "grant", "fully funded", "bursary")):
+        cat = "SCHOLARSHIP"
     fchip = font(34)
     tw = d.textbbox((0, 0), cat, font=fchip)[2]
     d.rounded_rectangle([60, 70, 60 + tw + 46, 130], radius=10, fill=(200, 30, 30))
@@ -452,7 +495,12 @@ def build_message(a):
         title = title[: -len(" - Check Below For Full Details")]
     url = a.get("url", "")
     cat = a.get("category", "")
-    tags = TAGS_BY_CAT.get(cat, "#NaijaNews #BreakingNews")
+    if SCHOLARSHIP_RE.search(title):
+        tags = "#Scholarships #StudyAbroad #FullyFunded #Opportunity #NaijaNews"
+    elif IMMIGRATION_RE.search(title) or OPPORTUNITY_RE.search(title):
+        tags = "#Visa #Immigration #WorkAbroad #Japa #Opportunity #NaijaNews"
+    else:
+        tags = TAGS_BY_CAT.get(cat, "#NaijaNews #BreakingNews")
     # Link goes in the caption (post_photo appends it); the first comment is
     # still attempted, and takes over automatically if Meta ever allows it.
     msg = (f"\U0001f6a8 {title} .... - Check Below For Full Details\n\n"
@@ -690,7 +738,11 @@ def main():
             print(f"FAILED (queue) {aid}: {e}")
 
     # ---------- 2. auto-fetched articles ----------
-    arts = fetch_articles()
+    # Opportunity stories (visa openings, scholarships, work permits) go first;
+    # newest-first order is preserved within each group.
+    arts = prioritize_opportunities(fetch_articles())
+    opp_count = sum(1 for a in arts if is_opportunity(a))
+    print(f"auto candidates: {len(arts)} ({opp_count} opportunity stories prioritised)")
     for a in arts:
         left, quota = quota_left()
         if left <= 0 or quota <= 0:
