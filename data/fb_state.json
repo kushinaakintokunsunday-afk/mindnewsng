@@ -10154,6 +10154,9 @@
   ],
   "tinubu-wife-arrive-at-eagle-square-for-apc-rally": [
    "2026-12-21T21:01:54.305342+00:00"
+  ],
+  "osun-monarch-raises-alarm-over-dying-cultural-values-condemns-crazy-jeans": [
+   "2026-12-21T21:11:54.305492+00:00"
   ]
  },
  "days": {
@@ -10188,12 +10191,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2050
+  "2026-12-21": 2051
  },
- "last_ts": "2026-12-21T21:01:54.305342+00:00",
+ "last_ts": "2026-12-21T21:11:54.305492+00:00",
  "nogood": 0,
  "img_hashes": [
-  "39d08154c4157aa66b6541f8bd819d1e",
   "45dc37b20363d7623d09626efee05390",
   "d72c8fbbbcbf5a1a25acd0c44edbc398",
   "d0bb272b4b18a3fb9d85fdffae13374a",
@@ -10252,6 +10254,7 @@
   "7ad7263097224ee099fd6bdd201af824",
   "705d0eb713fee971685c6346b01a9793",
   "0cc82b54c0878b86a2d2b23a09ce7a06",
-  "b535d747c43d6e1281ff6d7e8dcc935f"
+  "b535d747c43d6e1281ff6d7e8dcc935f",
+  "2534fd9ea012ca457ac1ce82641c69f8"
  ]
 }
