@@ -9866,6 +9866,9 @@
   ],
   "atiku-apc-react-to-bloomberg-s-projection-of-nigeria-s-2027-presidential-poll-ou": [
    "2026-12-21T04:51:54.288599+00:00"
+  ],
+  "editorial-taraba-s-blind-spot-murbai-children-need-help-now": [
+   "2026-12-21T05:01:54.288752+00:00"
   ]
  },
  "days": {
@@ -9900,12 +9903,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 1953
+  "2026-12-21": 1954
  },
- "last_ts": "2026-12-21T04:51:54.288599+00:00",
+ "last_ts": "2026-12-21T05:01:54.288752+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2d9cd212922195809fae5e9257e7d730",
   "e27503e6399616a609584d21da263d65",
   "04bad7b12ddd5490955aa7186fd3a6c2",
   "fb66134fea5a0bac1c368061c691cac3",
@@ -9964,6 +9966,7 @@
   "d0bb272b4b18a3fb9d85fdffae13374a",
   "3c342443e8212350ac2535a14a25f8a1",
   "86acfe1389206e6577dd4fed081b4792",
-  "6caf48fbc6c5fd6400cdc8850902a41b"
+  "6caf48fbc6c5fd6400cdc8850902a41b",
+  "83317684b9b8baf0abfad52c1114c305"
  ]
 }
