@@ -10130,6 +10130,9 @@
   ],
   "gov-sani-presents-budget-proposal-990-5bn-to-kaduna-assembly": [
    "2026-12-21T19:41:54.303990+00:00"
+  ],
+  "2027-politics-watch-accord-backs-tinubu-atiku-faces-nomination-uncertainty": [
+   "2026-12-21T19:51:54.304167+00:00"
   ]
  },
  "days": {
@@ -10164,12 +10167,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2042
+  "2026-12-21": 2043
  },
- "last_ts": "2026-12-21T19:41:54.303990+00:00",
+ "last_ts": "2026-12-21T19:51:54.304167+00:00",
  "nogood": 0,
  "img_hashes": [
-  "32e85cca8f4d76e38b47eb1bc383870b",
   "9aebd09a751476921824b5f4d0fe6896",
   "5700182a7260615c3d3cd58205f62a04",
   "8f1178dff713a8f42bab98f26ef8884d",
@@ -10228,6 +10230,7 @@
   "e9d72c918925986084ed5103e6f0f609",
   "590688cdec1234d918ed67d44f97df71",
   "2a76c9a3a2a58c61eea327c4ead89b02",
-  "0efacdeda54a721a0fdf9891e9fb2942"
+  "0efacdeda54a721a0fdf9891e9fb2942",
+  "2add284906119d4e654e9d464d83accb"
  ]
 }
