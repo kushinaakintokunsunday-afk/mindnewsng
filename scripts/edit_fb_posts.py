@@ -48,10 +48,26 @@ def graph(path, data=None, method="GET"):
     return http_json(f"{API}/{path}", data=data, method=method)
 
 
+def inspect(value):
+    """Read-only: print one post's caption for a URL or id."""
+    m = re.search(r"(\d{6,})/(?:posts|videos)/(\d+)", value) or re.search(r"story_fbid=(\d+)", value)
+    if m and m.lastindex == 2:
+        pid = f"{m.group(1)}_{m.group(2)}"
+    elif m:
+        pid = f"{PAGE_ID}_{m.group(1)}"
+    else:
+        pid = value.strip()
+    d = graph(pid, data={"fields": "id,message,created_time,permalink_url"})
+    print(json.dumps(d, indent=1, ensure_ascii=False))
+
+
 def main():
     if not PAGE_ID or not TOKEN:
         print("FB_PAGE_ID / FB_PAGE_TOKEN missing")
         sys.exit(1)
+    if "--inspect" in sys.argv:
+        inspect(sys.argv[sys.argv.index("--inspect") + 1])
+        return
     posts, url = [], f"{API}/{PAGE_ID}/posts?fields=id,message,created_time,permalink_url&limit=100&access_token={TOKEN}"
     while url and len(posts) < 300:
         d = http_json(url)

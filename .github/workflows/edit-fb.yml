@@ -6,6 +6,9 @@ on:
       dry_run:
         description: "Dry run (show matches, change nothing)? true/false"
         default: "true"
+      inspect:
+        description: "Optional: Facebook post URL or id to inspect (read-only)"
+        default: ""
 
 permissions:
   contents: read
@@ -23,5 +26,9 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |-
-          python scripts/edit_fb_posts.py \
-            $( [ "${{ github.event.inputs.dry_run || 'true' }}" = "true" ] && echo "--dry-run" )
+          if [ -n "${{ github.event.inputs.inspect }}" ]; then
+            python scripts/edit_fb_posts.py --inspect "${{ github.event.inputs.inspect }}"
+          else
+            python scripts/edit_fb_posts.py \
+              $( [ "${{ github.event.inputs.dry_run || 'true' }}" = "true" ] && echo "--dry-run" )
+          fi
