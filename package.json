@@ -4,8 +4,9 @@
   "description": "Mindnewsng - Nigerian News Site with automated RSS feed and static page generation",
   "scripts": {
     "fetch": "node scripts/fetch-rss.js",
+    "repair": "node scripts/repair_articles.js",
     "build": "node scripts/build.js",
-    "generate": "npm run fetch && npm run build",
+    "generate": "npm run fetch && npm run repair && npm run build",
     "dev": "npm run build && python -m http.server 8000 --directory public"
   },
   "keywords": [],

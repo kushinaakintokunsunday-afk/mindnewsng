@@ -310,6 +310,9 @@ def is_usable_image_url(url):
     low = url.lower()
     if any(x in low for x in ("youtube.com", "youtu.be", "placehold.co")):
         return False
+    # a vector/text card is not a real photo - Facebook photo posts need a raster
+    if low.split("?")[0].endswith(".svg"):
+        return False
     if re.search(r"/(logo|banner|avatar|icon|sprite|share)[/\-_.]", low):
         return False
     return True
