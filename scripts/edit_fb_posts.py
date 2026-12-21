@@ -59,6 +59,12 @@ def inspect(value):
         pid = value.strip()
     d = graph(pid, data={"fields": "id,message,created_time,permalink_url"})
     print(json.dumps(d, indent=1, ensure_ascii=False))
+    try:
+        c = graph(f"{pid}/comments", data={"fields": "message,created_time", "limit": 20})
+        for item in c.get("data", []):
+            print("COMMENT:", item.get("message"))
+    except Exception as e:
+        print("comments failed:", e)
 
 
 def main():
