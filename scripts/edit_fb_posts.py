@@ -24,6 +24,8 @@ FIXES = {
         "https://mindnewsng.com/articles/fg-google-announce-100-000-ai-tech-scholarships-under-3mtt-from-january-2027.html",
     "US resumes immigrant visa issuance for 75 countries":
         "https://mindnewsng.com/World-Immigration-News.html",
+    "While many Africans struggle to secure Schengen visas":
+        "https://mindnewsng.com/articles/only-2-african-countries-can-travel-to-europe-without-schengen-visa-full-list.html",
 }
 
 
@@ -86,11 +88,18 @@ def main():
         for frag, newurl in FIXES.items():
             if frag.lower() in msg.lower():
                 urls = re.findall(r"https?://[^\s]+", msg)
-                old = next((u for u in urls if "mindnewsng.com" not in u), "")
-                if not old:
-                    print(f"skip {p['id']}: no external url in caption")
+                if newurl in msg:
+                    print(f"skip {p['id']}: already links {newurl}")
                     break
-                newmsg = msg.replace(old, newurl)
+                old = next((u for u in urls if "mindnewsng.com" not in u), "")
+                if old:
+                    newmsg = msg.replace(old, newurl)
+                elif not urls:
+                    # caption has no link at all - append one, keep the text as is
+                    newmsg = msg.rstrip() + f"\n\n\U0001F449 Full story here: {newurl}"
+                else:
+                    print(f"skip {p['id']}: caption already has a mindnewsng link only")
+                    break
                 print(f"--- {p['id']} {p.get('created_time')}")
                 print(f"    old: {old}")
                 print(f"    new: {newurl}")
