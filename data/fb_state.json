@@ -9893,6 +9893,9 @@
   ],
   "copper-mine-in-chile-still-spilling-contaminated-water-into-river": [
    "2026-12-21T06:21:54.290218+00:00"
+  ],
+  "harmattan-airlines-face-losses-brand-damage-over-flight-disruptions": [
+   "2026-12-21T06:31:54.290376+00:00"
   ]
  },
  "days": {
@@ -9927,12 +9930,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 1962
+  "2026-12-21": 1963
  },
- "last_ts": "2026-12-21T06:21:54.290218+00:00",
+ "last_ts": "2026-12-21T06:31:54.290376+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1211fd3d62b4014362a52fd7ea5cb525",
   "a45c2f5b61de0c08de6f7e18d8fe81ec",
   "9afab8da4a32e00eaf04af28ceb6bec9",
   "1380bf58ed465912ed0f74870ba8200d",
@@ -9991,6 +9993,7 @@
   "e1138e415cd0ad789f1192f19dd0b664",
   "4873957efbbb7fe7d00f63792867de6c",
   "1f4f4ed22329d0a4d1dc3f696c86e57f",
-  "74b4ace6f7ac9e0670d513a427e18589"
+  "74b4ace6f7ac9e0670d513a427e18589",
+  "f20635b8d8fa03cc86021479aa0e4f57"
  ]
 }
