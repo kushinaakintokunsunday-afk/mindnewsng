@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Immigration News — Live Headlines</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230b57d0'/%3E%3Ccircle cx='50' cy='50' r='25' fill='none' stroke='white' stroke-width='7'/%3E%3Cpath d='M25 50h50M50 25v50' stroke='white' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --surface: #ffffff;
+    --surface-2: #eef2f6;
+    --text: #1a1a1a;
+    --muted: #5b6672;
+    --border: #d9dee3;
+    --accent: #0b57d0;
+    --accent-soft: #e8f0fe;
+    --warn-bg: #fff8e1;
+    --warn-border: #f0d48a;
+    --ok: #12805c;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 8px 24px rgba(16, 24, 40, .06);
+    --radius: 12px;
+  }
+  html[data-theme="dark"] {
+    --bg: #0f1419;
+    --surface: #161c23;
+    --surface-2: #1d252e;
+    --text: #e7edf3;
+    --muted: #9aa8b6;
+    --border: #2a3542;
+    --accent: #7aa7ff;
+    --accent-soft: #1b2a44;
+    --warn-bg: #2a2413;
+    --warn-border: #5c4d1f;
+    --ok: #3ddc97;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    margin: 0;
+    padding: 28px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 1180px; margin: 0 auto; }
+
+  /* ---------- header ---------- */
+  .top {
+    display: flex; flex-wrap: wrap; gap: 16px;
+    align-items: flex-start; justify-content: space-between;
+    margin-bottom: 22px;
+  }
+  h1 { font-size: 27px; margin: 0 0 6px; letter-spacing: -.4px; }
+  .sub { color: var(--muted); margin: 0; font-size: 14px; }
+  .controls { display: flex; gap: 8px; align-items: center; }
+
+  button {
+    font: inherit; cursor: pointer; border-radius: 9px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+    padding: 9px 14px; transition: background .15s, border-color .15s, transform .1s;
+  }
+  button:hover { background: var(--surface-2); }
+  button:active { transform: translateY(1px); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  .btn-primary:hover { filter: brightness(1.07); background: var(--accent); }
+  .btn-primary:disabled { opacity: .6; cursor: progress; }
+  .icon-btn { padding: 9px 11px; line-height: 1; }
+
+  /* ---------- toolbar ---------- */
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    align-items: center; justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    border-radius: 999px; padding: 8px 15px; font-size: 14px; font-weight: 600;
+    background: var(--surface); color: var(--muted);
+    border: 1px solid var(--border);
+  }
+  .chip:hover { color: var(--text); }
+  .chip[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: #fff;
+  }
+  .chip .n {
+    font-weight: 400; opacity: .75; margin-left: 6px; font-size: 12px;
+  }
+
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  #filter {
+    font: inherit; font-size: 14px; padding: 9px 13px; min-width: 210px;
+    border-radius: 9px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text);
+  }
+  #filter:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .toggle {
+    display: inline-flex; gap: 7px; align-items: center;
+    font-size: 13px; color: var(--muted); cursor: pointer; user-select: none;
+    padding: 8px 12px; border-radius: 9px; border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .toggle input { accent-color: var(--accent); margin: 0; cursor: pointer; }
+  #updated { font-size: 12.5px; color: var(--muted); }
+
+  /* ---------- status line ---------- */
+  .status {
+    display: none; align-items: center; gap: 9px;
+    font-size: 13.5px; color: var(--muted);
+    margin: 0 0 14px; padding: 10px 14px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  .status.show { display: flex; }
+  .status.error { color: #b3261e; border-color: #e6b3b0; background: var(--warn-bg); }
+  html[data-theme="dark"] .status.error { color: #ffb4ab; border-color: #6b3a37; }
+  .status .grow { flex: 1; }
+  .spinner {
+    width: 14px; height: 14px; border-radius: 50%; flex: 0 0 auto;
+    border: 2px solid var(--border); border-top-color: var(--accent);
+    animation: spin .8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--ok);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 22%, transparent);
+    flex: 0 0 auto;
+  }
+
+  /* ---------- headline grid ---------- */
+  .grid {
+    display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+  a.card {
+    display: flex; flex-direction: column; gap: 10px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 15px 17px;
+    text-decoration: none; color: inherit;
+    box-shadow: var(--shadow);
+    transition: border-color .15s, transform .12s, box-shadow .15s;
+  }
+  a.card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(16,24,40,.07), 0 14px 30px rgba(16,24,40,.12);
+  }
+  a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .card-head { display: flex; align-items: center; gap: 8px; }
+  .badge {
+    width: 26px; height: 26px; flex: 0 0 auto; border-radius: 7px;
+    display: grid; place-items: center;
+    font-size: 12px; font-weight: 700; color: #fff;
+    background: var(--accent);
+  }
+  .src {
+    font-size: 12px; font-weight: 600; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .04em;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .title {
+    font-size: 15.5px; font-weight: 600; line-height: 1.38;
+    color: var(--text);
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  a.card:hover .title { color: var(--accent); }
+  .card-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 8px; margin-top: auto;
+    font-size: 12px; color: var(--muted);
+  }
+  .stale-tag {
+    font-size: 11px; font-weight: 700; color: #8a6d00;
+    background: var(--warn-bg); border: 1px solid var(--warn-border);
+    padding: 2px 7px; border-radius: 999px;
+  }
+  html[data-theme="dark"] .stale-tag { color: #ffd66b; }
+
+  /* ---------- opportunity badge / toggle ---------- */
+  .opp-tag {
+    font-size: 10.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+    color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--ok) 38%, transparent);
+    padding: 2px 8px; border-radius: 999px; margin-left: auto; white-space: nowrap;
+  }
+  .chip.toggle-chip { background: var(--surface); color: var(--muted); font-size: 13.5px; }
+  .chip.toggle-chip[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: #fff; }
+
+  /* ---------- skeletons ---------- */
+  .skel {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 15px 17px; min-height: 118px;
+  }
+  .skel div {
+    height: 11px; border-radius: 6px; margin-bottom: 10px;
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--border) 37%, var(--surface-2) 63%);
+    background-size: 400% 100%;
+    animation: shimmer 1.4s ease-in-out infinite;
+  }
+  .skel div:nth-child(1) { width: 32%; height: 9px; }
+  .skel div:nth-child(2) { width: 92%; }
+  .skel div:nth-child(3) { width: 76%; }
+  .skel div:nth-child(4) { width: 44%; height: 9px; margin-bottom: 0; }
+  @keyframes shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
+
+  .empty {
+    grid-column: 1 / -1; text-align: center; padding: 42px 20px;
+    color: var(--muted); background: var(--surface);
+    border: 1px dashed var(--border); border-radius: var(--radius);
+  }
+
+  /* ---------- lower sections ---------- */
+  .section { margin-top: 34px; }
+  h2 {
+    font-size: 15px; text-transform: uppercase; letter-spacing: .07em;
+    color: var(--muted); margin: 0 0 12px; font-weight: 700;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    display: block; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 16px; text-decoration: none;
+    color: var(--accent); font-weight: 600; font-size: 14px; min-width: 190px;
+    transition: background .15s, border-color .15s;
+  }
+  .links a:hover { background: var(--accent-soft); border-color: var(--accent); }
+  .links a span {
+    display: block; font-weight: 400; color: var(--muted);
+    font-size: 12.5px; margin-top: 3px;
+  }
+  .alerts {
+    background: var(--warn-bg); border: 1px solid var(--warn-border);
+    border-radius: var(--radius); padding: 16px 22px; max-width: 800px;
+    font-size: 14px;
+  }
+  .alerts ol { margin: 6px 0 4px 18px; padding: 0; }
+  .alerts li { margin: 7px 0; line-height: 1.5; }
+  code {
+    background: var(--surface-2); padding: 1px 6px; border-radius: 5px;
+    font-size: 12.5px; border: 1px solid var(--border);
+  }
+  footer {
+    margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border);
+    font-size: 12px; color: var(--muted); line-height: 1.6;
+  }
+  @media (max-width: 560px) {
+    body { padding: 18px 14px 48px; }
+    h1 { font-size: 22px; }
+    #filter { min-width: 0; width: 100%; }
+    .meta { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div>
+      <h1>&#127758; World Immigration News</h1>
+      <p class="sub">Immigration news and opportunities Nigerians &amp; Africans can take advantage of &mdash; updated automatically.</p>
+    </div>
+    <div class="controls">
+      <button id="themeBtn" class="icon-btn" type="button" title="Switch light / dark" aria-label="Switch light or dark theme">&#127769;</button>
+      <button id="refreshBtn" class="btn-primary" type="button">&#8635; Refresh</button>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="chips" id="chips" role="group" aria-label="Choose a country or topic"></div>
+    <div class="meta">
+      <input id="filter" type="search" placeholder="Filter headlines&hellip;" aria-label="Filter headlines">
+      <button id="oppBtn" class="chip toggle-chip" type="button" aria-pressed="false"
+              title="Show only headlines about visas, scholarships, jobs, permits or applications">&#127919; Opportunities only</button>
+      <label class="toggle" title="Reload headlines every 15 minutes">
+        <input type="checkbox" id="auto" checked> Auto 15m
+      </label>
+      <span id="updated"></span>
+    </div>
+  </div>
+
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <main id="list" class="grid" aria-label="Headlines"></main>
+
+  <section class="section">
+    <h2>&#128188; Official Visa &amp; Migration Portals (Apply Only Here)</h2>
+    <div class="links">
+      <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada.html" target="_blank" rel="noopener">Canada &mdash; IRCC<span>Express Entry, PNP &amp; permanent residence</span></a>
+      <a href="https://www.gov.uk/skilled-worker-visa" target="_blank" rel="noopener">UK &mdash; Skilled Worker Visa<span>Official UK work visa rules</span></a>
+      <a href="https://dvprogram.state.gov/" target="_blank" rel="noopener">USA &mdash; Diversity Visa (DV Lottery)<span>Official green card lottery entry</span></a>
+      <a href="https://travel.state.gov/content/travel/en/us-visas.html" target="_blank" rel="noopener">USA &mdash; Travel.State.Gov Visas<span>Official US visa information</span></a>
+      <a href="https://www.make-it-in-germany.com/en/" target="_blank" rel="noopener">Germany &mdash; Make it in Germany<span>Work visas &amp; job search portal</span></a>
+      <a href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing" target="_blank" rel="noopener">Australia &mdash; Home Affairs Visas<span>Skilled &amp; work visa list</span></a>
+      <a href="https://icp.gov.ae/en/" target="_blank" rel="noopener">UAE &mdash; ICP<span>Official residency &amp; visa authority</span></a>
+      <a href="https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/" target="_blank" rel="noopener">Ireland &mdash; Employment Permits<span>Critical Skills &amp; general work permits</span></a>
+      <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/come-canada-tool.html" target="_blank" rel="noopener">Canada &mdash; Come to Canada tool<span>Check your eligibility</span></a>
+      <a href="https://immigration.gov.ng/" target="_blank" rel="noopener">Nigeria &mdash; NIS<span>Passport &amp; travel document services</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>&#127891; Scholarships &amp; Study Abroad</h2>
+    <div class="links">
+      <a href="https://www.chevening.org/" target="_blank" rel="noopener">Chevening Scholarships<span>Fully funded UK master's &mdash; open to Nigerians</span></a>
+      <a href="https://cscuk.fcdo.gov.uk/scholarships/" target="_blank" rel="noopener">Commonwealth Scholarships<span>Fully funded UK study for Africans</span></a>
+      <a href="https://www.daad.de/en/studying-in-germany/scholarships/" target="_blank" rel="noopener">DAAD Scholarships<span>Study &amp; research in Germany</span></a>
+      <a href="https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en" target="_blank" rel="noopener">Erasmus Mundus<span>Fully funded master's across Europe</span></a>
+      <a href="https://mastercardfdn.org/en/what-we-do/education/mastercard-foundation-scholars-program/" target="_blank" rel="noopener">Mastercard Foundation Scholars<span>Scholarships for young Africans</span></a>
+      <a href="https://www.campusfrance.org/en/scholarships" target="_blank" rel="noopener">Campus France Scholarships<span>Study in France &amp; funding</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>&#127915; Big News Websites</h2>
+    <div class="links">
+      <a href="https://www.bbc.com/news/world" target="_blank" rel="noopener">BBC World News<span>World stories, including migration</span></a>
+      <a href="https://www.aljazeera.com/" target="_blank" rel="noopener">Al Jazeera<span>World &amp; migration stories</span></a>
+      <a href="https://apnews.com/hub/immigration" target="_blank" rel="noopener">AP News Immigration<span>US &amp; world immigration hub</span></a>
+      <a href="https://www.dw.com/en/top-stories/s-9097" target="_blank" rel="noopener">DW News<span>Germany &amp; Europe migration coverage</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>&#127963; Official Organisations</h2>
+    <div class="links">
+      <a href="https://www.iom.int/" target="_blank" rel="noopener">IOM<span>UN migration agency</span></a>
+      <a href="https://www.unhcr.org/" target="_blank" rel="noopener">UNHCR<span>UN refugee agency</span></a>
+      <a href="https://www.uscis.gov/" target="_blank" rel="noopener">USCIS (USA)<span>Official US immigration service</span></a>
+      <a href="https://www.canada.ca/en/immigration-refugees-citizenship.html" target="_blank" rel="noopener">IRCC (Canada)<span>Official Canadian immigration</span></a>
+      <a href="https://www.gov.uk/government/organisations/home-office" target="_blank" rel="noopener">UK Home Office<span>Official UK visa authority</span></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>&#9993;&#65038; Get Opportunity Alerts by Email (Free)</h2>
+    <div class="alerts">
+      <ol>
+        <li>Open <a href="https://www.google.com/alerts" target="_blank" rel="noopener">google.com/alerts</a> and sign in with your Google/Gmail account.</li>
+        <li>Type a topic, for example <code>visa opportunities for Nigerians</code>, then click <b>Create alert</b>.</li>
+        <li>Add more topics: <code>UK visa for Nigerians</code>, <code>Canada PR draw</code>, <code>fully funded scholarships for African students</code>, <code>work visa sponsorship Nigeria</code>, <code>US diversity visa</code>, <code>Italy work visa for Africans</code>.</li>
+        <li>Google will email you new opportunities every day. No need to search again.</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    Headlines are pulled from Google News and shown here for convenience. Every card links to the original
+    publisher &mdash; always confirm visa rules, fees and deadlines on the official government portal before you apply or pay anyone.
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ------------------------------------------------------------------ *
+   *  Configuration
+   * ------------------------------------------------------------------ */
+  // Every query is aimed at opportunities Nigerians and other Africans can act on:
+  // work visas, PR pathways, scholarships, sponsorship jobs, relocation schemes.
+  var TOPICS = [
+    { id: "opportunities", label: "Opportunities",       icon: "&#127758;", q: "(visa OR immigration OR relocation OR scholarship) opportunities for Nigerians Africans when:14d" },
+    { id: "usa",           label: "USA",                 icon: "&#127482;&#127480;", q: "US visa opportunities for Nigerians Africans when:14d" },
+    { id: "uk",            label: "UK",                  icon: "&#127468;&#127463;", q: "UK visa opportunities for Nigerians when:14d" },
+    { id: "canada",        label: "Canada",              icon: "&#127464;&#127462;", q: "Canada immigration opportunities for Nigerians when:14d" },
+    { id: "australia",     label: "Australia",           icon: "&#127462;&#127482;", q: "Australia visa opportunities for Nigerians Africans when:14d" },
+    { id: "europe",        label: "Europe / Schengen",   icon: "&#127466;&#127482;", q: "Schengen Europe work visa opportunities for Africans when:14d" },
+    { id: "uae",           label: "Dubai / UAE",         icon: "&#127462;&#127466;", q: "Dubai UAE work visa opportunities for Nigerians when:14d" },
+    { id: "study",         label: "Scholarships & Study", icon: "&#127891;", q: "fully funded scholarships for African students when:14d" },
+    { id: "work",          label: "Jobs & Sponsorship",  icon: "&#128188;", q: "work visa sponsorship jobs abroad for Nigerians when:14d" },
+    { id: "japa",          label: "Japa & Relocation",   icon: "&#9992;&#65039;", q: "japa relocation abroad Nigerians immigration when:14d" }
+  ];
+
+  // Nigerian edition of Google News so results skew towards news Nigerians can use.
+  var FEED = function (q) {
+    return "https://news.google.com/rss/search?q=" + encodeURIComponent(q) +
+           "&hl=en-NG&gl=NG&ceid=NG:en";
+  };
+
+  // A headline counts as an "opportunity" if it talks about something actionable.
+  var OPPORTUNITY_RE = /\b(visa|visas|work permit|residence permit|permit|opportunit(?:y|ies)|apply|application|applications|opens?|opening|deadline|recruit(?:s|ing|ment)?|hiring|jobs?|sponsor(?:ship|ed|s)?|fellowship|grants?|green card|permanent residence|residency|citizenship|study|student|admission|pathway|programme|program|internship|training|lottery|diversity visa|relocat(?:e|ion|ing)|japa|abroad|migrat(?:e|ion|ing)|window|waiver|resumes?|eligib(?:le|ility)|invites?|calls? for|scholarships?|fully funded|work visa|work abroad)\b/i;
+
+  // Tried in order until one answers. rss2json works from file:// pages
+  // because it echoes "Access-Control-Allow-Origin: null".
+  var RELAYS = [
+    {
+      name: "rss2json",
+      url: function (u) {
+        return "https://api.rss2json.com/v1/api.json?count=30&rss_url=" + encodeURIComponent(u);
+      },
+      kind: "json"
+    },
+    {
+      name: "allorigins",
+      url: function (u) { return "https://api.allorigins.win/raw?url=" + encodeURIComponent(u); },
+      kind: "xml"
+    },
+    {
+      name: "codetabs",
+      url: function (u) { return "https://api.codetabs.com/v1/proxy?quest=" + encodeURIComponent(u); },
+      kind: "xml"
+    },
+    {
+      // Last resort: r.jina.ai reads the RSS feed and returns it as plain
+      // markdown text with CORS enabled (works from file:// pages too).
+      name: "jina",
+      url: function (u) { return "https://r.jina.ai/" + u; },
+      kind: "md"
+    }
+  ];
+
+  var CACHE_PREFIX = "win.cache.v3.";
+  var CACHE_TTL = 10 * 60 * 1000;      // reuse cached headlines for 10 minutes
+  var AUTO_MS = 15 * 60 * 1000;        // auto refresh interval
+  var TIMEOUT = 14000;
+
+  /* ------------------------------------------------------------------ *
+   *  Small helpers
+   * ------------------------------------------------------------------ */
+  var $ = function (id) { return document.getElementById(id); };
+  var chipsEl = $("chips"), listEl = $("list"), statusEl = $("status"),
+      updatedEl = $("updated"), filterEl = $("filter"), autoEl = $("auto"),
+      oppBtn = $("oppBtn"),
+      refreshBtn = $("refreshBtn"), themeBtn = $("themeBtn");
+
+  function store(key, value) {
+    try {
+      if (value === undefined) return localStorage.getItem(key);
+      localStorage.setItem(key, value);
+    } catch (e) { /* private mode or storage full */ }
+    return null;
+  }
+  function storeJSON(key, value) {
+    try {
+      if (value === undefined) {
+        var raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : null;
+      }
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch (e) { /* ignore */ }
+    return null;
+  }
+
+  function fetchWithTimeout(url, ms) {
+    var ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, ms || TIMEOUT);
+    return fetch(url, { signal: ctrl ? ctrl.signal : undefined })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res;
+      })
+      .finally(function () { clearTimeout(timer); });
+  }
+
+  function stripTags(s) {
+    return String(s || "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ")
+      .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+      .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+  }
+
+  function timeAgo(value) {
+    var d = value ? new Date(value) : null;
+    if (!d || isNaN(d.getTime())) return "";
+    var secs = Math.round((Date.now() - d.getTime()) / 1000);
+    if (secs < 0) secs = 0;
+    if (secs < 60) return "just now";
+    var mins = Math.round(secs / 60);
+    if (mins < 60) return mins + (mins === 1 ? " minute ago" : " minutes ago");
+    var hrs = Math.round(mins / 60);
+    if (hrs < 24) return hrs + (hrs === 1 ? " hour ago" : " hours ago");
+    var days = Math.round(hrs / 24);
+    if (days < 7) return days + (days === 1 ? " day ago" : " days ago");
+    return d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+  }
+
+  function initials(publisher) {
+    var words = String(publisher || "?").replace(/^(www\.|the\s+)/i, "").split(/[\s.\-–—|]+/);
+    var out = "";
+    for (var i = 0; i < words.length && out.length < 2; i++) {
+      if (words[i]) out += words[i][0].toUpperCase();
+    }
+    return out || "?";
+  }
+
+  function hueFor(text) {
+    var h = 0;
+    for (var i = 0; i < text.length; i++) h = (h * 31 + text.charCodeAt(i)) % 360;
+    return h;
+  }
+
+  /* ------------------------------------------------------------------ *
+   *  Parsing
+   * ------------------------------------------------------------------ */
+  function normalise(raw) {
+    var title = stripTags(raw.title);
+    var publisher = stripTags(raw.publisher);
+    if (!publisher && title.indexOf(" - ") > -1) {
+      publisher = title.slice(title.lastIndexOf(" - ") + 3).trim();
+    }
+    if (publisher && title.slice(-(publisher.length + 3)) === " - " + publisher) {
+      title = title.slice(0, -(publisher.length + 3)).trim();
+    }
+    return {
+      title: title,
+      link: raw.link || "",
+      publisher: publisher || "Google News",
+      date: raw.date || ""
+    };
+  }
+
+  function parseJsonFeed(data) {
+    if (!data || data.status !== "ok" || !Array.isArray(data.items)) {
+      throw new Error("relay reported " + (data && data.status ? data.status : "no items"));
+    }
+    return data.items.map(function (it) {
+      var m = /<font[^>]*>([^<]+)<\/font>/i.exec(it.description || "");
+      return normalise({
+        title: it.title,
+        link: it.link,
+        publisher: m ? m[1] : "",
+        date: it.pubDate
+      });
+    });
+  }
+
+  function parseXmlFeed(text) {
+    var doc = new DOMParser().parseFromString(text, "text/xml");
+    if (doc.getElementsByTagName("parsererror").length) throw new Error("invalid XML");
+    var nodes = doc.getElementsByTagName("item");
+    if (!nodes.length) throw new Error("no items in feed");
+    var out = [];
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      var pick = function (tag) {
+        var el = n.getElementsByTagName(tag)[0];
+        return el ? el.textContent : "";
+      };
+      out.push(normalise({
+        title: pick("title"),
+        link: pick("link"),
+        publisher: pick("source"),
+        date: pick("pubDate")
+      }));
+    }
+    return out;
+  }
+
+  // r.jina.ai renders the RSS feed as markdown:
+  //   ### [Headline - Publisher](link)
+  //   ...date line like: Fri, 27 Nov 2026 08:00:00 GMT
+  function parseMarkdownFeed(text) {
+    var s = String(text || "");
+    if (s.indexOf("### [") === -1) throw new Error("no items in markdown feed");
+    var lines = s.split(/\r?\n/);
+    var dateRe = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+\d{1,2}\s+\w+\s+\d{4}\s+\d{2}:\d{2}:\d{2}\s+GMT/;
+    var out = [], current = null;
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i].trim();
+      var m = /^###\s+\[(.+)\]\((https?:\/\/[^)\s]+)\)/.exec(line);
+      if (m) {
+        if (current) out.push(current);
+        current = normalise({ title: m[1], link: m[2], publisher: "", date: "" });
+        continue;
+      }
+      if (current && !current.date && dateRe.test(line)) current.date = line;
+    }
+    if (current) out.push(current);
+    if (!out.length) throw new Error("no items in markdown feed");
+    return out;
+  }
+
+  function cleanList(items) {
+    var seen = {}, out = [];
+    items.forEach(function (it) {
+      if (!it.title || !it.link) return;
+      var key = it.title.toLowerCase();
+      if (seen[key]) return;
+      seen[key] = 1;
+      out.push(it);
+    });
+    out.sort(function (a, b) {
+      var ta = new Date(a.date).getTime() || 0;
+      var tb = new Date(b.date).getTime() || 0;
+      return tb - ta;
+    });
+    return out.slice(0, 30);
+  }
+
+  /* ------------------------------------------------------------------ *
+   *  Loading
+   * ------------------------------------------------------------------ */
+  var state = { topic: "opportunities", items: [], loading: false, stale: false, cacheAge: 0,
+                oppOnly: store("win.opp") === "1" };
+
+  function countOpps(items) {
+    return items.filter(function (it) { return OPPORTUNITY_RE.test(it.title); }).length;
+  }
+
+  var loadSeq = 0;
+
+  function load(topicId, force) {
+    var seq = ++loadSeq;
+    var topic = TOPICS.filter(function (t) { return t.id === topicId; })[0] || TOPICS[0];
+    state.topic = topic.id;
+    state.loading = true;
+    refreshBtn.disabled = true;
+    filterEl.value = "";
+    renderChips();
+
+    var cached = storeJSON(CACHE_PREFIX + topic.id);
+    var fresh = cached && cached.items && (Date.now() - cached.t) < CACHE_TTL;
+
+    if (cached && cached.items && cached.items.length && !force) {
+      showItems(cached.items, Date.now() - cached.t > CACHE_TTL);
+      if (fresh) {
+        setStatus("idle", cached.items.length + " headlines \u00b7 " +
+          countOpps(cached.items) + " opportunities \u00b7 saved " + timeAgo(new Date(cached.t)));
+        updatedEl.textContent = "Updated " + new Date(cached.t).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+        state.loading = false;
+        refreshBtn.disabled = false;
+        return;
+      }
+    } else {
+      showSkeletons();
+      setStatus("loading", "Fetching latest headlines\u2026");
+    }
+
+    // Ask every relay at the same time and use whichever answers first
+    // with a valid feed. The rest are ignored.
+    var feedUrl = FEED(topic.q);
+    var settled = false, pending = RELAYS.length;
+    setStatus("loading", "Fetching latest headlines\u2026");
+
+    RELAYS.forEach(function (relay) {
+      fetchWithTimeout(relay.url(feedUrl))
+        .then(function (res) { return relay.kind === "json" ? res.json() : res.text(); })
+        .then(function (body) {
+          var items;
+          if (relay.kind === "json") items = parseJsonFeed(body);
+          else if (relay.kind === "md") items = parseMarkdownFeed(body);
+          else items = parseXmlFeed(body);
+          items = cleanList(items);
+          if (!items.length) throw new Error("empty feed");
+          finish(items, relay.name);
+        })
+        .catch(function () {
+          pending--;
+          if (pending === 0) allFailed();
+        });
+    });
+
+    function finish(items, relayName) {
+      if (settled || seq !== loadSeq) return;
+      settled = true;
+      state.loading = false;
+      refreshBtn.disabled = false;
+      storeJSON(CACHE_PREFIX + topic.id, { t: Date.now(), items: items });
+      showItems(items, false);
+      setStatus("ok", items.length + " headlines \u00b7 " +
+        countOpps(items) + " opportunities \u00b7 updated " +
+        new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) +
+        " \u00b7 via " + relayName);
+    }
+
+    function allFailed() {
+      if (settled || seq !== loadSeq) return;
+      settled = true;
+      state.loading = false;
+      refreshBtn.disabled = false;
+      if (cached && cached.items && cached.items.length) {
+        showItems(cached.items, true);
+        setStatus("error", "Could not refresh \u2014 showing headlines saved " +
+          timeAgo(new Date(cached.t)) + ".");
+      } else {
+        showError();
+        setStatus("error", "Could not load headlines. Check your internet connection and press Refresh.");
+      }
+    }
+  }
+
+  /* ------------------------------------------------------------------ *
+   *  Rendering
+   * ------------------------------------------------------------------ */
+  function setStatus(kind, message) {
+    statusEl.className = "status show" + (kind === "error" ? " error" : "");
+    statusEl.textContent = "";
+    if (kind === "loading") {
+      var sp = document.createElement("span");
+      sp.className = "spinner";
+      statusEl.appendChild(sp);
+    } else if (kind === "ok") {
+      var dot = document.createElement("span");
+      dot.className = "dot";
+      statusEl.appendChild(dot);
+    }
+    var txt = document.createElement("span");
+    txt.className = "grow";
+    txt.textContent = message;
+    statusEl.appendChild(txt);
+
+    if (kind === "error") {
+      var retry = document.createElement("button");
+      retry.type = "button";
+      retry.textContent = "Try again";
+      retry.addEventListener("click", function () { load(state.topic, true); });
+      statusEl.appendChild(retry);
+    }
+    if (kind === "ok") {
+      updatedEl.textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    }
+  }
+
+  function renderChips() {
+    chipsEl.textContent = "";
+    TOPICS.forEach(function (t) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip";
+      b.setAttribute("aria-pressed", String(t.id === state.topic));
+      var icon = document.createElement("span");
+      icon.innerHTML = t.icon;
+      b.appendChild(icon);
+      b.appendChild(document.createTextNode(" " + t.label));
+      b.addEventListener("click", function () {
+        if (t.id !== state.topic) load(t.id, false);
+      });
+      chipsEl.appendChild(b);
+    });
+  }
+
+  function showSkeletons() {
+    listEl.textContent = "";
+    for (var i = 0; i < 6; i++) {
+      var s = document.createElement("div");
+      s.className = "skel";
+      s.appendChild(document.createElement("div"));
+      s.appendChild(document.createElement("div"));
+      s.appendChild(document.createElement("div"));
+      s.appendChild(document.createElement("div"));
+      listEl.appendChild(s);
+    }
+  }
+
+  function showError() {
+    listEl.textContent = "";
+    var box = document.createElement("div");
+    box.className = "empty";
+    var p = document.createElement("p");
+    p.textContent = "No headlines could be loaded right now.";
+    var link = document.createElement("p");
+    var a = document.createElement("a");
+    a.href = "https://news.google.com/search?q=" + encodeURIComponent(currentTopic().q);
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Open this topic on Google News instead \u2192";
+    link.appendChild(a);
+    box.appendChild(p);
+    box.appendChild(link);
+    listEl.appendChild(box);
+  }
+
+  function currentTopic() {
+    return TOPICS.filter(function (t) { return t.id === state.topic; })[0] || TOPICS[0];
+  }
+
+  function showItems(items, stale) {
+    state.items = items;
+    state.stale = !!stale;
+    listEl.textContent = "";
+    var frag = document.createDocumentFragment();
+
+    items.forEach(function (it) {
+      var a = document.createElement("a");
+      a.className = "card";
+      a.href = it.link;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+
+      var head = document.createElement("div");
+      head.className = "card-head";
+      var badge = document.createElement("span");
+      badge.className = "badge";
+      badge.style.background = "hsl(" + hueFor(it.publisher) + ", 52%, 42%)";
+      badge.textContent = initials(it.publisher);
+      head.appendChild(badge);
+      var src = document.createElement("span");
+      src.className = "src";
+      src.textContent = it.publisher;
+      head.appendChild(src);
+      var isOpp = OPPORTUNITY_RE.test(it.title);
+      a.dataset.opp = isOpp ? "1" : "0";
+      a.dataset.search = (it.title + " " + it.publisher).toLowerCase();
+      if (isOpp) {
+        var oppTag = document.createElement("span");
+        oppTag.className = "opp-tag";
+        oppTag.textContent = "Opportunity";
+        oppTag.title = "Mentions a visa, scholarship, job, permit or application you can act on";
+        head.appendChild(oppTag);
+      }
+      a.appendChild(head);
+
+      var title = document.createElement("div");
+      title.className = "title";
+      title.textContent = it.title;
+      a.appendChild(title);
+
+      var foot = document.createElement("div");
+      foot.className = "card-foot";
+      var when = document.createElement("span");
+      when.textContent = timeAgo(it.date);
+      foot.appendChild(when);
+      if (stale) {
+        var tag = document.createElement("span");
+        tag.className = "stale-tag";
+        tag.textContent = "saved";
+        foot.appendChild(tag);
+      }
+      a.appendChild(foot);
+
+      frag.appendChild(a);
+    });
+
+    listEl.appendChild(frag);
+    applyFilter();
+  }
+
+  function applyFilter() {
+    var q = filterEl.value.trim().toLowerCase();
+    var oppOnly = state.oppOnly;
+    var cards = listEl.querySelectorAll("a.card");
+    var shown = 0, total = cards.length, oppCount = 0;
+    for (var i = 0; i < cards.length; i++) {
+      var card = cards[i];
+      var isOpp = card.dataset.opp === "1";
+      if (isOpp) oppCount++;
+      var text = card.dataset.search || card.textContent.toLowerCase();
+      var match = (!q || text.indexOf(q) > -1) && (!oppOnly || isOpp);
+      card.style.display = match ? "" : "none";
+      if (match) shown++;
+    }
+    if (total) {
+      oppBtn.textContent = "\uD83C\uDFAF Opportunities only (" + oppCount + ")";
+    }
+    oppBtn.setAttribute("aria-pressed", String(oppOnly));
+    var empty = listEl.querySelector(".no-match");
+    if (!shown && total) {
+      if (!empty) {
+        empty = document.createElement("div");
+        empty.className = "empty no-match";
+        listEl.appendChild(empty);
+      }
+      if (oppOnly && !q) {
+        empty.textContent = "No opportunity headlines in this topic right now \u2014 turn off \u201cOpportunities only\u201d to see all headlines.";
+      } else if (oppOnly) {
+        empty.textContent = "No opportunity headlines match \u201c" + filterEl.value.trim() + "\u201d.";
+      } else {
+        empty.textContent = "No headlines match \u201c" + filterEl.value.trim() + "\u201d.";
+      }
+    } else if (empty) {
+      empty.remove();
+    }
+  }
+
+  /* ------------------------------------------------------------------ *
+   *  Theme + events
+   * ------------------------------------------------------------------ */
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    themeBtn.innerHTML = theme === "dark" ? "&#9728;" : "&#127769;";
+    themeBtn.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  }
+
+  var savedTheme = store("win.theme");
+  if (!savedTheme) {
+    savedTheme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark" : "light";
+  }
+  applyTheme(savedTheme);
+
+  themeBtn.addEventListener("click", function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    store("win.theme", next);
+  });
+
+  refreshBtn.addEventListener("click", function () { load(state.topic, true); });
+
+  filterEl.addEventListener("input", applyFilter);
+
+  oppBtn.addEventListener("click", function () {
+    state.oppOnly = !state.oppOnly;
+    store("win.opp", state.oppOnly ? "1" : "0");
+    applyFilter();
+  });
+
+  autoEl.addEventListener("change", function () {
+    store("win.auto", autoEl.checked ? "1" : "0");
+    schedule();
+  });
+
+  var timer = null;
+  function schedule() {
+    if (timer) clearInterval(timer);
+    timer = null;
+    if (autoEl.checked) {
+      timer = setInterval(function () {
+        if (!document.hidden) load(state.topic, true);
+      }, AUTO_MS);
+    }
+  }
+
+  autoEl.checked = store("win.auto") !== "0";
+
+  renderChips();
+  schedule();
+  load("opportunities", false);
+})();
+</script>
+</body>
+</html>
