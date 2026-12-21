@@ -10187,6 +10187,9 @@
   ],
   "us-imposes-visa-restrictions-on-alleged-chinese-communist-party-agents": [
    "2026-12-21T22:51:54.307183+00:00"
+  ],
+  "yobe-offers-scholarships-skills-training-to-fallen-soldiers-families": [
+   "2026-12-21T23:01:54.307345+00:00"
   ]
  },
  "days": {
@@ -10221,12 +10224,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2061
+  "2026-12-21": 2062
  },
- "last_ts": "2026-12-21T22:51:54.307183+00:00",
+ "last_ts": "2026-12-21T23:01:54.307345+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cf35cee147f04863490921dce4de0ce0",
   "a63bb6061198f09aa3f2b5a3d1e91863",
   "e1138e415cd0ad789f1192f19dd0b664",
   "4873957efbbb7fe7d00f63792867de6c",
@@ -10285,6 +10287,7 @@
   "bc5c03646e97c509c4e82ec358a15b92",
   "5a7a2214abcfc9bfaeb632f488e5dada",
   "2bb24739dc53a0d2a0ca2e49da43d2ad",
-  "3c9d54c075fb8c89369c97e48bdf3a23"
+  "3c9d54c075fb8c89369c97e48bdf3a23",
+  "9224e1c68811fdf733cfaba54605d381"
  ]
 }
