@@ -10073,6 +10073,9 @@
   ],
   "rubio-clears-way-to-deport-somali-refugees-without-permanent-residence": [
    "2026-12-21T16:21:54.300591+00:00"
+  ],
+  "1-125-americans-others-obtain-nigerian-citizenship-in-nine-years": [
+   "2026-12-21T16:31:54.300773+00:00"
   ]
  },
  "days": {
@@ -10107,12 +10110,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2022
+  "2026-12-21": 2023
  },
- "last_ts": "2026-12-21T16:21:54.300591+00:00",
+ "last_ts": "2026-12-21T16:31:54.300773+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d6a9d549fab636197c2dbd8192a31716",
   "03be302b5fced83e25f42836c51681c2",
   "7c3513c6dab7d8cfb0e6282fb7792028",
   "3639ffce732067137632c5542da298e9",
@@ -10171,6 +10173,7 @@
   "2d4ae657564b07c00bf766f0c6d32e7b",
   "8286b25ab0efc844a0e5ca96fee3ef7f",
   "c8e26601368c6783481181ad511b40f2",
-  "bd73bddf3f21a7aebaea9fdc6c090339"
+  "bd73bddf3f21a7aebaea9fdc6c090339",
+  "4845dc3b9aeec7a72469e479805a0774"
  ]
 }
