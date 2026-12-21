@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Correct the link inside already-published Facebook posts.
+
+Finds recent page posts whose message matches a known story title, and
+replaces the external source URL in the caption with the matching
+mindnewsng.com URL. Nothing else in the post is changed.
+"""
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+import urllib.error
+
+PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
+API = "https://graph.facebook.com/v23.0"
+DRY = "--dry-run" in sys.argv
+
+# title fragment -> replacement URL
+FIXES = {
+    "FG announces how Nigerians can apply for 100,000 fully funded Google scholarships":
+        "https://mindnewsng.com/articles/fg-google-announce-100-000-ai-tech-scholarships-under-3mtt-from-january-2027.html",
+    "US resumes immigrant visa issuance for 75 countries":
+        "https://mindnewsng.com/World-Immigration-News.html",
+}
+
+
+def http_json(url, data=None, method="GET"):
+    body = None
+    if data is not None:
+        if method == "GET":
+            url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(data)
+        else:
+            body = urllib.parse.urlencode(data).encode()
+    req = urllib.request.Request(url, data=body, method=method)
+    req.add_header("User-Agent", "Mozilla/5.0")
+    if body is not None:
+        req.add_header("Content-Type", "application/x-www-form-urlencoded")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def graph(path, data=None, method="GET"):
+    data = dict(data or {})
+    data["access_token"] = TOKEN
+    return http_json(f"{API}/{path}", data=data, method=method)
+
+
+def main():
+    if not PAGE_ID or not TOKEN:
+        print("FB_PAGE_ID / FB_PAGE_TOKEN missing")
+        sys.exit(1)
+    posts, url = [], f"{API}/{PAGE_ID}/posts?fields=id,message,created_time,permalink_url&limit=100&access_token={TOKEN}"
+    while url and len(posts) < 300:
+        d = http_json(url)
+        posts.extend(d.get("data", []))
+        url = (d.get("paging") or {}).get("next")
+    print(f"recent posts: {len(posts)}")
+    fixed = 0
+    for p in posts:
+        msg = p.get("message") or ""
+        for frag, newurl in FIXES.items():
+            if frag.lower() in msg.lower():
+                urls = re.findall(r"https?://[^\s]+", msg)
+                old = next((u for u in urls if "mindnewsng.com" not in u), "")
+                if not old:
+                    print(f"skip {p['id']}: no external url in caption")
+                    break
+                newmsg = msg.replace(old, newurl)
+                print(f"--- {p['id']} {p.get('created_time')}")
+                print(f"    old: {old}")
+                print(f"    new: {newurl}")
+                if DRY:
+                    break
+                try:
+                    graph(p["id"], data={"message": newmsg}, method="POST")
+                    print("    UPDATED")
+                    fixed += 1
+                except urllib.error.HTTPError as e:
+                    print(f"    FAILED HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:200]}")
+                except Exception as e:
+                    print(f"    FAILED: {e}")
+                break
+    print(f"done: {fixed} post(s) updated")
+
+
+if __name__ == "__main__":
+    main()

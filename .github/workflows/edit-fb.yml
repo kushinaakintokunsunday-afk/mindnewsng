@@ -1,0 +1,27 @@
+name: Edit FB Posts
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show matches, change nothing)? true/false"
+        default: "true"
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Correct caption links
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |-
+          python scripts/edit_fb_posts.py \
+            $( [ "${{ github.event.inputs.dry_run || 'true' }}" = "true" ] && echo "--dry-run" )
