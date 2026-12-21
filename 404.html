@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Story not found - Mindnewsng</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg:#f4f6f8; --surface:#fff; --text:#1a1a1a; --muted:#5b6672; --border:#d9dee3; --accent:#02b290; }
+  html[data-theme="dark"] { --bg:#0f1419; --surface:#161c23; --text:#e7edf3; --muted:#9aa8b6; --border:#2a3542; --accent:#3ddc97; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Open Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif; background:var(--bg); color:var(--text); display:flex; min-height:100vh; align-items:center; justify-content:center; padding:24px; }
+  .box { background:var(--surface); border:1px solid var(--border); border-radius:14px; max-width:560px; width:100%; padding:32px; text-align:center; box-shadow:0 8px 24px rgba(16,24,40,.08); }
+  h1 { margin:0 0 8px; font-size:22px; }
+  p { color:var(--muted); line-height:1.6; margin:0 0 20px; font-size:15px; }
+  form { display:flex; gap:8px; }
+  input[type=search] { flex:1; padding:12px 14px; border:1px solid var(--border); border-radius:10px; font-size:15px; background:var(--bg); color:var(--text); }
+  button, .home { padding:12px 18px; border-radius:10px; border:0; background:var(--accent); color:#fff; font-weight:700; cursor:pointer; font-size:15px; text-decoration:none; display:inline-block; }
+  .home { background:transparent; color:var(--accent); border:1px solid var(--accent); margin-top:14px; }
+  .hint { font-size:13px; margin-top:18px; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>We couldn't find that story</h1>
+  <p>The article may have been renamed or moved. We're checking for its new address now - if it exists you'll be redirected automatically.</p>
+  <form action="index.html" method="get" id="searchForm">
+    <input type="search" name="q" id="q" placeholder="Search the story headline..." autofocus>
+    <button type="submit">Search</button>
+  </form>
+  <a class="home" href="index.html">Back to Mindnewsng home</a>
+  <p class="hint" id="hint"></p>
+</div>
+<script>
+(function () {
+  try {
+    var m = location.pathname.match(/\/(?:articles\/)?([^\/]+?)(?:\.html)?$/);
+    if (!m) return;
+    var slug = decodeURIComponent(m[1]);
+    document.getElementById('q').value = slug.replace(/-/g, ' ');
+    fetch('/data/redirects.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (map) {
+        if (!map) return;
+        var target = map[slug];
+        if (target) {
+          document.getElementById('hint').textContent = 'Redirecting you to the story...';
+          location.replace('/articles/' + target + '.html');
+        }
+      })
+      .catch(function () {});
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>
