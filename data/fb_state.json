@@ -10121,6 +10121,9 @@
   ],
   "2027-stop-chasing-shadows-campaign-for-votes-ondo-elders-tell-atiku-obi": [
    "2026-12-21T19:11:54.303462+00:00"
+  ],
+  "fg-warns-concert-organisers-after-asake-show-sparks-outrage-in-lagos": [
+   "2026-12-21T19:21:54.303653+00:00"
   ]
  },
  "days": {
@@ -10155,12 +10158,11 @@
   "2026-12-18": 1637,
   "2026-12-19": 1781,
   "2026-12-20": 1925,
-  "2026-12-21": 2039
+  "2026-12-21": 2040
  },
- "last_ts": "2026-12-21T19:11:54.303462+00:00",
+ "last_ts": "2026-12-21T19:21:54.303653+00:00",
  "nogood": 0,
  "img_hashes": [
-  "21b07f21222fe6d2d8d3177e4a77cbd5",
   "b38c07c2b75416d3f3d76814e4ceb109",
   "32e85cca8f4d76e38b47eb1bc383870b",
   "9aebd09a751476921824b5f4d0fe6896",
@@ -10219,6 +10221,7 @@
   "2f4d7c00ee26268d3fb6fa65da33c635",
   "e758e66126765777e03c732dc7767bb5",
   "e9d72c918925986084ed5103e6f0f609",
-  "590688cdec1234d918ed67d44f97df71"
+  "590688cdec1234d918ed67d44f97df71",
+  "2a76c9a3a2a58c61eea327c4ead89b02"
  ]
 }
