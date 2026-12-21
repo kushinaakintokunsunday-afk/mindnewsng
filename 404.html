@@ -45,7 +45,7 @@
         var target = map[slug];
         if (target) {
           document.getElementById('hint').textContent = 'Redirecting you to the story...';
-          location.replace('/articles/' + target + '.html');
+          location.replace(target.charAt(0) === '/' ? target : '/articles/' + target + '.html');
         }
       })
       .catch(function () {});
