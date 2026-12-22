@@ -10436,6 +10436,9 @@
   ],
   "shake-up-in-nigerian-army-top-generals-redeployed": [
    "2026-12-22T12:41:54.321797+00:00"
+  ],
+  "the-german-government-risks-losing-the-public-on-foreign-policy": [
+   "2026-12-22T12:51:54.321995+00:00"
   ]
  },
  "days": {
@@ -10471,12 +10474,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2144
+  "2026-12-22": 2145
  },
- "last_ts": "2026-12-22T12:41:54.321797+00:00",
+ "last_ts": "2026-12-22T12:51:54.321995+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1789aea14628ff0b2734eed1fd6528e2",
   "734c5cd3ecda40a48777df4902d35847",
   "3a74873d860f07c98da14e49903b46c2",
   "4b6ff8c3a8273e9490c50e7da8d3d26f",
@@ -10535,6 +10537,7 @@
   "8eea6303dbdc21247fa8b43c8183846c",
   "098d8d0a8eab57c19f415d2fe298de6a",
   "f5f2d6a8aa22850f31dad9ce581c45fa",
-  "c41e15347d1c40d465da8bb3b840b7fb"
+  "c41e15347d1c40d465da8bb3b840b7fb",
+  "53949cd72e8f663d7f2217e011667f29"
  ]
 }
