@@ -9,6 +9,9 @@ on:
       inspect:
         description: "Optional: Facebook post URL or id to inspect (read-only)"
         default: ""
+      grep:
+        description: "Optional: search recent post captions for this text (read-only)"
+        default: ""
 
 permissions:
   contents: read
@@ -28,6 +31,8 @@ jobs:
         run: |-
           if [ -n "${{ github.event.inputs.inspect }}" ]; then
             python scripts/edit_fb_posts.py --inspect "${{ github.event.inputs.inspect }}"
+          elif [ -n "${{ github.event.inputs.grep }}" ]; then
+            python scripts/edit_fb_posts.py --grep "${{ github.event.inputs.grep }}"
           else
             python scripts/edit_fb_posts.py \
               $( [ "${{ github.event.inputs.dry_run || 'true' }}" = "true" ] && echo "--dry-run" )
