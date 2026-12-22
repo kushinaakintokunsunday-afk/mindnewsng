@@ -10226,6 +10226,9 @@
   ],
   "2027-elections-atiku-visits-benue-pledges-to-tackle-insecurity-economic-hardship": [
    "2026-12-22T01:01:54.309346+00:00"
+  ],
+  "monarch-seeks-agro-based-industries-for-osi-obo-ayegunle-kwara-ekiti-border-comm": [
+   "2026-12-22T01:11:54.309534+00:00"
   ]
  },
  "days": {
@@ -10261,12 +10264,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2074
+  "2026-12-22": 2075
  },
- "last_ts": "2026-12-22T01:01:54.309346+00:00",
+ "last_ts": "2026-12-22T01:11:54.309534+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2529331e54ce705512fc0adf42c19dbe",
   "4f86f4e9ce29d00538d45c7cea02cf03",
   "64c69a7f76615abfc9af19d96bc72f36",
   "b267dbddc817abc762b8fa0d1c3e92ca",
@@ -10325,6 +10327,7 @@
   "02b51e9664bbc01ab9bdc58497a5e8ed",
   "4510e600049b7bb0c59903a44e91476c",
   "db4f8dc71df235ea361aea4555864046",
-  "afcaaf564204c09f920c7514239209cb"
+  "afcaaf564204c09f920c7514239209cb",
+  "1789aea14628ff0b2734eed1fd6528e2"
  ]
 }
