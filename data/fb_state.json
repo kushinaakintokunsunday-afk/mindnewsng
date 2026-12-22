@@ -10478,6 +10478,9 @@
   ],
   "denmark-restricts-foreigners-from-its-residence-permit-names-2-exempt-categories": [
    "2026-12-22T15:01:54.324431+00:00"
+  ],
+  "eu-visa-free-travel-4-conditions-that-can-lead-to-suspension-for-third-countries": [
+   "2026-12-22T15:11:54.324598+00:00"
   ]
  },
  "days": {
@@ -10513,12 +10516,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2158
+  "2026-12-22": 2159
  },
- "last_ts": "2026-12-22T15:01:54.324431+00:00",
+ "last_ts": "2026-12-22T15:11:54.324598+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2d4e7a0a1d091df441c68a56dda11a78",
   "bd6d1dfc040aa1f2424a524bff7d7019",
   "c8cdc199d526188891a389b300a121ca",
   "fe030947191d20ffa435ee576bc2721e",
@@ -10577,6 +10579,7 @@
   "854a8aac43255fe9577651fb38ec927f",
   "16ba111b1a0c0fffe0ed29aa70af74e1",
   "635a2a2d198520b748e677f029b486e0",
-  "3d89e1fb006f14fda489b20e00592002"
+  "3d89e1fb006f14fda489b20e00592002",
+  "98ab15b16023a8433c1cddea6dc7d11e"
  ]
 }
