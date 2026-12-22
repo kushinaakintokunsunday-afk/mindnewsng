@@ -10223,6 +10223,9 @@
   ],
   "dss-sustains-restitution-releases-2-suspected-ipob-members-awards-n10-million-co": [
    "2026-12-22T00:51:54.309191+00:00"
+  ],
+  "2027-elections-atiku-visits-benue-pledges-to-tackle-insecurity-economic-hardship": [
+   "2026-12-22T01:01:54.309346+00:00"
   ]
  },
  "days": {
@@ -10258,12 +10261,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2073
+  "2026-12-22": 2074
  },
- "last_ts": "2026-12-22T00:51:54.309191+00:00",
+ "last_ts": "2026-12-22T01:01:54.309346+00:00",
  "nogood": 0,
  "img_hashes": [
-  "847b8c90b5183e34e8ab18f554d0b6c7",
   "2529331e54ce705512fc0adf42c19dbe",
   "4f86f4e9ce29d00538d45c7cea02cf03",
   "64c69a7f76615abfc9af19d96bc72f36",
@@ -10322,6 +10324,7 @@
   "073c7d1c175dcc5e35376aa77702b9bf",
   "02b51e9664bbc01ab9bdc58497a5e8ed",
   "4510e600049b7bb0c59903a44e91476c",
-  "db4f8dc71df235ea361aea4555864046"
+  "db4f8dc71df235ea361aea4555864046",
+  "afcaaf564204c09f920c7514239209cb"
  ]
 }
