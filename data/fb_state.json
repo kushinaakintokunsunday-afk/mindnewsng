@@ -10265,6 +10265,9 @@
   ],
   "i-outgrew-canada-some-africans-are-moving-back-home-but-it-s-not-always-easy": [
    "2026-12-22T03:11:54.312015+00:00"
+  ],
+  "10-yobe-senatorial-candidates-withdraw-for-buni": [
+   "2026-12-22T03:21:54.312192+00:00"
   ]
  },
  "days": {
@@ -10300,12 +10303,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2087
+  "2026-12-22": 2088
  },
- "last_ts": "2026-12-22T03:11:54.312015+00:00",
+ "last_ts": "2026-12-22T03:21:54.312192+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2d4ae657564b07c00bf766f0c6d32e7b",
   "8286b25ab0efc844a0e5ca96fee3ef7f",
   "c8e26601368c6783481181ad511b40f2",
   "bd73bddf3f21a7aebaea9fdc6c090339",
@@ -10364,6 +10366,7 @@
   "b0d0eb14c637c3aafa6b843dd541180d",
   "92ebb89fb80e011668f8f73ca920d509",
   "1dbe0da81d872daa3b67716e2b820d7d",
-  "0d48a41520d39bd567467cfb56c8361c"
+  "0d48a41520d39bd567467cfb56c8361c",
+  "25f0be4f04120dce401867cbe479a12c"
  ]
 }
