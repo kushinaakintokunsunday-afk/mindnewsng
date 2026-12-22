@@ -87,7 +87,7 @@ def main():
         return
     if "--grep" in sys.argv:
         needle = sys.argv[sys.argv.index("--grep") + 1].lower()
-        for p in recent_posts():
+        for p in recent_posts(2000):
             msg = p.get("message") or ""
             if needle in msg.lower():
                 print(f"ID {p['id']} {p.get('created_time')}")
