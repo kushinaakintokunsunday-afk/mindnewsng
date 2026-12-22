@@ -10580,6 +10580,9 @@
   ],
   "us-lists-5-places-travellers-should-never-keep-their-passports": [
    "2026-12-22T20:51:54.330524+00:00"
+  ],
+  "us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia": [
+   "2026-12-22T21:01:54.330750+00:00"
   ]
  },
  "days": {
@@ -10615,12 +10618,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2193
+  "2026-12-22": 2194
  },
- "last_ts": "2026-12-22T20:51:54.330524+00:00",
+ "last_ts": "2026-12-22T21:01:54.330750+00:00",
  "nogood": 0,
  "img_hashes": [
-  "988ebacddabba0213f54141c20f8b3bd",
   "474537fc87283b19faa15eeba893e823",
   "4978bcd346175fd93902dbc0f676e1c5",
   "7014cb661762847868d9e60b9624998a",
@@ -10679,6 +10681,7 @@
   "c81f857ebc92da477f64994cf510f514",
   "6adeb80cd40fe3a52e094c2535d39b9c",
   "f0c27e63d359e38a407001b3cfa7b569",
-  "b64e9a359d7dee0ee7778fcc5dab83a7"
+  "b64e9a359d7dee0ee7778fcc5dab83a7",
+  "3a49c237325c6c358ec987f4a872dcd7"
  ]
 }
