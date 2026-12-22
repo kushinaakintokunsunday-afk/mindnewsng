@@ -10268,6 +10268,9 @@
   ],
   "10-yobe-senatorial-candidates-withdraw-for-buni": [
    "2026-12-22T03:21:54.312192+00:00"
+  ],
+  "dons-urge-improved-healthcare-access-for-adolescents-mothers": [
+   "2026-12-22T03:31:54.312361+00:00"
   ]
  },
  "days": {
@@ -10303,12 +10306,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2088
+  "2026-12-22": 2089
  },
- "last_ts": "2026-12-22T03:21:54.312192+00:00",
+ "last_ts": "2026-12-22T03:31:54.312361+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8286b25ab0efc844a0e5ca96fee3ef7f",
   "c8e26601368c6783481181ad511b40f2",
   "bd73bddf3f21a7aebaea9fdc6c090339",
   "4845dc3b9aeec7a72469e479805a0774",
@@ -10367,6 +10369,7 @@
   "92ebb89fb80e011668f8f73ca920d509",
   "1dbe0da81d872daa3b67716e2b820d7d",
   "0d48a41520d39bd567467cfb56c8361c",
-  "25f0be4f04120dce401867cbe479a12c"
+  "25f0be4f04120dce401867cbe479a12c",
+  "2d4e7a0a1d091df441c68a56dda11a78"
  ]
 }
