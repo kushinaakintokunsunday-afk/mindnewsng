@@ -10481,6 +10481,9 @@
   ],
   "eu-visa-free-travel-4-conditions-that-can-lead-to-suspension-for-third-countries": [
    "2026-12-22T15:11:54.324598+00:00"
+  ],
+  "full-list-us-demands-five-year-social-media-history-from-citizenship-applicants": [
+   "2026-12-22T15:21:54.324767+00:00"
   ]
  },
  "days": {
@@ -10516,12 +10519,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2159
+  "2026-12-22": 2160
  },
- "last_ts": "2026-12-22T15:11:54.324598+00:00",
+ "last_ts": "2026-12-22T15:21:54.324767+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bd6d1dfc040aa1f2424a524bff7d7019",
   "c8cdc199d526188891a389b300a121ca",
   "fe030947191d20ffa435ee576bc2721e",
   "c61ea7adc27e259261c3770256f131a9",
@@ -10580,6 +10582,7 @@
   "16ba111b1a0c0fffe0ed29aa70af74e1",
   "635a2a2d198520b748e677f029b486e0",
   "3d89e1fb006f14fda489b20e00592002",
-  "98ab15b16023a8433c1cddea6dc7d11e"
+  "98ab15b16023a8433c1cddea6dc7d11e",
+  "7fcd82fe22bc58371746f75fd66e18dc"
  ]
 }
