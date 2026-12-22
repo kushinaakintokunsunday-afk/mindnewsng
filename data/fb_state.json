@@ -10523,6 +10523,9 @@
   ],
   "us-indicts-nigerian-oluwole-olomo-for-allegedly-lying-to-gain-citizenship": [
    "2026-12-22T17:41:54.327261+00:00"
+  ],
+  "2027-apc-cannot-afford-complacency-ex-minister-ramatu-aliyu": [
+   "2026-12-22T17:51:54.327410+00:00"
   ]
  },
  "days": {
@@ -10558,12 +10561,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2174
+  "2026-12-22": 2175
  },
- "last_ts": "2026-12-22T17:41:54.327261+00:00",
+ "last_ts": "2026-12-22T17:51:54.327410+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c61ea7adc27e259261c3770256f131a9",
   "d0a3b7474735cc13b09eb02a8d2e2a87",
   "485f4498a70048bdd02f21dd28c47b63",
   "223cea486fa123739feeef63b1ef2e25",
@@ -10622,6 +10624,7 @@
   "98ab15b16023a8433c1cddea6dc7d11e",
   "7fcd82fe22bc58371746f75fd66e18dc",
   "c185447e4042165d5a58cc24982b91df",
-  "4da80c9d714245824bf1af8fd952a128"
+  "4da80c9d714245824bf1af8fd952a128",
+  "f07edb860304b893648b3f0da137eaec"
  ]
 }
