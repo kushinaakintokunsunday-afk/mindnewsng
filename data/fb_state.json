@@ -10547,6 +10547,9 @@
   ],
   "yiaga-africa-faults-inec-over-voter-register-irregularities-seeks-independent-au": [
    "2026-12-22T19:01:54.328627+00:00"
+  ],
+  "troops-repel-ambush-kill-14-terrorists-in-adamawa-official": [
+   "2026-12-22T19:11:54.328817+00:00"
   ]
  },
  "days": {
@@ -10582,12 +10585,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2182
+  "2026-12-22": 2183
  },
- "last_ts": "2026-12-22T19:01:54.328627+00:00",
+ "last_ts": "2026-12-22T19:11:54.328817+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae3610f844183286cfee8859813edf7b",
   "d361fad16f591e828d9d7c5b60211f14",
   "79c6fe97ffc30817300a8d3df516f152",
   "217314c8f3de0425c01953f00bd69414",
@@ -10646,6 +10648,7 @@
   "93c8b506d8206c30eaaaacd7418f45d3",
   "6cacb5090bb4fb20d2781de0dc16e0c5",
   "96fcdebb433b6b97f858a75e44cee266",
-  "2e69828488573e9f56ff7512353eb729"
+  "2e69828488573e9f56ff7512353eb729",
+  "879006b3ad7e9b92fc96d3d42cf2138a"
  ]
 }
