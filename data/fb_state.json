@@ -10571,6 +10571,9 @@
   ],
   "senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages": [
    "2026-12-22T20:21:54.329993+00:00"
+  ],
+  "south-african-city-moves-to-cut-services-to-nigerian-consulate-over-r8-1m-debt": [
+   "2026-12-22T20:31:54.330152+00:00"
   ]
  },
  "days": {
@@ -10606,12 +10609,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2190
+  "2026-12-22": 2191
  },
- "last_ts": "2026-12-22T20:21:54.329993+00:00",
+ "last_ts": "2026-12-22T20:31:54.330152+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2649be7fe8b77a12cf98b65192c709dd",
   "aa52bd7634a37221881017b89fe2a7ba",
   "b470dee9f92539bd92b266ddb95a3541",
   "988ebacddabba0213f54141c20f8b3bd",
@@ -10670,6 +10672,7 @@
   "0a6b47b0ef9fbc5517f7f7e24690f6df",
   "3456f6baab5248e48e02f60e0a789a27",
   "6b531fb3517dd3be2fbecdf4e5213035",
-  "c81f857ebc92da477f64994cf510f514"
+  "c81f857ebc92da477f64994cf510f514",
+  "6adeb80cd40fe3a52e094c2535d39b9c"
  ]
 }
