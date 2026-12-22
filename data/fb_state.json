@@ -10331,6 +10331,9 @@
   ],
   "2027-elections-tinubu-guarantees-prosperity-as-shettima-wike-yari-others-seek-co": [
    "2026-12-22T06:51:54.315792+00:00"
+  ],
+  "fire-guts-onpetu-s-palace-in-ogbomoso-no-casualty-recorded": [
+   "2026-12-22T07:01:54.315962+00:00"
   ]
  },
  "days": {
@@ -10366,12 +10369,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2109
+  "2026-12-22": 2110
  },
- "last_ts": "2026-12-22T06:51:54.315792+00:00",
+ "last_ts": "2026-12-22T07:01:54.315962+00:00",
  "nogood": 0,
  "img_hashes": [
-  "590688cdec1234d918ed67d44f97df71",
   "2a76c9a3a2a58c61eea327c4ead89b02",
   "0efacdeda54a721a0fdf9891e9fb2942",
   "2add284906119d4e654e9d464d83accb",
@@ -10430,6 +10432,7 @@
   "1f509968adaec5d70265183654bdc33d",
   "0a7425bd9e5f67c32a6bcb20b83405e6",
   "02c8a9f00793d238ce33d1c6308ddc84",
-  "2649be7fe8b77a12cf98b65192c709dd"
+  "2649be7fe8b77a12cf98b65192c709dd",
+  "aa52bd7634a37221881017b89fe2a7ba"
  ]
 }
