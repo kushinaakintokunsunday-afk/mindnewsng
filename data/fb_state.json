@@ -10487,6 +10487,9 @@
   ],
   "world-bank-fully-funded-master-s-scholarships-2027-applications-eligibility-and-": [
    "2026-12-22T15:31:54.324933+00:00"
+  ],
+  "uk-lists-degree-part-time-and-other-courses-eligible-for-student-visas": [
+   "2026-12-22T15:41:54.325133+00:00"
   ]
  },
  "days": {
@@ -10522,9 +10525,9 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2161
+  "2026-12-22": 2162
  },
- "last_ts": "2026-12-22T15:31:54.324933+00:00",
+ "last_ts": "2026-12-22T15:41:54.325133+00:00",
  "nogood": 0,
  "img_hashes": [
   "c8cdc199d526188891a389b300a121ca",
