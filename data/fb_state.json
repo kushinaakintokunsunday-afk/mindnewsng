@@ -10628,6 +10628,9 @@
   ],
   "mayweather-harrysong-headline-celebrity-boxing-showdown-in-lagos": [
    "2026-12-22T23:31:54.333350+00:00"
+  ],
+  "police-arrest-four-seize-1-114-bullets-meant-for-zamfara-bandits": [
+   "2026-12-22T23:41:54.333572+00:00"
   ]
  },
  "days": {
@@ -10663,12 +10666,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2209
+  "2026-12-22": 2210
  },
- "last_ts": "2026-12-22T23:31:54.333350+00:00",
+ "last_ts": "2026-12-22T23:41:54.333572+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4ada387ec6c6992a135a8b3e751e0f33",
   "52256f01d4e32386c08d16274c178220",
   "85644b431edafbda238f566c163213f8",
   "09909e4fc2c258bd48d07d29b407c42f",
@@ -10727,6 +10729,7 @@
   "e4688ce0a4e0d6f46bef5bdb6e34b3e3",
   "f583071d469df56649dbbea8cd2cb284",
   "f0c80f8fe1af079e552d8a163b782961",
-  "e065daba69ea1746664b7cb3e9005d40"
+  "e065daba69ea1746664b7cb3e9005d40",
+  "6517ec7de14aa0641f03d0a382d7f0b4"
  ]
 }
