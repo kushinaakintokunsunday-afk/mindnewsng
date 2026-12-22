@@ -10358,6 +10358,9 @@
   ],
   "mra-warns-of-attacks-on-female-journalists-calls-for-urgent-action": [
    "2026-12-22T08:21:54.317303+00:00"
+  ],
+  "un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls": [
+   "2026-12-22T08:31:54.317475+00:00"
   ]
  },
  "days": {
@@ -10393,12 +10396,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2118
+  "2026-12-22": 2119
  },
- "last_ts": "2026-12-22T08:21:54.317303+00:00",
+ "last_ts": "2026-12-22T08:31:54.317475+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b535d747c43d6e1281ff6d7e8dcc935f",
   "2534fd9ea012ca457ac1ce82641c69f8",
   "dfff0caeb2dffacdac94c96211557fe4",
   "163fd43608e8e2b5eb47aece38005c07",
@@ -10457,6 +10459,7 @@
   "7014cb661762847868d9e60b9624998a",
   "354d1f96f22f41bfc4ab443ebee0f901",
   "70ddb60df9c29f20c21d4901acf690d9",
-  "9327fc31c4d1e4a9099529afee86f4d5"
+  "9327fc31c4d1e4a9099529afee86f4d5",
+  "6b372382c1042d3597b439a36698f303"
  ]
 }
