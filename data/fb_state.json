@@ -10466,6 +10466,9 @@
   ],
   "study-abroad-in-2027-gets-new-opportunities-as-7-countries-update-student-visa-r": [
    "2026-12-22T14:21:54.323734+00:00"
+  ],
+  "eu-explains-visa-requirements-for-refugees-and-stateless-persons-travelling-to-e": [
+   "2026-12-22T14:31:54.323887+00:00"
   ]
  },
  "days": {
@@ -10501,12 +10504,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2154
+  "2026-12-22": 2155
  },
- "last_ts": "2026-12-22T14:21:54.323734+00:00",
+ "last_ts": "2026-12-22T14:31:54.323887+00:00",
  "nogood": 0,
  "img_hashes": [
-  "92ebb89fb80e011668f8f73ca920d509",
   "1dbe0da81d872daa3b67716e2b820d7d",
   "0d48a41520d39bd567467cfb56c8361c",
   "25f0be4f04120dce401867cbe479a12c",
@@ -10565,6 +10567,7 @@
   "115a4bc83455846f922a70155ba0bdc9",
   "9460c770cfd30b046af3c066688bce25",
   "562156c6fc87bc4f2577d00233831d43",
-  "7b9da6ebe783729f504ebaecd871b5ef"
+  "7b9da6ebe783729f504ebaecd871b5ef",
+  "854a8aac43255fe9577651fb38ec927f"
  ]
 }
