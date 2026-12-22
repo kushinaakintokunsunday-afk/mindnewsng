@@ -10340,6 +10340,9 @@
   ],
   "nigeria-police-reel-out-successes-in-2026-as-cps-take-charge-of-preparations-for": [
    "2026-12-22T07:21:54.316298+00:00"
+  ],
+  "naira-float-bureaucracy-slowing-ogoni-cleanup-hyprep-bot-chairman": [
+   "2026-12-22T07:31:54.316468+00:00"
   ]
  },
  "days": {
@@ -10375,12 +10378,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2112
+  "2026-12-22": 2113
  },
- "last_ts": "2026-12-22T07:21:54.316298+00:00",
+ "last_ts": "2026-12-22T07:31:54.316468+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2add284906119d4e654e9d464d83accb",
   "094604de1c49d33ac3ddc6ffebd290ad",
   "59825f23f0e466ef57aa0996496678d7",
   "7ad7263097224ee099fd6bdd201af824",
@@ -10439,6 +10441,7 @@
   "2649be7fe8b77a12cf98b65192c709dd",
   "aa52bd7634a37221881017b89fe2a7ba",
   "b470dee9f92539bd92b266ddb95a3541",
-  "988ebacddabba0213f54141c20f8b3bd"
+  "988ebacddabba0213f54141c20f8b3bd",
+  "474537fc87283b19faa15eeba893e823"
  ]
 }
