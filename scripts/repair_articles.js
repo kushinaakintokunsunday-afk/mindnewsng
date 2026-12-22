@@ -43,7 +43,7 @@ function ext(html) {
   let words = 0; const out = [];
   for (const p of paras) {
     const w = p.split(/\s+/).length;
-    if (words + w > 1200) break;
+    if (words + w > 650) break;
     words += w; out.push('<p>' + p.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</p>');
   }
   return out.join('\n');
@@ -93,6 +93,15 @@ async function repair(a) {
     }
   };
   await Promise.all(Array.from({ length: CONC }, worker));
-  if (ok > 0) fs.writeFileSync(DATA, JSON.stringify(arts));
+  // keep the data file well under GitHub's 100MB limit: cap each body
+  const CAP = 4000;
+  for (const a of arts) {
+    const c = a.content || '';
+    if (c.length <= CAP) continue;
+    const head = c.slice(0, CAP);
+    const last = head.lastIndexOf('</p>');
+    a.content = last > 500 ? head.slice(0, last + 4) : head + '...';
+  }
+  fs.writeFileSync(DATA, JSON.stringify(arts));
   console.log(`repair done: ${ok} filled`);
 })();
