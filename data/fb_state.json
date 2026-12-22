@@ -10532,6 +10532,9 @@
   ],
   "christmas-lagos-council-sells-chickens-to-over-2-000-residents-at-n3-500-each": [
    "2026-12-22T18:11:54.327773+00:00"
+  ],
+  "abdulrazaq-presents-n788bn-2027-budget-to-kwara-assembly": [
+   "2026-12-22T18:21:54.327953+00:00"
   ]
  },
  "days": {
@@ -10567,12 +10570,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2177
+  "2026-12-22": 2178
  },
- "last_ts": "2026-12-22T18:11:54.327773+00:00",
+ "last_ts": "2026-12-22T18:21:54.327953+00:00",
  "nogood": 0,
  "img_hashes": [
-  "223cea486fa123739feeef63b1ef2e25",
   "e7567ffaac61b0a6cbf152dd1a041de0",
   "ae3610f844183286cfee8859813edf7b",
   "d361fad16f591e828d9d7c5b60211f14",
@@ -10631,6 +10633,7 @@
   "4da80c9d714245824bf1af8fd952a128",
   "f07edb860304b893648b3f0da137eaec",
   "93c8b506d8206c30eaaaacd7418f45d3",
-  "6cacb5090bb4fb20d2781de0dc16e0c5"
+  "6cacb5090bb4fb20d2781de0dc16e0c5",
+  "96fcdebb433b6b97f858a75e44cee266"
  ]
 }
