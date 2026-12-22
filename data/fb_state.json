@@ -10622,6 +10622,9 @@
   ],
   "ndc-alleges-6-supporters-shot-at-amuwo-odofin-rally-raises-alarm-over-political-": [
    "2026-12-22T23:11:54.332975+00:00"
+  ],
+  "dubois-leads-anthony-joshua-back-to-4th-in-heavyweight-rankings": [
+   "2026-12-22T23:21:54.333184+00:00"
   ]
  },
  "days": {
@@ -10657,12 +10660,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2207
+  "2026-12-22": 2208
  },
- "last_ts": "2026-12-22T23:11:54.332975+00:00",
+ "last_ts": "2026-12-22T23:21:54.333184+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7beff4a32c193cc5e7d20059cfa0e740",
   "8b7d8a5c7865bf7273d34aa99705e61d",
   "4ada387ec6c6992a135a8b3e751e0f33",
   "52256f01d4e32386c08d16274c178220",
@@ -10721,6 +10723,7 @@
   "2e4d58bb30ab3b9abd8a9aa3b95e93f1",
   "1273ed10ba3a476b8af120177296d98f",
   "e4688ce0a4e0d6f46bef5bdb6e34b3e3",
-  "f583071d469df56649dbbea8cd2cb284"
+  "f583071d469df56649dbbea8cd2cb284",
+  "f0c80f8fe1af079e552d8a163b782961"
  ]
 }
