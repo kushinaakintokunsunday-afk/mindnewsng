@@ -10376,6 +10376,9 @@
   ],
   "uk-mentions-degree-part-time-and-other-courses-eligible-for-student-visas": [
    "2026-12-22T09:21:54.318505+00:00"
+  ],
+  "us-tightens-citizenship-rules-demands-5-yr-social-media-record-relatives-phone-n": [
+   "2026-12-22T09:31:54.318684+00:00"
   ]
  },
  "days": {
@@ -10411,12 +10414,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2124
+  "2026-12-22": 2125
  },
- "last_ts": "2026-12-22T09:21:54.318505+00:00",
+ "last_ts": "2026-12-22T09:31:54.318684+00:00",
  "nogood": 0,
  "img_hashes": [
-  "476f6209f268508c37ed37110aad1daf",
   "bc5c03646e97c509c4e82ec358a15b92",
   "5a7a2214abcfc9bfaeb632f488e5dada",
   "2bb24739dc53a0d2a0ca2e49da43d2ad",
@@ -10475,6 +10477,7 @@
   "8b7d8a5c7865bf7273d34aa99705e61d",
   "4ada387ec6c6992a135a8b3e751e0f33",
   "52256f01d4e32386c08d16274c178220",
-  "85644b431edafbda238f566c163213f8"
+  "85644b431edafbda238f566c163213f8",
+  "09909e4fc2c258bd48d07d29b407c42f"
  ]
 }
