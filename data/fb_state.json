@@ -10475,6 +10475,9 @@
   ],
   "ruth-first-scholarship-2027-2028-fully-funded-master-s-scholarship-at-durham-uni": [
    "2026-12-22T14:51:54.324221+00:00"
+  ],
+  "denmark-restricts-foreigners-from-its-residence-permit-names-2-exempt-categories": [
+   "2026-12-22T15:01:54.324431+00:00"
   ]
  },
  "days": {
@@ -10510,12 +10513,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2157
+  "2026-12-22": 2158
  },
- "last_ts": "2026-12-22T14:51:54.324221+00:00",
+ "last_ts": "2026-12-22T15:01:54.324431+00:00",
  "nogood": 0,
  "img_hashes": [
-  "25f0be4f04120dce401867cbe479a12c",
   "2d4e7a0a1d091df441c68a56dda11a78",
   "bd6d1dfc040aa1f2424a524bff7d7019",
   "c8cdc199d526188891a389b300a121ca",
@@ -10574,6 +10576,7 @@
   "7b9da6ebe783729f504ebaecd871b5ef",
   "854a8aac43255fe9577651fb38ec927f",
   "16ba111b1a0c0fffe0ed29aa70af74e1",
-  "635a2a2d198520b748e677f029b486e0"
+  "635a2a2d198520b748e677f029b486e0",
+  "3d89e1fb006f14fda489b20e00592002"
  ]
 }
