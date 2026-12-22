@@ -10505,6 +10505,9 @@
   ],
   "malaysia-updates-work-permit-rules-for-foreign-employees-changing-employers": [
    "2026-12-22T16:41:54.326254+00:00"
+  ],
+  "uae-visa-rejection-leaves-invited-nigerian-buyers-stranded": [
+   "2026-12-22T16:51:54.326402+00:00"
   ]
  },
  "days": {
@@ -10540,12 +10543,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2168
+  "2026-12-22": 2169
  },
- "last_ts": "2026-12-22T16:41:54.326254+00:00",
+ "last_ts": "2026-12-22T16:51:54.326402+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe030947191d20ffa435ee576bc2721e",
   "c61ea7adc27e259261c3770256f131a9",
   "d0a3b7474735cc13b09eb02a8d2e2a87",
   "485f4498a70048bdd02f21dd28c47b63",
@@ -10604,6 +10606,7 @@
   "3d89e1fb006f14fda489b20e00592002",
   "98ab15b16023a8433c1cddea6dc7d11e",
   "7fcd82fe22bc58371746f75fd66e18dc",
-  "c185447e4042165d5a58cc24982b91df"
+  "c185447e4042165d5a58cc24982b91df",
+  "4da80c9d714245824bf1af8fd952a128"
  ]
 }
