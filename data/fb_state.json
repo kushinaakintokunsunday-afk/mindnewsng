@@ -10325,6 +10325,9 @@
   ],
   "fg-moves-to-strengthen-public-trust-through-coordinated-security-communication": [
    "2026-12-22T06:31:54.315465+00:00"
+  ],
+  "oyo-apc-to-efcc-icpc-probe-makinde-over-alleged-n1-6-billion-armoured-car": [
+   "2026-12-22T06:41:54.315632+00:00"
   ]
  },
  "days": {
@@ -10360,12 +10363,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2107
+  "2026-12-22": 2108
  },
- "last_ts": "2026-12-22T06:31:54.315465+00:00",
+ "last_ts": "2026-12-22T06:41:54.315632+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e758e66126765777e03c732dc7767bb5",
   "e9d72c918925986084ed5103e6f0f609",
   "590688cdec1234d918ed67d44f97df71",
   "2a76c9a3a2a58c61eea327c4ead89b02",
@@ -10424,6 +10426,7 @@
   "79c6fe97ffc30817300a8d3df516f152",
   "217314c8f3de0425c01953f00bd69414",
   "1f509968adaec5d70265183654bdc33d",
-  "0a7425bd9e5f67c32a6bcb20b83405e6"
+  "0a7425bd9e5f67c32a6bcb20b83405e6",
+  "02c8a9f00793d238ce33d1c6308ddc84"
  ]
 }
