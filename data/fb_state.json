@@ -10256,6 +10256,9 @@
   ],
   "poland-detains-four-suspected-of-russia-linked-arson-plots": [
    "2026-12-22T02:41:54.311381+00:00"
+  ],
+  "injured-osimhen-remains-gala-s-leading-goal-contributor": [
+   "2026-12-22T02:51:54.311564+00:00"
   ]
  },
  "days": {
@@ -10291,12 +10294,11 @@
   "2026-12-19": 1781,
   "2026-12-20": 1925,
   "2026-12-21": 2067,
-  "2026-12-22": 2084
+  "2026-12-22": 2085
  },
- "last_ts": "2026-12-22T02:41:54.311381+00:00",
+ "last_ts": "2026-12-22T02:51:54.311564+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0facbece32bfa6b67064979a6c8d2ab3",
   "f460419cfb8b7907372c8671ada0b039",
   "738f42ca2268d80a77f21b12e6a1d214",
   "2d4ae657564b07c00bf766f0c6d32e7b",
@@ -10355,6 +10357,7 @@
   "ea7fc83d6a26b06af850267667b0634b",
   "087e69d33addcf204eabf7ef5788d3bf",
   "0fc03513906579a4e38381ca93b88bcb",
-  "b0d0eb14c637c3aafa6b843dd541180d"
+  "b0d0eb14c637c3aafa6b843dd541180d",
+  "92ebb89fb80e011668f8f73ca920d509"
  ]
 }
