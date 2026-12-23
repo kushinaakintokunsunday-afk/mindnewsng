@@ -10985,6 +10985,9 @@
   ],
   "university-of-manchester-global-futures-scholarships-2027-over-6-million-for-int": [
    "2026-12-23T19:31:54.354215+00:00"
+  ],
+  "can-sponsored-workers-become-permanent-residents-in-canada-within-three-years": [
+   "2026-12-23T19:41:54.354378+00:00"
   ]
  },
  "days": {
@@ -11021,12 +11024,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2329
+  "2026-12-23": 2330
  },
- "last_ts": "2026-12-23T19:31:54.354215+00:00",
+ "last_ts": "2026-12-23T19:41:54.354378+00:00",
  "nogood": 0,
  "img_hashes": [
-  "672099ce58005017a5903b822dbd6624",
   "dc17e17e4e7d0a0f07042def506059eb",
   "522320dbf06bd7c34fef7e2ecc455ecb",
   "94ca556eef790071dc4b223ba2e28d4c",
@@ -11085,6 +11087,7 @@
   "833c2c3a518a3e5140174a747a8bd6e8",
   "c42b3d86d6381711ba68008eb9c4a16c",
   "6c81cdf0f391ab412b733c30172b039c",
-  "f1fc1d4c400a0ec509ed44eab228c9a9"
+  "f1fc1d4c400a0ec509ed44eab228c9a9",
+  "cfde57c4793095c7a3ed5f7693e57b61"
  ]
 }
