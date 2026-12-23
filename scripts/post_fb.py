@@ -315,6 +315,9 @@ def is_usable_image_url(url):
         return False
     if re.search(r"/(logo|banner|avatar|icon|sprite|share)[/\-_.]", low):
         return False
+    # never use a publisher's logo/branding (e.g. the Legit.ng logo) as the card
+    if "logo" in low or "brandmark" in low or "brand-mark" in low:
+        return False
     return True
 
 

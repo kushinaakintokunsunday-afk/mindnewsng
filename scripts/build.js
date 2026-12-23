@@ -32,7 +32,8 @@ const SITE = {
 
   url: 'https://mindnewsng.com',
 
-  adsense: 'ca-pub-7585642142236720',
+  // AdSense is not approved yet: keep empty so no ad blocks or placeholders render.
+  adsense: '',
 
   // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX).
 
@@ -45,6 +46,16 @@ const SITE = {
 
 
 const CATEGORIES = ['News', 'Politics', 'Entertainment', 'Sports', 'Money', 'Jobs & Education', 'Technology', 'Lifestyle', 'World News', 'Health', 'Guides'];
+
+// Only hand-written (original) pages are indexable. Everything syndicated,
+// auto-generated or thin stays live (HTTP 200) but is noindexed and kept out of
+// every sitemap. See ADSENSE-PHASE0-AUDIT.md for the A/B/C classification.
+function isIndexableArticle(a) {
+  return Boolean(a && a.manual);
+}
+function isThinArticle(a) {
+  return !isIndexableArticle(a);
+}
 
 
 
@@ -189,6 +200,16 @@ function normalizeCategory(cat) {
     Foreign: 'World News',
 
     Contributors: 'News',
+
+    Immigration: 'World News',
+
+    Visa: 'World News',
+
+    Automation: 'Technology',
+
+    Metro: 'News',
+
+    Transport: 'News',
 
   };
 
@@ -992,7 +1013,8 @@ function adBlock(size = '728x90') {
 
   }
 
-  return `<div class="ad"><span class="ad-label">Advertisement</span><div class="ad-placeholder">Ad Space ${size}</div></div>`;
+  // No AdSense yet: render nothing at all (no "Advertisement"/"Ad Space" boxes).
+  return '';
 
 }
 
@@ -1170,7 +1192,7 @@ function buildSeoPages(articles) {
 
     ...CATEGORIES.map(c => `/pages/${slugify(c)}.html`),
 
-    ...articles.map(a => `/articles/${a.slug}.html`),
+    ...articles.filter(a => !isThinArticle(a) && !redirects[a.slug]).map(a => `/articles/${a.slug}.html`),
 
     ...authorsNames(articles).map(name => `/authors/${slugify(name)}.html`),
 
@@ -1204,7 +1226,7 @@ function buildSeoPages(articles) {
 
     const t = new Date(a.date).getTime();
 
-    return !isNaN(t) && t >= cutoff;
+    return !isNaN(t) && t >= cutoff && !isThinArticle(a) && !redirects[a.slug];
 
   }).slice(0, 1000);
 
@@ -2068,14 +2090,16 @@ function buildArticlePage(article, allArticles) {
 
   const cat = articleCategory(article);
 
+  // never label a story "Google News" - attribute the desk and, where real, the publisher
+  const showSource = Boolean(article.source) && !isBannedSourceName(article.source) && !/google news/i.test(String(article.source));
+
   const related = allArticles
 
     .filter(a => a.id !== article.id && articleCategory(a) === cat)
 
     .slice(0, 8);
 
-  const bodyText = String(article.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  const isThinContent = !article.manual && bodyText.split(/\s+/).filter(Boolean).length < 120;
+  const isThinContent = isThinArticle(article);
   const robotsMeta = isThinContent ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 
 
@@ -2174,7 +2198,7 @@ function buildArticlePage(article, allArticles) {
 
                     <span class="meta-author">By <a href="../authors/${slugify(cleanAuthorName(article))}.html" class="author-link">${esc(cleanAuthorName(article))}</a></span>
 
-                    ${(!isBannedSourceName(article.source) && article.source) ? `<span class="meta-source">${esc(article.source)}</span>` : ''}
+                    ${showSource ? `<span class="meta-source">${esc(article.source)}</span>` : ''}
 
                     <span class="meta-date">${formatDate(article.date)}</span>
 
@@ -2194,7 +2218,7 @@ function buildArticlePage(article, allArticles) {
 
             </div>
 
-            ${article.source ? `<div class="photo-credit">Photo: ${esc(article.source)}</div>` : ''}
+            ${showSource ? `<div class="photo-credit">Photo: ${esc(article.source)}</div>` : ''}
 
 
 
@@ -2294,7 +2318,15 @@ function buildArticlePage(article, allArticles) {
 
   fs.mkdirSync(path.join(OUT, 'articles'), { recursive: true });
 
-  fs.writeFileSync(path.join(OUT, 'articles', `${article.slug}.html`), html);
+  // Windows occasionally returns a transient UNKNOWN error on write; retry.
+  const target = path.join(OUT, 'articles', `${article.slug}.html`);
+  for (let attempt = 0; ; attempt++) {
+    try { fs.writeFileSync(target, html); break; }
+    catch (e) {
+      if (attempt >= 3) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200 * (attempt + 1));
+    }
+  }
 
 }
 
@@ -2305,7 +2337,8 @@ function buildRedirects(redirects) {
   fs.mkdirSync(path.join(OUT, 'articles'), { recursive: true });
   let n = 0;
   for (const [oldSlug, canonSlug] of Object.entries(redirects)) {
-    const canonUrl = `${SITE.url}/articles/${canonSlug}.html`;
+    // a target starting with '/' is a direct path (e.g. /World-Immigration-News.html)
+    const canonUrl = canonSlug.startsWith('/') ? `${SITE.url}${canonSlug}` : `${SITE.url}/articles/${canonSlug}.html`;
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
