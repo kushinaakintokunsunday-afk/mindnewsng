@@ -10889,6 +10889,9 @@
   ],
   "ai-hoaxes-imitate-nigerian-newspapers-ahead-of-elections": [
    "2026-12-23T14:01:54.348310+00:00"
+  ],
+  "investigate-all-the-presidential-candidates-promise-adiele": [
+   "2026-12-23T14:11:54.348510+00:00"
   ]
  },
  "days": {
@@ -10925,9 +10928,9 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2296
+  "2026-12-23": 2297
  },
- "last_ts": "2026-12-23T14:01:54.348310+00:00",
+ "last_ts": "2026-12-23T14:11:54.348510+00:00",
  "nogood": 0,
  "img_hashes": [
   "e065daba69ea1746664b7cb3e9005d40",
