@@ -2318,7 +2318,15 @@ function buildArticlePage(article, allArticles) {
 
   fs.mkdirSync(path.join(OUT, 'articles'), { recursive: true });
 
-  fs.writeFileSync(path.join(OUT, 'articles', `${article.slug}.html`), html);
+  // Windows occasionally returns a transient UNKNOWN error on write; retry.
+  const target = path.join(OUT, 'articles', `${article.slug}.html`);
+  for (let attempt = 0; ; attempt++) {
+    try { fs.writeFileSync(target, html); break; }
+    catch (e) {
+      if (attempt >= 3) throw e;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200 * (attempt + 1));
+    }
+  }
 
 }
 
