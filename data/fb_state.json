@@ -10991,6 +10991,9 @@
   ],
   "indonesia-suspends-visa-processing-for-christmas-names-as-resumption-date": [
    "2026-12-23T19:51:54.354567+00:00"
+  ],
+  "female-scholars-foundation-scholarship-2026-full-scholarship": [
+   "2026-12-23T20:01:54.354717+00:00"
   ]
  },
  "days": {
@@ -11027,12 +11030,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2331
+  "2026-12-23": 2332
  },
- "last_ts": "2026-12-23T19:51:54.354567+00:00",
+ "last_ts": "2026-12-23T20:01:54.354717+00:00",
  "nogood": 0,
  "img_hashes": [
-  "522320dbf06bd7c34fef7e2ecc455ecb",
   "94ca556eef790071dc4b223ba2e28d4c",
   "e55c358809b2ead1fbb9c15a5a2a90e9",
   "3fbfd2bd991503b80133e76e0e170f6d",
@@ -11091,6 +11093,7 @@
   "6c81cdf0f391ab412b733c30172b039c",
   "f1fc1d4c400a0ec509ed44eab228c9a9",
   "cfde57c4793095c7a3ed5f7693e57b61",
-  "3bf1ad22033c0fe121ed4cf28246decf"
+  "3bf1ad22033c0fe121ed4cf28246decf",
+  "178a5b1fe763c8eb6451f01ce8cbb184"
  ]
 }
