@@ -3,8 +3,9 @@ const fs = require('fs');
 const files = process.argv.slice(2).filter(f => fs.existsSync(f));
 const urls = [];
 for (const f of files) for (const l of fs.readFileSync(f, 'utf8').split(/\r?\n/)) if (l.trim()) urls.push(l.trim());
-const uniq = [...new Set(urls)];
-console.log('checking', uniq.length, 'urls from', files.join(', '));
+const BASE = process.env.BASE || '';
+const uniq = [...new Set(urls.map(u => BASE ? u.replace('https://mindnewsng.com', BASE) : u))];
+console.log('checking', uniq.length, 'urls from', files.join(', '), BASE ? `against ${BASE}` : 'against live');
 let i = 0, bad = [];
 async function worker() {
   while (i < uniq.length) {
@@ -17,7 +18,7 @@ async function worker() {
 }
 (async () => {
   await Promise.all(Array.from({ length: 16 }, worker));
-  fs.writeFileSync('safety-status-before.txt', bad.join('\n'));
+  fs.writeFileSync(process.env.OUT || 'safety-status-before.txt', bad.join('\n'));
   console.log('done. bad:', bad.length);
   for (const b of bad.slice(0, 25)) console.log(' ', b);
 })();

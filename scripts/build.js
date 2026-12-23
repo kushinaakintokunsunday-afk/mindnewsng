@@ -2329,7 +2329,8 @@ function buildRedirects(redirects) {
   fs.mkdirSync(path.join(OUT, 'articles'), { recursive: true });
   let n = 0;
   for (const [oldSlug, canonSlug] of Object.entries(redirects)) {
-    const canonUrl = `${SITE.url}/articles/${canonSlug}.html`;
+    // a target starting with '/' is a direct path (e.g. /World-Immigration-News.html)
+    const canonUrl = canonSlug.startsWith('/') ? `${SITE.url}${canonSlug}` : `${SITE.url}/articles/${canonSlug}.html`;
     const html = `<!DOCTYPE html>
 <html lang="en">
 <head>

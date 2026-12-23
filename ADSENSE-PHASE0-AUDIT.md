@@ -30,6 +30,20 @@ Total 21,961.
 - Punch 3,409; Al Jazeera 1,302; Blueprint 1,332; Sun 1,035; Vanguard 745;
   Channels 436; Premium Times 316; BBC 184; other feed copy 519.
 
+## Search Console (read from the owner's account, 23 Dec 2026)
+
+- Indexed: **709** pages
+- Not indexed: **16,119**, of which
+  - Not found (404): **117**
+  - Discovered - currently not indexed: **12,658**
+  - Crawled - currently not indexed: **3,344**
+- Web search clicks in the shown period: **13**
+- Breadcrumbs enhancement: 14 valid, 0 invalid
+
+The "crawled - currently not indexed" group is Google's low-value signal; explicit
+`noindex` on class B/C turns that into a clean, intentional exclusion and leaves a
+small, strong indexable core.
+
 ## URL safety lists (mandatory gate)
 - `/rss.xml`: **50 URLs** -> `safety-rss-urls.txt`
 - Facebook posts, last 90 days (from `fb_state.json`): **3,503 URLs** -> `safety-fb-90d-urls.txt`
