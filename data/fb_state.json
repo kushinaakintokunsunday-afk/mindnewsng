@@ -10964,6 +10964,9 @@
   ],
   "spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year": [
    "2026-12-23T18:21:54.353010+00:00"
+  ],
+  "adc-crisis-appeal-court-upholds-gombe-s-right-to-challenge-mark-led-leadership": [
+   "2026-12-23T18:31:54.353189+00:00"
   ]
  },
  "days": {
@@ -11000,12 +11003,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2322
+  "2026-12-23": 2323
  },
- "last_ts": "2026-12-23T18:21:54.353010+00:00",
+ "last_ts": "2026-12-23T18:31:54.353189+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2c4bee3ac830664d5be07d88cad45802",
   "8bc9e3577eb040c4a987af3d8a55dbb1",
   "819662127a9d8b50ec00acc5e393e61e",
   "ccc8e9d1f1338ba48a9120a5193a4490",
@@ -11064,6 +11066,7 @@
   "9db5886665b1b1a14c3c429d48766c4b",
   "7e1b9c7bcd0277c9042fa1b027ff162b",
   "077fb14630f38925b786b8dd9da402e1",
-  "d6f5ed1fbbd9850670d8f8142b88a05c"
+  "d6f5ed1fbbd9850670d8f8142b88a05c",
+  "833c2c3a518a3e5140174a747a8bd6e8"
  ]
 }
