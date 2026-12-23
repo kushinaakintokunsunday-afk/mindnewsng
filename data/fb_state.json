@@ -10781,6 +10781,9 @@
   ],
   "luxembourg-names-30-countries-exempted-from-residence-permits-for-foreign-salari": [
    "2026-12-23T08:01:54.342008+00:00"
+  ],
+  "trump-says-no-iran-plans-after-meeting-new-israel-pm": [
+   "2026-12-23T08:11:54.342250+00:00"
   ]
  },
  "days": {
@@ -10817,12 +10820,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2260
+  "2026-12-23": 2261
  },
- "last_ts": "2026-12-23T08:01:54.342008+00:00",
+ "last_ts": "2026-12-23T08:11:54.342250+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c185447e4042165d5a58cc24982b91df",
   "4da80c9d714245824bf1af8fd952a128",
   "f07edb860304b893648b3f0da137eaec",
   "93c8b506d8206c30eaaaacd7418f45d3",
@@ -10881,6 +10883,7 @@
   "53d5f938d2fa08ab64f3202da2959ebc",
   "0a5456a90234bedd274fc2b8820773c9",
   "064e705278cf3f37ab60990eaed4e68f",
-  "67a1193a68ccd4af918309ff4dcab76d"
+  "67a1193a68ccd4af918309ff4dcab76d",
+  "48cfb27eb27ecdc2e0a73c1fbf019840"
  ]
 }
