@@ -10979,6 +10979,9 @@
   ],
   "tinubu-building-durable-infrastructure-says-smart-adeyemi": [
    "2026-12-23T19:11:54.353872+00:00"
+  ],
+  "africa-records-highest-ever-visa-free-travel-access-but-barriers-remain": [
+   "2026-12-23T19:21:54.354045+00:00"
   ]
  },
  "days": {
@@ -11015,12 +11018,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2327
+  "2026-12-23": 2328
  },
- "last_ts": "2026-12-23T19:11:54.353872+00:00",
+ "last_ts": "2026-12-23T19:21:54.354045+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ccc8e9d1f1338ba48a9120a5193a4490",
   "672099ce58005017a5903b822dbd6624",
   "dc17e17e4e7d0a0f07042def506059eb",
   "522320dbf06bd7c34fef7e2ecc455ecb",
@@ -11079,6 +11081,7 @@
   "d6f5ed1fbbd9850670d8f8142b88a05c",
   "833c2c3a518a3e5140174a747a8bd6e8",
   "c42b3d86d6381711ba68008eb9c4a16c",
-  "6c81cdf0f391ab412b733c30172b039c"
+  "6c81cdf0f391ab412b733c30172b039c",
+  "f1fc1d4c400a0ec509ed44eab228c9a9"
  ]
 }
