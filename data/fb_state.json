@@ -10760,6 +10760,9 @@
   ],
   "adeboye-urges-noc-on-grassroots-drive-for-la-2028": [
    "2026-12-23T06:51:54.340818+00:00"
+  ],
+  "transcorp-power-earns-safety-award-at-abuja-conference": [
+   "2026-12-23T07:01:54.340982+00:00"
   ]
  },
  "days": {
@@ -10796,12 +10799,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2253
+  "2026-12-23": 2254
  },
- "last_ts": "2026-12-23T06:51:54.340818+00:00",
+ "last_ts": "2026-12-23T07:01:54.340982+00:00",
  "nogood": 0,
  "img_hashes": [
-  "16ba111b1a0c0fffe0ed29aa70af74e1",
   "635a2a2d198520b748e677f029b486e0",
   "3d89e1fb006f14fda489b20e00592002",
   "98ab15b16023a8433c1cddea6dc7d11e",
@@ -10860,6 +10862,7 @@
   "dc17e17e4e7d0a0f07042def506059eb",
   "522320dbf06bd7c34fef7e2ecc455ecb",
   "94ca556eef790071dc4b223ba2e28d4c",
-  "e55c358809b2ead1fbb9c15a5a2a90e9"
+  "e55c358809b2ead1fbb9c15a5a2a90e9",
+  "3fbfd2bd991503b80133e76e0e170f6d"
  ]
 }
