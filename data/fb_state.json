@@ -11060,6 +11060,9 @@
   ],
   "governance-institute-trains-emerging-leaders-in-evidence-based-policymaking": [
    "2026-12-23T23:41:54.358415+00:00"
+  ],
+  "oxford-united-lose-appeal-against-january-transfer-fee-ban": [
+   "2026-12-23T23:51:54.358573+00:00"
   ]
  },
  "days": {
@@ -11096,12 +11099,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2354
+  "2026-12-23": 2355
  },
- "last_ts": "2026-12-23T23:41:54.358415+00:00",
+ "last_ts": "2026-12-23T23:51:54.358573+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3b7d4dcc2826f60c4eeabac7d699675f",
   "166835d48a8c15fbcd345d5a1dc14559",
   "7415757af1b769894623b42da0738ec5",
   "7c5b7d27f4aed2305022fbc00b099987",
@@ -11160,6 +11162,7 @@
   "8529ce60a8b48c6f4dd28ccb573c261b",
   "4dd09d568322dfe1a2831d21b2d8c308",
   "806e5a22d6bcb988e4589b67ab7d84a8",
-  "5c7a4ae8a15f1b5c7d0ad44264cca434"
+  "5c7a4ae8a15f1b5c7d0ad44264cca434",
+  "da52261d3c33760cfde4d8749cae88c9"
  ]
 }
