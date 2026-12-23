@@ -10994,6 +10994,9 @@
   ],
   "female-scholars-foundation-scholarship-2026-full-scholarship": [
    "2026-12-23T20:01:54.354717+00:00"
+  ],
+  "tinubu-s-policies-promote-youth-growth-development-oyetola": [
+   "2026-12-23T20:11:54.354874+00:00"
   ]
  },
  "days": {
@@ -11030,12 +11033,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2332
+  "2026-12-23": 2333
  },
- "last_ts": "2026-12-23T20:01:54.354717+00:00",
+ "last_ts": "2026-12-23T20:11:54.354874+00:00",
  "nogood": 0,
  "img_hashes": [
-  "94ca556eef790071dc4b223ba2e28d4c",
   "e55c358809b2ead1fbb9c15a5a2a90e9",
   "3fbfd2bd991503b80133e76e0e170f6d",
   "53d5f938d2fa08ab64f3202da2959ebc",
@@ -11094,6 +11096,7 @@
   "f1fc1d4c400a0ec509ed44eab228c9a9",
   "cfde57c4793095c7a3ed5f7693e57b61",
   "3bf1ad22033c0fe121ed4cf28246decf",
-  "178a5b1fe763c8eb6451f01ce8cbb184"
+  "178a5b1fe763c8eb6451f01ce8cbb184",
+  "f7c1491fb913e265481a5b11a5364824"
  ]
 }
