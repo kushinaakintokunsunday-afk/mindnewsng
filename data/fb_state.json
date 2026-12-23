@@ -10787,6 +10787,9 @@
   ],
   "inec-declares-readiness-for-2027-polls-in-abia-confirms-deployment-of-bvas-irev": [
    "2026-12-23T08:21:54.342415+00:00"
+  ],
+  "galadima-military-rule-was-more-democratic-than-tinubu-s-government": [
+   "2026-12-23T08:31:54.342574+00:00"
   ]
  },
  "days": {
@@ -10823,12 +10826,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2262
+  "2026-12-23": 2263
  },
- "last_ts": "2026-12-23T08:21:54.342415+00:00",
+ "last_ts": "2026-12-23T08:31:54.342574+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4da80c9d714245824bf1af8fd952a128",
   "f07edb860304b893648b3f0da137eaec",
   "93c8b506d8206c30eaaaacd7418f45d3",
   "6cacb5090bb4fb20d2781de0dc16e0c5",
@@ -10887,6 +10889,7 @@
   "0a5456a90234bedd274fc2b8820773c9",
   "064e705278cf3f37ab60990eaed4e68f",
   "67a1193a68ccd4af918309ff4dcab76d",
-  "48cfb27eb27ecdc2e0a73c1fbf019840"
+  "48cfb27eb27ecdc2e0a73c1fbf019840",
+  "60ee25837a9e49d4e63f21aa2547261a"
  ]
 }
