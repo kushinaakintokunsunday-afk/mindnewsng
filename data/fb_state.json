@@ -11009,6 +11009,9 @@
   ],
   "apc-deploys-127-800-canvassers-in-oyo-targets-2m-votes-for-tinubu": [
    "2026-12-23T20:51:54.355542+00:00"
+  ],
+  "mfm-awards-scholarships-to-22-indigent-students-across-four-states": [
+   "2026-12-23T21:01:54.355694+00:00"
   ]
  },
  "days": {
@@ -11045,12 +11048,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2337
+  "2026-12-23": 2338
  },
- "last_ts": "2026-12-23T20:51:54.355542+00:00",
+ "last_ts": "2026-12-23T21:01:54.355694+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0a5456a90234bedd274fc2b8820773c9",
   "064e705278cf3f37ab60990eaed4e68f",
   "67a1193a68ccd4af918309ff4dcab76d",
   "48cfb27eb27ecdc2e0a73c1fbf019840",
@@ -11109,6 +11111,7 @@
   "f7c1491fb913e265481a5b11a5364824",
   "90d5e1380acdaf1c3b5a1028c8036d72",
   "48f5657d36e2803948c04d8e67703f78",
-  "9afab8da4a32e00eaf04af28ceb6bec9"
+  "9afab8da4a32e00eaf04af28ceb6bec9",
+  "87c52f06036e52eb40e5e4649a88ac3d"
  ]
 }
