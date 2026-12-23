@@ -11051,6 +11051,9 @@
   ],
   "efl-lifts-burnley-s-transfer-embargo-ahead-of-january-window": [
    "2026-12-23T23:11:54.357920+00:00"
+  ],
+  "pdp-names-wike-patron-of-osun-senator-s-campaign-council": [
+   "2026-12-23T23:21:54.358093+00:00"
   ]
  },
  "days": {
@@ -11087,12 +11090,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2351
+  "2026-12-23": 2352
  },
- "last_ts": "2026-12-23T23:11:54.357920+00:00",
+ "last_ts": "2026-12-23T23:21:54.358093+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0c3190c88bd6c33d515b0e58c450e6f9",
   "e1dddfdc5e035164cd2809158b19dedf",
   "003d063bef6e355519556449673f9afe",
   "3b7d4dcc2826f60c4eeabac7d699675f",
@@ -11151,6 +11153,7 @@
   "662d2ba23d53dc8ffc8072e6a1f206f1",
   "c4a33d5f3cebe1853871f72e64becb9c",
   "65c24d90dea60524d3dd7ecece6ec83c",
-  "8529ce60a8b48c6f4dd28ccb573c261b"
+  "8529ce60a8b48c6f4dd28ccb573c261b",
+  "4dd09d568322dfe1a2831d21b2d8c308"
  ]
 }
