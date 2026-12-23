@@ -10853,6 +10853,9 @@
   ],
   "travelling-this-christmas-why-nigerian-passengers-are-being-denied-boarding-over": [
    "2026-12-23T12:01:54.346072+00:00"
+  ],
+  "deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire": [
+   "2026-12-23T12:11:54.346251+00:00"
   ]
  },
  "days": {
@@ -10889,12 +10892,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2284
+  "2026-12-23": 2285
  },
- "last_ts": "2026-12-23T12:01:54.346072+00:00",
+ "last_ts": "2026-12-23T12:11:54.346251+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b64e9a359d7dee0ee7778fcc5dab83a7",
   "3a49c237325c6c358ec987f4a872dcd7",
   "a47a5765af78b545007fb73cd520245c",
   "61d3409dac204c56f1518a22915f66bf",
@@ -10953,6 +10955,7 @@
   "3b7d4dcc2826f60c4eeabac7d699675f",
   "166835d48a8c15fbcd345d5a1dc14559",
   "7415757af1b769894623b42da0738ec5",
-  "7c5b7d27f4aed2305022fbc00b099987"
+  "7c5b7d27f4aed2305022fbc00b099987",
+  "5471a963b16841b64717e3ad2f62d001"
  ]
 }
