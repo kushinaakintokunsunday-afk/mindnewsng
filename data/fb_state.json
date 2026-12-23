@@ -10841,6 +10841,9 @@
   ],
   "key-fixes-to-make-nigeria-s-primary-healthcare-centres-work-experts": [
    "2026-12-23T11:21:54.345391+00:00"
+  ],
+  "fg-approves-funds-for-njfp-in-2027-budget-targets-expansion": [
+   "2026-12-23T11:31:54.345560+00:00"
   ]
  },
  "days": {
@@ -10877,12 +10880,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2280
+  "2026-12-23": 2281
  },
- "last_ts": "2026-12-23T11:21:54.345391+00:00",
+ "last_ts": "2026-12-23T11:31:54.345560+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c81f857ebc92da477f64994cf510f514",
   "6adeb80cd40fe3a52e094c2535d39b9c",
   "f0c27e63d359e38a407001b3cfa7b569",
   "b64e9a359d7dee0ee7778fcc5dab83a7",
@@ -10941,6 +10943,7 @@
   "0c3190c88bd6c33d515b0e58c450e6f9",
   "e1dddfdc5e035164cd2809158b19dedf",
   "003d063bef6e355519556449673f9afe",
-  "3b7d4dcc2826f60c4eeabac7d699675f"
+  "3b7d4dcc2826f60c4eeabac7d699675f",
+  "166835d48a8c15fbcd345d5a1dc14559"
  ]
 }
