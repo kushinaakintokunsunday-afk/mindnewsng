@@ -10871,6 +10871,9 @@
   ],
   "police-arrest-man-over-n5m-kidnap-threat-in-bauchi": [
    "2026-12-23T13:01:54.347282+00:00"
+  ],
+  "2027-elections-nuc-asks-universities-to-decide-academic-calendar-adjustments": [
+   "2026-12-23T13:11:54.347447+00:00"
   ]
  },
  "days": {
@@ -10907,12 +10910,11 @@
   "2026-12-20": 1925,
   "2026-12-21": 2067,
   "2026-12-22": 2211,
-  "2026-12-23": 2290
+  "2026-12-23": 2291
  },
- "last_ts": "2026-12-23T13:01:54.347282+00:00",
+ "last_ts": "2026-12-23T13:11:54.347447+00:00",
  "nogood": 0,
  "img_hashes": [
-  "2e4d58bb30ab3b9abd8a9aa3b95e93f1",
   "1273ed10ba3a476b8af120177296d98f",
   "e4688ce0a4e0d6f46bef5bdb6e34b3e3",
   "f583071d469df56649dbbea8cd2cb284",
@@ -10971,6 +10973,7 @@
   "9729646dd063026de33e27f323d0995e",
   "13ecaeaa446d642f966c9ac0f2901662",
   "7f7b348d4652e6f6bd112fea9ca71004",
-  "b26d8da996e95ef8f253d66afa0e7e32"
+  "b26d8da996e95ef8f253d66afa0e7e32",
+  "c0de9533eabb540f7df67447386471bd"
  ]
 }
