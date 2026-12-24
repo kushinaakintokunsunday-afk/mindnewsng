@@ -11294,6 +11294,9 @@
   ],
   "bad-weather-disrupts-christmas-holiday-travel-in-us": [
    "2026-12-24T12:41:54.371823+00:00"
+  ],
+  "fg-unveils-academic-database-with-516-306-research-works": [
+   "2026-12-24T12:51:54.371987+00:00"
   ]
  },
  "days": {
@@ -11331,12 +11334,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2432
+  "2026-12-24": 2433
  },
- "last_ts": "2026-12-24T12:41:54.371823+00:00",
+ "last_ts": "2026-12-24T12:51:54.371987+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8529ce60a8b48c6f4dd28ccb573c261b",
   "4dd09d568322dfe1a2831d21b2d8c308",
   "806e5a22d6bcb988e4589b67ab7d84a8",
   "5c7a4ae8a15f1b5c7d0ad44264cca434",
@@ -11395,6 +11397,7 @@
   "3d8695cf691df10233fdee38c30423d7",
   "c588c61741ff00bb1f0ce58076551647",
   "10543e43e33f5ea5ec9dbfa89a7aeae4",
-  "34e1c9cf582e631f16e3ef52caffe8fc"
+  "34e1c9cf582e631f16e3ef52caffe8fc",
+  "2517de09e14f8f5ede9de8754fc76fe2"
  ]
 }
