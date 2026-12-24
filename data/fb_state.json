@@ -11405,6 +11405,9 @@
   ],
   "uk-changes-skilled-worker-settlement-rules-gives-some-existing-workers-five-year": [
    "2026-12-24T19:01:54.378318+00:00"
+  ],
+  "oau-accounting-graduate-who-won-scholarships-emerges-second-best-in-faculty-shar": [
+   "2026-12-24T19:11:54.378492+00:00"
   ]
  },
  "days": {
@@ -11442,12 +11445,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2470
+  "2026-12-24": 2471
  },
- "last_ts": "2026-12-24T19:01:54.378318+00:00",
+ "last_ts": "2026-12-24T19:11:54.378492+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1596c1d5bc46289e4409ebe5303e07b1",
   "b2082a3cabf32381f2c34ac8605eabb1",
   "fa2d10aa7d492dc17b497cb8f62d2f80",
   "0c3190c88bd6c33d515b0e58c450e6f9",
@@ -11506,6 +11508,7 @@
   "0ba22a6e478778c092e41f569e05edf9",
   "edc0de9c9005712e600c249577d57a5c",
   "55b36597bd680612955bc96ebd93141f",
-  "088092a18adfafdfc9f21c81252814e1"
+  "088092a18adfafdfc9f21c81252814e1",
+  "0ef6a8c6588fa5584d2ceb806bcd3a6d"
  ]
 }
