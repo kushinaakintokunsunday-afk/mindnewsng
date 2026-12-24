@@ -11114,6 +11114,9 @@
   ],
   "numbers-with-a-narrative-how-to-turn-complex-data-into-compelling-action-by-ruth": [
    "2026-12-24T02:41:54.361537+00:00"
+  ],
+  "when-is-the-right-time-for-a-nigerian-president-of-southeast-extraction-by-ikech": [
+   "2026-12-24T02:51:54.361728+00:00"
   ]
  },
  "days": {
@@ -11151,12 +11154,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2372
+  "2026-12-24": 2373
  },
- "last_ts": "2026-12-24T02:41:54.361537+00:00",
+ "last_ts": "2026-12-24T02:51:54.361728+00:00",
  "nogood": 0,
  "img_hashes": [
-  "59ce75ca01cb3bd0b5fbb7dff81985bf",
   "c73de7884802ce4dc8b4a16412c2a10c",
   "3f76481a793c3394cfa612f52cd2d0fc",
   "d3ae7c46efeb99c637d3634d70f50069",
@@ -11215,6 +11217,7 @@
   "bd05e3f4ee3f3600728873ef5f7a1505",
   "09f8e9b5a939710718efa5a90300dfd8",
   "9ae2ab3393693f03171b8482f8a49ddd",
-  "70f0508e53494c7840d5867440772605"
+  "70f0508e53494c7840d5867440772605",
+  "b96af08914669df0124975cd657c6833"
  ]
 }
