@@ -11450,6 +11450,9 @@
   ],
   "trump-says-he-ll-soon-decide-on-possible-cuba-military-action": [
    "2026-12-24T21:31:54.380934+00:00"
+  ],
+  "police-arrest-35-year-old-suspected-cultist-recover-firearm-in-ogun": [
+   "2026-12-24T21:41:54.381089+00:00"
   ]
  },
  "days": {
@@ -11487,12 +11490,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2485
+  "2026-12-24": 2486
  },
- "last_ts": "2026-12-24T21:31:54.380934+00:00",
+ "last_ts": "2026-12-24T21:41:54.381089+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7d537bb3dbca85014184c48ebb46991d",
   "178183e12114acc397c7acbc286ce738",
   "2f10a03e6253174ca43af51f2b635cf6",
   "c52b87488f5b820fb9a3ae78ddddfe7e",
@@ -11551,6 +11553,7 @@
   "abc6c57792d4072484cd8b7e2bc7a74b",
   "67eb47d9c07645e59bc3fe160caee6f4",
   "453a6ceb16da046364436c2c8e06caa9",
-  "01dac4088a31b679c6b3e200f9178d7d"
+  "01dac4088a31b679c6b3e200f9178d7d",
+  "a74fe1ec90139dfc2746c3da417854ba"
  ]
 }
