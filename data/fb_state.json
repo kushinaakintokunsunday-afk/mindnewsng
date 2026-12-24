@@ -11459,6 +11459,9 @@
   ],
   "2027-ogun-students-urge-leaders-to-prioritise-governance-over-politics": [
    "2026-12-24T22:01:54.381409+00:00"
+  ],
+  "harmattan-fire-service-urges-caution-during-festivities-raises-alert-level": [
+   "2026-12-24T22:11:54.381569+00:00"
   ]
  },
  "days": {
@@ -11496,12 +11499,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2488
+  "2026-12-24": 2489
  },
- "last_ts": "2026-12-24T22:01:54.381409+00:00",
+ "last_ts": "2026-12-24T22:11:54.381569+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c52b87488f5b820fb9a3ae78ddddfe7e",
   "9857c67715d91383a0d273793d2a680c",
   "9fcd06642a54ab68dc3c92cecb32d352",
   "e832c4248e037640b5c2878d967b50e0",
@@ -11560,6 +11562,7 @@
   "01dac4088a31b679c6b3e200f9178d7d",
   "a74fe1ec90139dfc2746c3da417854ba",
   "3301ecd6e3d72e1e8a05441c8b0a2dc1",
-  "79dbb910c939d315abf8ff8a9f73028b"
+  "79dbb910c939d315abf8ff8a9f73028b",
+  "676e0dea57730daf85ee59d972d88791"
  ]
 }
