@@ -11273,6 +11273,9 @@
   ],
   "paramilitary-recruitment-successful-applicants-to-begin-documentation-december-2": [
    "2026-12-24T11:31:54.370690+00:00"
+  ],
+  "truecaller-blocks-48-9-billion-spam-calls-in-nigeria-in-2026": [
+   "2026-12-24T11:41:54.370835+00:00"
   ]
  },
  "days": {
@@ -11310,12 +11313,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2425
+  "2026-12-24": 2426
  },
- "last_ts": "2026-12-24T11:31:54.370690+00:00",
+ "last_ts": "2026-12-24T11:41:54.370835+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c159d9aeb3155eb30f04a755a1c67c11",
   "7516dca7655f8a28453dfcc632b366f4",
   "399d3b1bb42ed3352c96952600896609",
   "662d2ba23d53dc8ffc8072e6a1f206f1",
@@ -11374,6 +11376,7 @@
   "580e6b6409f09abfad34206de368c877",
   "a118ac1ac4ebac49b1495aaf4ed7fee0",
   "b92689ca860630541f91aac7f5267b4f",
-  "ca7fbe0f3527e315c1e1abd5476a6266"
+  "ca7fbe0f3527e315c1e1abd5476a6266",
+  "7dc0793f35c826c7868b0ab568a49a96"
  ]
 }
