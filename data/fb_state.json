@@ -11096,6 +11096,9 @@
   ],
   "uk-sets-validity-period-for-english-test-certificates-used-in-british-citizenshi": [
    "2026-12-24T01:41:54.360487+00:00"
+  ],
+  "us-alert-states-tighten-christmas-security": [
+   "2026-12-24T01:51:54.360700+00:00"
   ]
  },
  "days": {
@@ -11133,12 +11136,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2366
+  "2026-12-24": 2367
  },
- "last_ts": "2026-12-24T01:41:54.360487+00:00",
+ "last_ts": "2026-12-24T01:51:54.360700+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fd4bfc34802c62a5d3195b6991287c54",
   "f9008d6f5622e455af961647c5d8b942",
   "1c198c3c9f4e0b607e6b5e09fbfe57e5",
   "62677489f18b470fcb2a647c3bb94fa4",
@@ -11197,6 +11199,7 @@
   "035b609f75654f5a59d9d6c46b4bd5bc",
   "e80ac0188c955fe3423ef85ee9a9404a",
   "05ab383e370a918b9b2bae36304158cc",
-  "29fe590af8c300e48b7404ceb9d8749b"
+  "29fe590af8c300e48b7404ceb9d8749b",
+  "a63df6ec3536848a87d75837df13c3c1"
  ]
 }
