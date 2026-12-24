@@ -11339,6 +11339,9 @@
   ],
   "green-card-seekers-face-200-000-increase-as-us-revises-investment-rules": [
    "2026-12-24T15:11:54.374325+00:00"
+  ],
+  "uk-announces-visa-route-that-got-fewer-foreign-applicants": [
+   "2026-12-24T15:21:54.374520+00:00"
   ]
  },
  "days": {
@@ -11376,12 +11379,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2447
+  "2026-12-24": 2448
  },
- "last_ts": "2026-12-24T15:11:54.374325+00:00",
+ "last_ts": "2026-12-24T15:21:54.374520+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ad4f2783f32ec4a5e769c86f4b208841",
   "035b609f75654f5a59d9d6c46b4bd5bc",
   "e80ac0188c955fe3423ef85ee9a9404a",
   "05ab383e370a918b9b2bae36304158cc",
@@ -11440,6 +11442,7 @@
   "e2d7214278128ca57edd41822f18cbce",
   "4424c78253dae81d3147177946235e47",
   "8edb6dbd4928b83e3c7cb9e2d7e4b208",
-  "9eefdf61f964e11220872adcbad920bb"
+  "9eefdf61f964e11220872adcbad920bb",
+  "2266b9c936141c34d580db6ba75e0bd7"
  ]
 }
