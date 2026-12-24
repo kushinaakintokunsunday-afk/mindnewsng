@@ -11441,6 +11441,9 @@
   ],
   "court-dismisses-adc-suit-seeking-disqualification-of-7-apc-govs": [
    "2026-12-24T21:01:54.380460+00:00"
+  ],
+  "airfares-keyamo-defends-tinubu-s-reforms-faults-atiku-s-criticism": [
+   "2026-12-24T21:11:54.380614+00:00"
   ]
  },
  "days": {
@@ -11478,12 +11481,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2482
+  "2026-12-24": 2483
  },
- "last_ts": "2026-12-24T21:01:54.380460+00:00",
+ "last_ts": "2026-12-24T21:11:54.380614+00:00",
  "nogood": 0,
  "img_hashes": [
-  "84359a87dd695b87be46486d4e8b84d8",
   "32b22f59fba0d1bd678d5a1af83b382d",
   "c4cc93b4a51c7745d33f0e9179a6661a",
   "7d537bb3dbca85014184c48ebb46991d",
@@ -11542,6 +11544,7 @@
   "bde5fb934541661ddc6eeb3174e2c56f",
   "91263202e8b0fd53f960503a62f082b3",
   "3ec44c9304f5aaf562645fafb254dc6f",
-  "abc6c57792d4072484cd8b7e2bc7a74b"
+  "abc6c57792d4072484cd8b7e2bc7a74b",
+  "67eb47d9c07645e59bc3fe160caee6f4"
  ]
 }
