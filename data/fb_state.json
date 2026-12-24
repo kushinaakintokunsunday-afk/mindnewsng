@@ -11399,6 +11399,9 @@
   ],
   "christmas-don-t-lose-hope-akpabio-urges-nigerians": [
    "2026-12-24T18:41:54.377945+00:00"
+  ],
+  "canada-extends-temporary-work-permit-measure-for-provincial-nominees-through-202": [
+   "2026-12-24T18:51:54.378121+00:00"
   ]
  },
  "days": {
@@ -11436,12 +11439,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2468
+  "2026-12-24": 2469
  },
- "last_ts": "2026-12-24T18:41:54.377945+00:00",
+ "last_ts": "2026-12-24T18:51:54.378121+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6060b282a45e20a4c2676de8eaaa0d3c",
   "dcb1335176702d3922fda6689aabcdbe",
   "1596c1d5bc46289e4409ebe5303e07b1",
   "b2082a3cabf32381f2c34ac8605eabb1",
@@ -11500,6 +11502,7 @@
   "60ff095d8156836cc3d78a98e69828cf",
   "e7cd9029b59bf06d94dcc377a3f6e202",
   "0ba22a6e478778c092e41f569e05edf9",
-  "edc0de9c9005712e600c249577d57a5c"
+  "edc0de9c9005712e600c249577d57a5c",
+  "55b36597bd680612955bc96ebd93141f"
  ]
 }
