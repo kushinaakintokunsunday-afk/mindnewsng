@@ -11246,6 +11246,9 @@
   ],
   "settle-outstanding-bills-power-water-will-be-restored-johannesburg-mayor-tells-n": [
    "2026-12-24T10:01:54.369206+00:00"
+  ],
+  "frc-launches-digital-platform-to-strengthen-regulatory-enforcement": [
+   "2026-12-24T10:11:54.369362+00:00"
   ]
  },
  "days": {
@@ -11283,12 +11286,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2416
+  "2026-12-24": 2417
  },
- "last_ts": "2026-12-24T10:01:54.369206+00:00",
+ "last_ts": "2026-12-24T10:11:54.369362+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f7c1491fb913e265481a5b11a5364824",
   "90d5e1380acdaf1c3b5a1028c8036d72",
   "48f5657d36e2803948c04d8e67703f78",
   "9afab8da4a32e00eaf04af28ceb6bec9",
@@ -11347,6 +11349,7 @@
   "e832c4248e037640b5c2878d967b50e0",
   "80d19b1d230c6c803e18c58b0fc0d1e3",
   "59c09d19774178a2536c1015c1e26429",
-  "fabed1dd7900071ed4d4befa9ceee5d9"
+  "fabed1dd7900071ed4d4befa9ceee5d9",
+  "92ce3b378756e8f160a508523c7d8cd2"
  ]
 }
