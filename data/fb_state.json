@@ -11402,6 +11402,9 @@
   ],
   "canada-extends-temporary-work-permit-measure-for-provincial-nominees-through-202": [
    "2026-12-24T18:51:54.378121+00:00"
+  ],
+  "uk-changes-skilled-worker-settlement-rules-gives-some-existing-workers-five-year": [
+   "2026-12-24T19:01:54.378318+00:00"
   ]
  },
  "days": {
@@ -11439,12 +11442,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2469
+  "2026-12-24": 2470
  },
- "last_ts": "2026-12-24T18:51:54.378121+00:00",
+ "last_ts": "2026-12-24T19:01:54.378318+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dcb1335176702d3922fda6689aabcdbe",
   "1596c1d5bc46289e4409ebe5303e07b1",
   "b2082a3cabf32381f2c34ac8605eabb1",
   "fa2d10aa7d492dc17b497cb8f62d2f80",
@@ -11503,6 +11505,7 @@
   "e7cd9029b59bf06d94dcc377a3f6e202",
   "0ba22a6e478778c092e41f569e05edf9",
   "edc0de9c9005712e600c249577d57a5c",
-  "55b36597bd680612955bc96ebd93141f"
+  "55b36597bd680612955bc96ebd93141f",
+  "088092a18adfafdfc9f21c81252814e1"
  ]
 }
