@@ -11471,6 +11471,9 @@
   ],
   "rainbow-coalition-facing-collapse-in-kwara-pdp-candidates": [
    "2026-12-24T22:41:54.382054+00:00"
+  ],
+  "drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq": [
+   "2026-12-24T22:51:54.382267+00:00"
   ]
  },
  "days": {
@@ -11508,12 +11511,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2492
+  "2026-12-24": 2493
  },
- "last_ts": "2026-12-24T22:41:54.382054+00:00",
+ "last_ts": "2026-12-24T22:51:54.382267+00:00",
  "nogood": 0,
  "img_hashes": [
-  "80d19b1d230c6c803e18c58b0fc0d1e3",
   "59c09d19774178a2536c1015c1e26429",
   "fabed1dd7900071ed4d4befa9ceee5d9",
   "92ce3b378756e8f160a508523c7d8cd2",
@@ -11572,6 +11574,7 @@
   "676e0dea57730daf85ee59d972d88791",
   "ca903f6eb5a75b347ec2003a6298f0f9",
   "632860fd16c8a993bfb50bbe190c787b",
-  "be3941fe2c8656233f0882095aa1bf66"
+  "be3941fe2c8656233f0882095aa1bf66",
+  "2b70198dbe376173f920355e97d33414"
  ]
 }
