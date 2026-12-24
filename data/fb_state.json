@@ -11429,6 +11429,9 @@
   ],
   "nigerian-cleric-donates-food-cash-to-over-500-older-people-in-malawi": [
    "2026-12-24T20:21:54.379751+00:00"
+  ],
+  "nema-launches-operation-eagle-eye-in-niger-to-prevent-festive-road-crashes": [
+   "2026-12-24T20:31:54.379920+00:00"
   ]
  },
  "days": {
@@ -11466,12 +11469,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2478
+  "2026-12-24": 2479
  },
- "last_ts": "2026-12-24T20:21:54.379751+00:00",
+ "last_ts": "2026-12-24T20:31:54.379920+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e930ab379358c1f0000cf38399a0cb41",
   "4daa8bb641de028729e3c10ba9c0594f",
   "74acfe7b8c506daae402874f6ea9fe1c",
   "84359a87dd695b87be46486d4e8b84d8",
@@ -11530,6 +11532,7 @@
   "50ff391dc9597fbfd6f58f4a8b48b96f",
   "29818c7dd47a8f23c9e474e87345f70e",
   "d73aeadddd3570ad0e4d5f78e8227b85",
-  "bde5fb934541661ddc6eeb3174e2c56f"
+  "bde5fb934541661ddc6eeb3174e2c56f",
+  "91263202e8b0fd53f960503a62f082b3"
  ]
 }
