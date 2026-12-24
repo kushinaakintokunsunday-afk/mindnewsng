@@ -11225,6 +11225,9 @@
   ],
   "ipob-dismisses-terror-funding-link-asks-fg-to-address-sunday-igboho-question": [
    "2026-12-24T08:51:54.368085+00:00"
+  ],
+  "nigerians-receive-69-2bn-spam-calls-in-2026": [
+   "2026-12-24T09:01:54.368226+00:00"
   ]
  },
  "days": {
@@ -11262,12 +11265,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2409
+  "2026-12-24": 2410
  },
- "last_ts": "2026-12-24T08:51:54.368085+00:00",
+ "last_ts": "2026-12-24T09:01:54.368226+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f1fc1d4c400a0ec509ed44eab228c9a9",
   "cfde57c4793095c7a3ed5f7693e57b61",
   "3bf1ad22033c0fe121ed4cf28246decf",
   "178a5b1fe763c8eb6451f01ce8cbb184",
@@ -11326,6 +11328,7 @@
   "2f10a03e6253174ca43af51f2b635cf6",
   "c52b87488f5b820fb9a3ae78ddddfe7e",
   "9857c67715d91383a0d273793d2a680c",
-  "9fcd06642a54ab68dc3c92cecb32d352"
+  "9fcd06642a54ab68dc3c92cecb32d352",
+  "e832c4248e037640b5c2878d967b50e0"
  ]
 }
