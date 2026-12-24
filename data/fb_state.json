@@ -11288,6 +11288,9 @@
   ],
   "nigerians-face-bleak-christmas-as-electricity-generation-drops-below-4-000mw": [
    "2026-12-24T12:21:54.371479+00:00"
+  ],
+  "axxela-achieves-one-billion-scm-in-natural-gas-deliveries-to-its-customers-in-20": [
+   "2026-12-24T12:31:54.371658+00:00"
   ]
  },
  "days": {
@@ -11325,12 +11328,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2430
+  "2026-12-24": 2431
  },
- "last_ts": "2026-12-24T12:21:54.371479+00:00",
+ "last_ts": "2026-12-24T12:31:54.371658+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c4a33d5f3cebe1853871f72e64becb9c",
   "65c24d90dea60524d3dd7ecece6ec83c",
   "8529ce60a8b48c6f4dd28ccb573c261b",
   "4dd09d568322dfe1a2831d21b2d8c308",
@@ -11389,6 +11391,7 @@
   "7dc0793f35c826c7868b0ab568a49a96",
   "292116c7b1218fce04e3b64230f24ce2",
   "3d8695cf691df10233fdee38c30423d7",
-  "c588c61741ff00bb1f0ce58076551647"
+  "c588c61741ff00bb1f0ce58076551647",
+  "10543e43e33f5ea5ec9dbfa89a7aeae4"
  ]
 }
