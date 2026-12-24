@@ -11252,6 +11252,9 @@
   ],
   "isef-scholarship-2027-121-nigerian-students-to-receive-financial-support-how-to-": [
    "2026-12-24T10:21:54.369522+00:00"
+  ],
+  "canada-opens-application-pool-for-9-196-work-and-travel-visas-for-citizens-of-1-": [
+   "2026-12-24T10:31:54.369710+00:00"
   ]
  },
  "days": {
@@ -11289,12 +11292,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2418
+  "2026-12-24": 2419
  },
- "last_ts": "2026-12-24T10:21:54.369522+00:00",
+ "last_ts": "2026-12-24T10:31:54.369710+00:00",
  "nogood": 0,
  "img_hashes": [
-  "48f5657d36e2803948c04d8e67703f78",
   "9afab8da4a32e00eaf04af28ceb6bec9",
   "87c52f06036e52eb40e5e4649a88ac3d",
   "7884d63b6f7f8bc9f3aa7d2aea5100a9",
@@ -11353,6 +11355,7 @@
   "59c09d19774178a2536c1015c1e26429",
   "fabed1dd7900071ed4d4befa9ceee5d9",
   "92ce3b378756e8f160a508523c7d8cd2",
-  "1d79ebb76e74a3536699489d47f19644"
+  "1d79ebb76e74a3536699489d47f19644",
+  "95959b9b7514e9701dee0f712455e634"
  ]
 }
