@@ -11201,6 +11201,9 @@
   ],
   "christmas-tinubu-orders-deployment-of-operatives-to-plateau-kogi-other-states": [
    "2026-12-24T07:31:54.366671+00:00"
+  ],
+  "nigerians-now-borrow-to-pay-rent-fees-hospital-bills-report": [
+   "2026-12-24T07:41:54.366844+00:00"
   ]
  },
  "days": {
@@ -11238,12 +11241,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2401
+  "2026-12-24": 2402
  },
- "last_ts": "2026-12-24T07:31:54.366671+00:00",
+ "last_ts": "2026-12-24T07:41:54.366844+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d6f5ed1fbbd9850670d8f8142b88a05c",
   "833c2c3a518a3e5140174a747a8bd6e8",
   "c42b3d86d6381711ba68008eb9c4a16c",
   "6c81cdf0f391ab412b733c30172b039c",
@@ -11302,6 +11304,7 @@
   "32b22f59fba0d1bd678d5a1af83b382d",
   "c4cc93b4a51c7745d33f0e9179a6661a",
   "7d537bb3dbca85014184c48ebb46991d",
-  "178183e12114acc397c7acbc286ce738"
+  "178183e12114acc397c7acbc286ce738",
+  "2f10a03e6253174ca43af51f2b635cf6"
  ]
 }
