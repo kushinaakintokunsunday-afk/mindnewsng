@@ -11132,6 +11132,9 @@
   ],
   "campaign-attacks-ndc-plans-january-protest-at-police-inec-hqtrs": [
    "2026-12-24T03:41:54.362696+00:00"
+  ],
+  "amaechi-alleges-gunfire-at-rivers-campaign-visit": [
+   "2026-12-24T03:51:54.362857+00:00"
   ]
  },
  "days": {
@@ -11169,12 +11172,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2378
+  "2026-12-24": 2379
  },
- "last_ts": "2026-12-24T03:41:54.362696+00:00",
+ "last_ts": "2026-12-24T03:51:54.362857+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e7a53b02d51ecfa2d9ed0f591a3f83c5",
   "f016bcf0dc27edf5f295014f713b03e4",
   "93f51ee6f93eb8f8064b7de5e9ea61f6",
   "4694c570efb5df8689f61585d9a8353f",
@@ -11233,6 +11235,7 @@
   "6060b282a45e20a4c2676de8eaaa0d3c",
   "dcb1335176702d3922fda6689aabcdbe",
   "1596c1d5bc46289e4409ebe5303e07b1",
-  "b2082a3cabf32381f2c34ac8605eabb1"
+  "b2082a3cabf32381f2c34ac8605eabb1",
+  "fa2d10aa7d492dc17b497cb8f62d2f80"
  ]
 }
