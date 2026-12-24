@@ -11351,6 +11351,9 @@
   ],
   "2027-mastercard-foundation-fully-funded-scholarships-nigerians-can-apply-to-stud": [
    "2026-12-24T16:01:54.375253+00:00"
+  ],
+  "us-work-permit-delays-hit-6-5-months-international-graduates-lose-job-offers-and": [
+   "2026-12-24T16:11:54.375419+00:00"
   ]
  },
  "days": {
@@ -11388,12 +11391,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2452
+  "2026-12-24": 2453
  },
- "last_ts": "2026-12-24T16:01:54.375253+00:00",
+ "last_ts": "2026-12-24T16:11:54.375419+00:00",
  "nogood": 0,
  "img_hashes": [
-  "29fe590af8c300e48b7404ceb9d8749b",
   "a63df6ec3536848a87d75837df13c3c1",
   "92bdcb7a9488871daf4f858580171204",
   "bd05e3f4ee3f3600728873ef5f7a1505",
@@ -11452,6 +11454,7 @@
   "2266b9c936141c34d580db6ba75e0bd7",
   "e0633cd519fdbd7e35567955ced6de55",
   "99e7c9d1257b47889336181766d83c38",
-  "700295d3f67de3bf7143538a19c1838f"
+  "700295d3f67de3bf7143538a19c1838f",
+  "300b04a43c5d998ec920ac55a5ffefe2"
  ]
 }
