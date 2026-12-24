@@ -11087,6 +11087,9 @@
   ],
   "france-sets-validity-period-for-foreigners-language-test-certificates-used-for-f": [
    "2026-12-24T01:11:54.359939+00:00"
+  ],
+  "nasarawa-launches-youth-wealth-creation-programme-offering-scholarships-skills-t": [
+   "2026-12-24T01:21:54.360161+00:00"
   ]
  },
  "days": {
@@ -11124,12 +11127,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2363
+  "2026-12-24": 2364
  },
- "last_ts": "2026-12-24T01:11:54.359939+00:00",
+ "last_ts": "2026-12-24T01:21:54.360161+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c0de9533eabb540f7df67447386471bd",
   "ee108edc6616c1a377249534939ec7b2",
   "fd4bfc34802c62a5d3195b6991287c54",
   "f9008d6f5622e455af961647c5d8b942",
@@ -11188,6 +11190,7 @@
   "98efe38534757f3860e4c354e6238612",
   "ad4f2783f32ec4a5e769c86f4b208841",
   "035b609f75654f5a59d9d6c46b4bd5bc",
-  "e80ac0188c955fe3423ef85ee9a9404a"
+  "e80ac0188c955fe3423ef85ee9a9404a",
+  "05ab383e370a918b9b2bae36304158cc"
  ]
 }
