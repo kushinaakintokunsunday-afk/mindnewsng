@@ -11237,6 +11237,9 @@
   ],
   "fg-moves-to-rescue-moribund-fertiliser-industry-cut-farmers-production-costs": [
    "2026-12-24T09:31:54.368758+00:00"
+  ],
+  "black-christmas-new-year-looms-as-nigeria-s-power-supply-plunges": [
+   "2026-12-24T09:41:54.368897+00:00"
   ]
  },
  "days": {
@@ -11274,12 +11277,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2413
+  "2026-12-24": 2414
  },
- "last_ts": "2026-12-24T09:31:54.368758+00:00",
+ "last_ts": "2026-12-24T09:41:54.368897+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3bf1ad22033c0fe121ed4cf28246decf",
   "178a5b1fe763c8eb6451f01ce8cbb184",
   "f7c1491fb913e265481a5b11a5364824",
   "90d5e1380acdaf1c3b5a1028c8036d72",
@@ -11338,6 +11340,7 @@
   "9857c67715d91383a0d273793d2a680c",
   "9fcd06642a54ab68dc3c92cecb32d352",
   "e832c4248e037640b5c2878d967b50e0",
-  "80d19b1d230c6c803e18c58b0fc0d1e3"
+  "80d19b1d230c6c803e18c58b0fc0d1e3",
+  "59c09d19774178a2536c1015c1e26429"
  ]
 }
