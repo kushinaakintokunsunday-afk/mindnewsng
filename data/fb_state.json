@@ -11486,6 +11486,9 @@
   ],
   "police-probe-igboho-iru-ekun-over-alleged-death-threats-firearms": [
    "2026-12-24T23:31:54.382918+00:00"
+  ],
+  "three-killed-several-injured-in-damascus-taxi-explosion": [
+   "2026-12-24T23:41:54.383074+00:00"
   ]
  },
  "days": {
@@ -11523,12 +11526,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2497
+  "2026-12-24": 2498
  },
- "last_ts": "2026-12-24T23:31:54.382918+00:00",
+ "last_ts": "2026-12-24T23:41:54.383074+00:00",
  "nogood": 0,
  "img_hashes": [
-  "92ce3b378756e8f160a508523c7d8cd2",
   "1d79ebb76e74a3536699489d47f19644",
   "95959b9b7514e9701dee0f712455e634",
   "d82d4dfa0ad45fe58b3243fcb89f0ce4",
@@ -11587,6 +11589,7 @@
   "be3941fe2c8656233f0882095aa1bf66",
   "2b70198dbe376173f920355e97d33414",
   "afb49f35d6108c92fcf523837ae0f1e6",
-  "4cdeb07161dcd68e657e2da6bad734c4"
+  "4cdeb07161dcd68e657e2da6bad734c4",
+  "5caaba8bfcf192cc77fefdcbdf622af7"
  ]
 }
