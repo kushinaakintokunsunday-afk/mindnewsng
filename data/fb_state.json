@@ -11168,6 +11168,9 @@
   ],
   "anambra-community-in-lagos-appeals-to-tinubu-sanwo-olu-to-help-regain-property": [
    "2026-12-24T05:41:54.364720+00:00"
+  ],
+  "christmas-lagos-commuters-lament-as-drivers-hike-fares": [
+   "2026-12-24T05:51:54.364864+00:00"
   ]
  },
  "days": {
@@ -11205,12 +11208,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2390
+  "2026-12-24": 2391
  },
- "last_ts": "2026-12-24T05:41:54.364720+00:00",
+ "last_ts": "2026-12-24T05:51:54.364864+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4694c570efb5df8689f61585d9a8353f",
   "00186aaa396dd23f6ac32a497cc1103a",
   "eb9883c530ca54e5448f52fe8b7b42fa",
   "358e3963418cd724b9579150f38ec5a4",
@@ -11269,6 +11271,7 @@
   "b2082a3cabf32381f2c34ac8605eabb1",
   "fa2d10aa7d492dc17b497cb8f62d2f80",
   "0c3190c88bd6c33d515b0e58c450e6f9",
-  "1d257fd0ef4d1645488f8764197aa60b"
+  "1d257fd0ef4d1645488f8764197aa60b",
+  "e930ab379358c1f0000cf38399a0cb41"
  ]
 }
