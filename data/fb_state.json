@@ -11342,6 +11342,9 @@
   ],
   "uk-announces-visa-route-that-got-fewer-foreign-applicants": [
    "2026-12-24T15:21:54.374520+00:00"
+  ],
+  "south-korea-cuts-regional-visa-slots-names-conditions-for-foreign-workers-outsid": [
+   "2026-12-24T15:31:54.374690+00:00"
   ]
  },
  "days": {
@@ -11379,12 +11382,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2448
+  "2026-12-24": 2449
  },
- "last_ts": "2026-12-24T15:21:54.374520+00:00",
+ "last_ts": "2026-12-24T15:31:54.374690+00:00",
  "nogood": 0,
  "img_hashes": [
-  "035b609f75654f5a59d9d6c46b4bd5bc",
   "e80ac0188c955fe3423ef85ee9a9404a",
   "05ab383e370a918b9b2bae36304158cc",
   "29fe590af8c300e48b7404ceb9d8749b",
@@ -11443,6 +11445,7 @@
   "4424c78253dae81d3147177946235e47",
   "8edb6dbd4928b83e3c7cb9e2d7e4b208",
   "9eefdf61f964e11220872adcbad920bb",
-  "2266b9c936141c34d580db6ba75e0bd7"
+  "2266b9c936141c34d580db6ba75e0bd7",
+  "e0633cd519fdbd7e35567955ced6de55"
  ]
 }
