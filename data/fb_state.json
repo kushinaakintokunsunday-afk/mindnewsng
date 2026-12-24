@@ -11123,6 +11123,9 @@
   ],
   "cross-river-1-dead-survivor-remains-semi-conscious-in-edor-crash": [
    "2026-12-24T03:11:54.362146+00:00"
+  ],
+  "us-and-china-extend-trade-truce-by-6-months-trump-administration-says": [
+   "2026-12-24T03:21:54.362310+00:00"
   ]
  },
  "days": {
@@ -11160,12 +11163,11 @@
   "2026-12-21": 2067,
   "2026-12-22": 2211,
   "2026-12-23": 2355,
-  "2026-12-24": 2375
+  "2026-12-24": 2376
  },
- "last_ts": "2026-12-24T03:11:54.362146+00:00",
+ "last_ts": "2026-12-24T03:21:54.362310+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3f76481a793c3394cfa612f52cd2d0fc",
   "d3ae7c46efeb99c637d3634d70f50069",
   "a63b1ac39b5bbd1971dbfd05b6c60ba7",
   "e7a53b02d51ecfa2d9ed0f591a3f83c5",
@@ -11224,6 +11226,7 @@
   "9ae2ab3393693f03171b8482f8a49ddd",
   "70f0508e53494c7840d5867440772605",
   "b96af08914669df0124975cd657c6833",
-  "6060b282a45e20a4c2676de8eaaa0d3c"
+  "6060b282a45e20a4c2676de8eaaa0d3c",
+  "dcb1335176702d3922fda6689aabcdbe"
  ]
 }
