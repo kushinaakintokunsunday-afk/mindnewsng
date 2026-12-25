@@ -11732,6 +11732,9 @@
   ],
   "mexico-tourist-entry-tax-rises-to-1-158-pesos-in-2027-visa-free-travellers-also-": [
    "2026-12-25T13:11:54.397076+00:00"
+  ],
+  "new-zealand-sets-24-month-travel-period-for-citizens-of-1-country-with-resident-": [
+   "2026-12-25T13:21:54.397250+00:00"
   ]
  },
  "days": {
@@ -11770,12 +11773,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2579
+  "2026-12-25": 2580
  },
- "last_ts": "2026-12-25T13:11:54.397076+00:00",
+ "last_ts": "2026-12-25T13:21:54.397250+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe030947191d20ffa435ee576bc2721e",
   "b67abe724b21f7fa248ab37b1d1f3ead",
   "4fda9c02aacf9220ff78e981cd58c141",
   "5f118fe387afc5e531ec6e343f9ca5ae",
@@ -11834,6 +11836,7 @@
   "b516e36a6fd98a16498f5249d7a2c015",
   "d188b783db9cf80327e091f7a142448f",
   "b84ca7a220a3acdfbdeae9fff766f74d",
-  "3c9431794e07b8736b39d3865af355c1"
+  "3c9431794e07b8736b39d3865af355c1",
+  "14ed4f225518a8a5d50d272154f9c6b0"
  ]
 }
