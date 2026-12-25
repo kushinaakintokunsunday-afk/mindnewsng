@@ -11843,6 +11843,9 @@
   ],
   "japan-visa-rule-change-employers-freed-from-tax-slip-requirement-in-2027": [
    "2026-12-25T19:31:54.403457+00:00"
+  ],
+  "china-visa-requirements-for-nigerians-full-list-of-categories-and-fees-in-naira": [
+   "2026-12-25T19:41:54.403615+00:00"
   ]
  },
  "days": {
@@ -11881,12 +11884,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2617
+  "2026-12-25": 2618
  },
- "last_ts": "2026-12-25T19:31:54.403457+00:00",
+ "last_ts": "2026-12-25T19:41:54.403615+00:00",
  "nogood": 0,
  "img_hashes": [
-  "747371618b14da7c6d0ad51068c2f437",
   "37e95d8056af5eaca1b1101d3ef60fda",
   "5fadc967c0f53bd865b7b64301eb9e84",
   "d7b8a4390a101109a8b7966ec93b4134",
@@ -11945,6 +11947,7 @@
   "e123979b333323a0a30ccc881477c161",
   "154cce10f2145ebd6d838a2c2f7bb4db",
   "74285c0583ab5090c9bf95565aac8110",
-  "733c5333dad28c068fdaac2ecbe08bc5"
+  "733c5333dad28c068fdaac2ecbe08bc5",
+  "1ba2ef06d7d7120f10c196ea12f52007"
  ]
 }
