@@ -11819,6 +11819,9 @@
   ],
   "tinubu-approves-inauguration-of-11-fct-projects": [
    "2026-12-25T18:11:54.402029+00:00"
+  ],
+  "tinubu-to-commission-11-fct-roads-bridges-interchanges-from-dec-29": [
+   "2026-12-25T18:21:54.402208+00:00"
   ]
  },
  "days": {
@@ -11857,12 +11860,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2609
+  "2026-12-25": 2610
  },
- "last_ts": "2026-12-25T18:11:54.402029+00:00",
+ "last_ts": "2026-12-25T18:21:54.402208+00:00",
  "nogood": 0,
  "img_hashes": [
-  "cb87b10cf9084fbcc7ef3cc1bd07dfb0",
   "34893cdb3a174ec13a4d040f22d5cf26",
   "612b8e58f05db02326ea5782c49b7f17",
   "728ff5e9969474662bbcd3cf47b191d7",
@@ -11921,6 +11923,7 @@
   "36b3a0b8ed238c8dc1500a7fb9d9618f",
   "7e1b0e2ed5a72ad36dacb7c884951980",
   "0e1f4f228efac8b9498aa23a4baa7229",
-  "0608bad24c9c0d8e2a98c54a04c9e73f"
+  "0608bad24c9c0d8e2a98c54a04c9e73f",
+  "cf5d9ea89f2509c3fc01c7e1ac8d80f8"
  ]
 }
