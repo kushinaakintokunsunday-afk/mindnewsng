@@ -11915,6 +11915,9 @@
   ],
   "tinubu-mourns-death-of-19-calabar-residents-who-died-while-struggling-for-free-r": [
    "2026-12-25T23:31:54.407656+00:00"
+  ],
+  "19-killed-several-injured-as-cross-river-suffers-christmas-day-stampede": [
+   "2026-12-25T23:41:54.407801+00:00"
   ]
  },
  "days": {
@@ -11953,12 +11956,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2641
+  "2026-12-25": 2642
  },
- "last_ts": "2026-12-25T23:31:54.407656+00:00",
+ "last_ts": "2026-12-25T23:41:54.407801+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a908303f78a018a0abd45368b8eb69f7",
   "ab4b7dc4993ba309d39f72d2dd143f0a",
   "2ff3b775c98a132b196885614b505f94",
   "0f47d1fda78cc31aa421557571ea8044",
@@ -12017,6 +12019,7 @@
   "172ef40d37665b0c3065c43ea276c22f",
   "0d927d934eb787632f231893fec7b224",
   "21324fd7793dc2ee3632576f81bd92ac",
-  "db34c49280d0686d3d1b314ee372444a"
+  "db34c49280d0686d3d1b314ee372444a",
+  "84fe80328c213d98a3bf9381c0c377f6"
  ]
 }
