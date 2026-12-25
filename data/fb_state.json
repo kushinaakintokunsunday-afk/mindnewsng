@@ -11681,6 +11681,9 @@
   ],
   "rivers-violence-adc-condemns-alleged-assassination-attempts-on-amaechi": [
    "2026-12-25T10:21:54.394118+00:00"
+  ],
+  "icma-scholarship-2027-fully-funded-finance-diplomas-for-africans": [
+   "2026-12-25T10:31:54.394262+00:00"
   ]
  },
  "days": {
@@ -11719,12 +11722,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2562
+  "2026-12-25": 2563
  },
- "last_ts": "2026-12-25T10:21:54.394118+00:00",
+ "last_ts": "2026-12-25T10:31:54.394262+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3301ecd6e3d72e1e8a05441c8b0a2dc1",
   "79dbb910c939d315abf8ff8a9f73028b",
   "676e0dea57730daf85ee59d972d88791",
   "ca903f6eb5a75b347ec2003a6298f0f9",
@@ -11783,6 +11785,7 @@
   "dbcc6db7aa2f9305942e3c8e9f3cadfa",
   "59ebbb481ad97b69be688f654898a7be",
   "3e93d88ca6e73b9255acf04381cddddc",
-  "d2067485adadd4dff8509b7117c46167"
+  "d2067485adadd4dff8509b7117c46167",
+  "47593674cb2eed24c8d7852ab246cb42"
  ]
 }
