@@ -11864,6 +11864,9 @@
   ],
   "christmas-shettima-reassures-nigerians-of-fg-s-commitment-to-security": [
    "2026-12-25T20:41:54.404639+00:00"
+  ],
+  "jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base": [
+   "2026-12-25T20:51:54.404808+00:00"
   ]
  },
  "days": {
@@ -11902,12 +11905,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2624
+  "2026-12-25": 2625
  },
- "last_ts": "2026-12-25T20:41:54.404639+00:00",
+ "last_ts": "2026-12-25T20:51:54.404808+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7af3307735fb255a8fedc34211afbea1",
   "ef9fb17e0697e96f4f7679b79e2f2af3",
   "36c3fee1b278fb2526beecc17b5b8337",
   "11abcd70ee8892ef48846c2f0f98d983",
@@ -11966,6 +11968,7 @@
   "1ba2ef06d7d7120f10c196ea12f52007",
   "463764e38aa200e97ced9c0c28cb0a3f",
   "54a0430ce6367df6d12666f48da06231",
-  "f513060d224bbd5b88a6debdadb6dcbb"
+  "f513060d224bbd5b88a6debdadb6dcbb",
+  "8e0afdbc101b49bc98f07c5a554fc5d9"
  ]
 }
