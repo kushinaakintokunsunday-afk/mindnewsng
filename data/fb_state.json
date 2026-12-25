@@ -11498,6 +11498,9 @@
   ],
   "nysc-flags-off-election-sensitisation-for-corps-members-in-anambra": [
    "2026-12-25T00:11:54.383554+00:00"
+  ],
+  "ufo-transparency-or-political-distraction-critics-doubt-trump-s-disclosure": [
+   "2026-12-25T00:21:54.383711+00:00"
   ]
  },
  "days": {
@@ -11536,12 +11539,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2501
+  "2026-12-25": 2502
  },
- "last_ts": "2026-12-25T00:11:54.383554+00:00",
+ "last_ts": "2026-12-25T00:21:54.383711+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d82d4dfa0ad45fe58b3243fcb89f0ce4",
   "fb691a4192e167817fd34262a2ebd07c",
   "580e6b6409f09abfad34206de368c877",
   "a118ac1ac4ebac49b1495aaf4ed7fee0",
@@ -11600,6 +11602,7 @@
   "4cdeb07161dcd68e657e2da6bad734c4",
   "5caaba8bfcf192cc77fefdcbdf622af7",
   "6b7b790a1eaf5412ad4c2aa79ba10a69",
-  "e4350285f488bd5354b89e6bbc81fcfb"
+  "e4350285f488bd5354b89e6bbc81fcfb",
+  "b90d23ebfc2fe1778c00be49caf45be1"
  ]
 }
