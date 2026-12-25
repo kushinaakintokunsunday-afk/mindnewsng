@@ -11507,6 +11507,9 @@
   ],
   "seven-students-win-scholarships-in-oyo-art-contest": [
    "2026-12-25T00:41:54.384066+00:00"
+  ],
+  "2027-senate-leader-asks-politicians-to-shun-sponsorship-of-violence": [
+   "2026-12-25T00:51:54.384258+00:00"
   ]
  },
  "days": {
@@ -11545,12 +11548,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2504
+  "2026-12-25": 2505
  },
- "last_ts": "2026-12-25T00:41:54.384066+00:00",
+ "last_ts": "2026-12-25T00:51:54.384258+00:00",
  "nogood": 0,
  "img_hashes": [
-  "580e6b6409f09abfad34206de368c877",
   "a118ac1ac4ebac49b1495aaf4ed7fee0",
   "b92689ca860630541f91aac7f5267b4f",
   "ca7fbe0f3527e315c1e1abd5476a6266",
@@ -11609,6 +11611,7 @@
   "6b7b790a1eaf5412ad4c2aa79ba10a69",
   "e4350285f488bd5354b89e6bbc81fcfb",
   "b90d23ebfc2fe1778c00be49caf45be1",
-  "fe030947191d20ffa435ee576bc2721e"
+  "fe030947191d20ffa435ee576bc2721e",
+  "b67abe724b21f7fa248ab37b1d1f3ead"
  ]
 }
