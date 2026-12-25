@@ -11894,6 +11894,9 @@
   ],
   "al-jazeera-strongly-condemns-pakistan-move-to-close-its-islamabad-bureau": [
    "2026-12-25T22:21:54.406455+00:00"
+  ],
+  "paraguay-river-hits-record-high-as-floods-storms-kill-28": [
+   "2026-12-25T22:31:54.406613+00:00"
   ]
  },
  "days": {
@@ -11932,12 +11935,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2634
+  "2026-12-25": 2635
  },
- "last_ts": "2026-12-25T22:21:54.406455+00:00",
+ "last_ts": "2026-12-25T22:31:54.406613+00:00",
  "nogood": 0,
  "img_hashes": [
-  "59ebbb481ad97b69be688f654898a7be",
   "3e93d88ca6e73b9255acf04381cddddc",
   "d2067485adadd4dff8509b7117c46167",
   "47593674cb2eed24c8d7852ab246cb42",
@@ -11996,6 +11998,7 @@
   "441b62e15529e41a13113df4b12ae67e",
   "17bc7023672c9f73cf83fa018f55eb59",
   "7301130a52d15ce58fb6519ebc50aeb1",
-  "f9ff67991baa8c0eae9412fd0d92d05a"
+  "f9ff67991baa8c0eae9412fd0d92d05a",
+  "63ba61deee827e4135d0bb78a33d81c4"
  ]
 }
