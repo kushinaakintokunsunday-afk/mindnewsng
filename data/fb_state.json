@@ -11675,6 +11675,9 @@
   ],
   "mob-kills-fleeing-suspect-as-police-recover-ammunition-in-nasarawa": [
    "2026-12-25T10:01:54.393807+00:00"
+  ],
+  "jonathan-to-nigerians-embrace-love-peace-unity-at-christmas": [
+   "2026-12-25T10:11:54.393955+00:00"
   ]
  },
  "days": {
@@ -11713,12 +11716,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2560
+  "2026-12-25": 2561
  },
- "last_ts": "2026-12-25T10:01:54.393807+00:00",
+ "last_ts": "2026-12-25T10:11:54.393955+00:00",
  "nogood": 0,
  "img_hashes": [
-  "01dac4088a31b679c6b3e200f9178d7d",
   "a74fe1ec90139dfc2746c3da417854ba",
   "3301ecd6e3d72e1e8a05441c8b0a2dc1",
   "79dbb910c939d315abf8ff8a9f73028b",
@@ -11777,6 +11779,7 @@
   "caaf6cbec4f91dcc65e6487bf32d6974",
   "025813df1a75d45d7b915e7a262ade1c",
   "dbcc6db7aa2f9305942e3c8e9f3cadfa",
-  "59ebbb481ad97b69be688f654898a7be"
+  "59ebbb481ad97b69be688f654898a7be",
+  "3e93d88ca6e73b9255acf04381cddddc"
  ]
 }
