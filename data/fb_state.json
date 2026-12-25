@@ -11888,6 +11888,9 @@
   ],
   "calabar-stampede-falana-seeks-ban-on-mass-palliative-gatherings-demands-probe": [
    "2026-12-25T22:01:54.406096+00:00"
+  ],
+  "finland-says-object-shot-down-was-russian-missile-carrying-explosives": [
+   "2026-12-25T22:11:54.406270+00:00"
   ]
  },
  "days": {
@@ -11926,12 +11929,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2632
+  "2026-12-25": 2633
  },
- "last_ts": "2026-12-25T22:01:54.406096+00:00",
+ "last_ts": "2026-12-25T22:11:54.406270+00:00",
  "nogood": 0,
  "img_hashes": [
-  "025813df1a75d45d7b915e7a262ade1c",
   "dbcc6db7aa2f9305942e3c8e9f3cadfa",
   "59ebbb481ad97b69be688f654898a7be",
   "3e93d88ca6e73b9255acf04381cddddc",
@@ -11990,6 +11992,7 @@
   "045a9eb9bcfd6e78ac95232609ad2a38",
   "e2d6a233df2089caa92cbeb90a2fdf1d",
   "441b62e15529e41a13113df4b12ae67e",
-  "17bc7023672c9f73cf83fa018f55eb59"
+  "17bc7023672c9f73cf83fa018f55eb59",
+  "7301130a52d15ce58fb6519ebc50aeb1"
  ]
 }
