@@ -11771,6 +11771,9 @@
   ],
   "christmas-cleric-urges-christians-to-uphold-message-of-christ-s-redemption": [
    "2026-12-25T15:21:54.399152+00:00"
+  ],
+  "somali-refugees-can-seek-other-relief-options-against-deportation-says-u": [
+   "2026-12-25T15:31:54.399344+00:00"
   ]
  },
  "days": {
@@ -11809,12 +11812,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2592
+  "2026-12-25": 2593
  },
- "last_ts": "2026-12-25T15:21:54.399152+00:00",
+ "last_ts": "2026-12-25T15:31:54.399344+00:00",
  "nogood": 0,
  "img_hashes": [
-  "74578739acfba4d71794e8e356877e20",
   "12a033ae01f88268a30ce8e09f905e04",
   "0608bad24c9c0d8e2a98c54a04c9e73f",
   "857f2b1e86d000371b9fd847641bf7d2",
@@ -11873,6 +11875,7 @@
   "0f8a2f7e2d55d18f010180bffc3aba2b",
   "dfce803d198c580803af2374b326b6f0",
   "66cdcc0a33d2b3c1640083d0ee158fe6",
-  "044867fd348a923db1236283508e4a8c"
+  "044867fd348a923db1236283508e4a8c",
+  "aaa6be17b8175ce9259440b94bc67a6e"
  ]
 }
