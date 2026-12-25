@@ -11540,6 +11540,9 @@
   ],
   "a-christmas-message-from-the-international-space-station": [
    "2026-12-25T02:31:54.386080+00:00"
+  ],
+  "cost-of-living-crisis-dims-festive-lights-in-nigerian-homes": [
+   "2026-12-25T02:41:54.386261+00:00"
   ]
  },
  "days": {
@@ -11578,9 +11581,9 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2515
+  "2026-12-25": 2516
  },
- "last_ts": "2026-12-25T02:31:54.386080+00:00",
+ "last_ts": "2026-12-25T02:41:54.386261+00:00",
  "nogood": 0,
  "img_hashes": [
   "10543e43e33f5ea5ec9dbfa89a7aeae4",
