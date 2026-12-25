@@ -11726,6 +11726,9 @@
   ],
   "us-military-approves-9-deportation-flights-weekly-800-flight-hours-through-septe": [
    "2026-12-25T12:51:54.396699+00:00"
+  ],
+  "oyo-chief-judge-constitutes-lg-election-petition-tribunal": [
+   "2026-12-25T13:01:54.396921+00:00"
   ]
  },
  "days": {
@@ -11764,12 +11767,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2577
+  "2026-12-25": 2578
  },
- "last_ts": "2026-12-25T12:51:54.396699+00:00",
+ "last_ts": "2026-12-25T13:01:54.396921+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e4350285f488bd5354b89e6bbc81fcfb",
   "b90d23ebfc2fe1778c00be49caf45be1",
   "fe030947191d20ffa435ee576bc2721e",
   "b67abe724b21f7fa248ab37b1d1f3ead",
@@ -11828,6 +11830,7 @@
   "b75c20ffe2e4ad4d500dd4eca1b0bebf",
   "37142e1672e484455f72a47a0b6b6e47",
   "b516e36a6fd98a16498f5249d7a2c015",
-  "d188b783db9cf80327e091f7a142448f"
+  "d188b783db9cf80327e091f7a142448f",
+  "b84ca7a220a3acdfbdeae9fff766f74d"
  ]
 }
