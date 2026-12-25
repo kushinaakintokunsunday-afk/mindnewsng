@@ -11729,6 +11729,9 @@
   ],
   "oyo-chief-judge-constitutes-lg-election-petition-tribunal": [
    "2026-12-25T13:01:54.396921+00:00"
+  ],
+  "mexico-tourist-entry-tax-rises-to-1-158-pesos-in-2027-visa-free-travellers-also-": [
+   "2026-12-25T13:11:54.397076+00:00"
   ]
  },
  "days": {
@@ -11767,12 +11770,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2578
+  "2026-12-25": 2579
  },
- "last_ts": "2026-12-25T13:01:54.396921+00:00",
+ "last_ts": "2026-12-25T13:11:54.397076+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b90d23ebfc2fe1778c00be49caf45be1",
   "fe030947191d20ffa435ee576bc2721e",
   "b67abe724b21f7fa248ab37b1d1f3ead",
   "4fda9c02aacf9220ff78e981cd58c141",
@@ -11831,6 +11833,7 @@
   "37142e1672e484455f72a47a0b6b6e47",
   "b516e36a6fd98a16498f5249d7a2c015",
   "d188b783db9cf80327e091f7a142448f",
-  "b84ca7a220a3acdfbdeae9fff766f74d"
+  "b84ca7a220a3acdfbdeae9fff766f74d",
+  "3c9431794e07b8736b39d3865af355c1"
  ]
 }
