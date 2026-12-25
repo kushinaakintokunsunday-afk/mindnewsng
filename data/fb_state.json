@@ -11699,6 +11699,9 @@
   ],
   "call-for-applications-mrs-oil-nigeria-plc-scholarship-scheme-2026-2027-for": [
    "2026-12-25T11:21:54.395164+00:00"
+  ],
+  "iceland-offers-180-day-residence-permit-that-cannot-be-renewed": [
+   "2026-12-25T11:31:54.395311+00:00"
   ]
  },
  "days": {
@@ -11737,12 +11740,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2568
+  "2026-12-25": 2569
  },
- "last_ts": "2026-12-25T11:21:54.395164+00:00",
+ "last_ts": "2026-12-25T11:31:54.395311+00:00",
  "nogood": 0,
  "img_hashes": [
-  "632860fd16c8a993bfb50bbe190c787b",
   "be3941fe2c8656233f0882095aa1bf66",
   "2b70198dbe376173f920355e97d33414",
   "afb49f35d6108c92fcf523837ae0f1e6",
@@ -11801,6 +11803,7 @@
   "47593674cb2eed24c8d7852ab246cb42",
   "e1fad08dba28b02c86d1ba264ab8fca6",
   "a908303f78a018a0abd45368b8eb69f7",
-  "ab4b7dc4993ba309d39f72d2dd143f0a"
+  "ab4b7dc4993ba309d39f72d2dd143f0a",
+  "2ff3b775c98a132b196885614b505f94"
  ]
 }
