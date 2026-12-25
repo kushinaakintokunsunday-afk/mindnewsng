@@ -11909,6 +11909,9 @@
   ],
   "troops-neutralize-4-terrorists-in-niger-state-rescue-25-kidnapped-victims": [
    "2026-12-25T23:11:54.407282+00:00"
+  ],
+  "tunisian-court-cuts-ex-anti-graft-chief-s-jail-term-from-10-to-six-years": [
+   "2026-12-25T23:21:54.407442+00:00"
   ]
  },
  "days": {
@@ -11947,12 +11950,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2639
+  "2026-12-25": 2640
  },
- "last_ts": "2026-12-25T23:11:54.407282+00:00",
+ "last_ts": "2026-12-25T23:21:54.407442+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e1fad08dba28b02c86d1ba264ab8fca6",
   "a908303f78a018a0abd45368b8eb69f7",
   "ab4b7dc4993ba309d39f72d2dd143f0a",
   "2ff3b775c98a132b196885614b505f94",
@@ -12011,6 +12013,7 @@
   "63ba61deee827e4135d0bb78a33d81c4",
   "172ef40d37665b0c3065c43ea276c22f",
   "0d927d934eb787632f231893fec7b224",
-  "21324fd7793dc2ee3632576f81bd92ac"
+  "21324fd7793dc2ee3632576f81bd92ac",
+  "db34c49280d0686d3d1b314ee372444a"
  ]
 }
