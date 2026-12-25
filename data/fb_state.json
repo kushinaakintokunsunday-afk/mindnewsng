@@ -11702,6 +11702,9 @@
   ],
   "iceland-offers-180-day-residence-permit-that-cannot-be-renewed": [
    "2026-12-25T11:31:54.395311+00:00"
+  ],
+  "south-africa-visa-free-travel-full-list-of-countries-whose-citizens-can-visit-in": [
+   "2026-12-25T11:41:54.395499+00:00"
   ]
  },
  "days": {
@@ -11740,9 +11743,9 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2569
+  "2026-12-25": 2570
  },
- "last_ts": "2026-12-25T11:31:54.395311+00:00",
+ "last_ts": "2026-12-25T11:41:54.395499+00:00",
  "nogood": 0,
  "img_hashes": [
   "be3941fe2c8656233f0882095aa1bf66",
