@@ -11522,6 +11522,9 @@
   ],
   "late-registration-stakeholder-interference-hamper-waec-operations-registrar": [
    "2026-12-25T01:31:54.384994+00:00"
+  ],
+  "bpsr-urges-govt-institutions-to-improve-online-service-delivery": [
+   "2026-12-25T01:41:54.385168+00:00"
   ]
  },
  "days": {
@@ -11560,12 +11563,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2509
+  "2026-12-25": 2510
  },
- "last_ts": "2026-12-25T01:31:54.384994+00:00",
+ "last_ts": "2026-12-25T01:41:54.385168+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7dc0793f35c826c7868b0ab568a49a96",
   "292116c7b1218fce04e3b64230f24ce2",
   "3d8695cf691df10233fdee38c30423d7",
   "c588c61741ff00bb1f0ce58076551647",
@@ -11624,6 +11626,7 @@
   "b67abe724b21f7fa248ab37b1d1f3ead",
   "4fda9c02aacf9220ff78e981cd58c141",
   "5f118fe387afc5e531ec6e343f9ca5ae",
-  "ab1b951ca3166bf401704c913803fee5"
+  "ab1b951ca3166bf401704c913803fee5",
+  "462a1911b4d2af84d647e01af04bd5d6"
  ]
 }
