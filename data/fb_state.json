@@ -11891,6 +11891,9 @@
   ],
   "finland-says-object-shot-down-was-russian-missile-carrying-explosives": [
    "2026-12-25T22:11:54.406270+00:00"
+  ],
+  "al-jazeera-strongly-condemns-pakistan-move-to-close-its-islamabad-bureau": [
+   "2026-12-25T22:21:54.406455+00:00"
   ]
  },
  "days": {
@@ -11929,12 +11932,11 @@
   "2026-12-22": 2211,
   "2026-12-23": 2355,
   "2026-12-24": 2499,
-  "2026-12-25": 2633
+  "2026-12-25": 2634
  },
- "last_ts": "2026-12-25T22:11:54.406270+00:00",
+ "last_ts": "2026-12-25T22:21:54.406455+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dbcc6db7aa2f9305942e3c8e9f3cadfa",
   "59ebbb481ad97b69be688f654898a7be",
   "3e93d88ca6e73b9255acf04381cddddc",
   "d2067485adadd4dff8509b7117c46167",
@@ -11993,6 +11995,7 @@
   "e2d6a233df2089caa92cbeb90a2fdf1d",
   "441b62e15529e41a13113df4b12ae67e",
   "17bc7023672c9f73cf83fa018f55eb59",
-  "7301130a52d15ce58fb6519ebc50aeb1"
+  "7301130a52d15ce58fb6519ebc50aeb1",
+  "f9ff67991baa8c0eae9412fd0d92d05a"
  ]
 }
