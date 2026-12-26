@@ -12110,6 +12110,9 @@
   ],
   "china-announces-how-to-access-its-2027-scholarship-opportunities-for-foreigners": [
    "2026-12-26T10:11:54.418580+00:00"
+  ],
+  "hungary-opens-2027-2028-scholarship-window-to-nigerian-citizens-with-deadline": [
+   "2026-12-26T10:21:54.418741+00:00"
   ]
  },
  "days": {
@@ -12149,12 +12152,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2705
+  "2026-12-26": 2706
  },
- "last_ts": "2026-12-26T10:11:54.418580+00:00",
+ "last_ts": "2026-12-26T10:21:54.418741+00:00",
  "nogood": 0,
  "img_hashes": [
-  "7301130a52d15ce58fb6519ebc50aeb1",
   "f9ff67991baa8c0eae9412fd0d92d05a",
   "63ba61deee827e4135d0bb78a33d81c4",
   "172ef40d37665b0c3065c43ea276c22f",
@@ -12213,6 +12215,7 @@
   "7aa2fb89e689b36e78374906ba471039",
   "fc9c421cde99b5dc5c94c4e29464812d",
   "2dac5453c3e00512e76aa33e956860ef",
-  "40ed61bd74c1089fe6f4394dbc544624"
+  "40ed61bd74c1089fe6f4394dbc544624",
+  "c28bf880687804d7d68bd1ee6b8a5e64"
  ]
 }
