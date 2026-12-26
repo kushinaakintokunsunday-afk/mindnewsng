@@ -12155,6 +12155,9 @@
   ],
   "ireland-limits-foreign-seasonal-jobs-unveils-salary-other-requirements": [
    "2026-12-26T12:41:54.421232+00:00"
+  ],
+  "obi-pledges-to-revive-kano-factories-tackle-youth-unemployment": [
+   "2026-12-26T12:51:54.421387+00:00"
   ]
  },
  "days": {
@@ -12194,12 +12197,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2720
+  "2026-12-26": 2721
  },
- "last_ts": "2026-12-26T12:41:54.421232+00:00",
+ "last_ts": "2026-12-26T12:51:54.421387+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6b62616de97362ebf470b46a352b1744",
   "48557290c5ce14a28b9ea8fccdbc7d20",
   "63336b9cd9263a863b245c18a3d5b6b3",
   "cb93caa64de3ee6e24a16d7efb6aad86",
@@ -12258,6 +12260,7 @@
   "c228f23339e52743b72e2f79aa6e02ad",
   "9375f0946e6c6e1dda4886229fc332f8",
   "02b74b3da7cbb281e0303cdcf5c4393e",
-  "77d06648d0000e6caf3aa9a769d69218"
+  "77d06648d0000e6caf3aa9a769d69218",
+  "9db5886665b1b1a14c3c429d48766c4b"
  ]
 }
