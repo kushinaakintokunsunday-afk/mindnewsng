@@ -12293,6 +12293,9 @@
   ],
   "hungary-scholarship-papers-are-due-monday-28-december-a-public-holiday-what-to-s": [
    "2026-12-26T20:31:54.429583+00:00"
+  ],
+  "epl-rooney-urges-everton-to-sign-striker-full-backs-in-january": [
+   "2026-12-26T20:41:54.429755+00:00"
   ]
  },
  "days": {
@@ -12332,12 +12335,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2767
+  "2026-12-26": 2768
  },
- "last_ts": "2026-12-26T20:31:54.429583+00:00",
+ "last_ts": "2026-12-26T20:41:54.429755+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5b09a263ba4502fb27ae9b8780e5fc32",
   "c83bfb32a70f121f246de7fb7955168f",
   "43880893a280177848520a0a00843ad4",
   "3828b2b7f0088fcb9feba41ce416d3f0",
@@ -12396,6 +12398,7 @@
   "4c492ad806e6cb8a1091d0cc9cd590f7",
   "a3824bb582c98002b1569c73d40fbaea",
   "2d02f0fedeb27fbd956f68197be89371",
-  "03c400a9ac00ed2677952f7aa1de9751"
+  "03c400a9ac00ed2677952f7aa1de9751",
+  "1dc6f1ee6caba77e4647b6ef841afc5a"
  ]
 }
