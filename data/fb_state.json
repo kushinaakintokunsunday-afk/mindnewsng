@@ -11999,6 +11999,9 @@
   ],
   "kidnappers-beat-us-daily-fed-us-garri-at-night-osun-victim": [
    "2026-12-26T04:01:54.412198+00:00"
+  ],
+  "families-in-dr-congo-grieve-over-christmas-after-deadly-floods": [
+   "2026-12-26T04:11:54.412351+00:00"
   ]
  },
  "days": {
@@ -12038,12 +12041,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2668
+  "2026-12-26": 2669
  },
- "last_ts": "2026-12-26T04:01:54.412198+00:00",
+ "last_ts": "2026-12-26T04:11:54.412351+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d1d489212eb31c041f5492be1769aded",
   "c36ed1864298d97a851e2752af9b1e2e",
   "51fd9c951d3cd8e7afb1af11ffd6d024",
   "d47c2c2cea509195133d1737c30f3379",
@@ -12102,6 +12104,7 @@
   "972d87f5e037c0802db1ef935d1da451",
   "b9e3e8b853a71501bc028075f04686cb",
   "1bfb8cb592d6243da03badaef077d61f",
-  "b64639271f350458fb478c8b946837fb"
+  "b64639271f350458fb478c8b946837fb",
+  "9ccfd833db2ded00651e33d469bbace4"
  ]
 }
