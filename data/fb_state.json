@@ -12275,6 +12275,9 @@
   ],
   "we-won-t-allow-obi-see-25-of-votes-in-rivers-again-atiku-will-fail-rivers-wike": [
    "2026-12-26T19:31:54.428413+00:00"
+  ],
+  "2027-peter-obi-must-not-get-25-in-rivers-wike": [
+   "2026-12-26T19:41:54.428584+00:00"
   ]
  },
  "days": {
@@ -12314,12 +12317,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2761
+  "2026-12-26": 2762
  },
- "last_ts": "2026-12-26T19:31:54.428413+00:00",
+ "last_ts": "2026-12-26T19:41:54.428584+00:00",
  "nogood": 0,
  "img_hashes": [
-  "20d34f5aac0dfe7354707ed384d7af08",
   "f4b84b41ff4bc8c24e7bf21d47367d9b",
   "b846b8e396a7f0a794879fa906598d06",
   "aee91f006bbe1fb1225aa84b0325c1ba",
@@ -12378,6 +12380,7 @@
   "90dc5bd20d1d267a5d065f772ada917c",
   "b29c2c6f91918f7262f4cf8596a91c8d",
   "36a60c7ae5c722b763c7dd9eef8e94b5",
-  "55b450d3dc57dcf19dc06a8cb7e3973b"
+  "55b450d3dc57dcf19dc06a8cb7e3973b",
+  "e5a1996bd6e4cf851c268ef4a69c12fc"
  ]
 }
