@@ -11945,6 +11945,9 @@
   ],
   "iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake": [
    "2026-12-26T01:01:54.409149+00:00"
+  ],
+  "man-accused-of-throwing-3-month-old-twins-from-window-to-face-judge": [
+   "2026-12-26T01:11:54.409306+00:00"
   ]
  },
  "days": {
@@ -11984,12 +11987,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2650
+  "2026-12-26": 2651
  },
- "last_ts": "2026-12-26T01:01:54.409149+00:00",
+ "last_ts": "2026-12-26T01:11:54.409306+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b84ca7a220a3acdfbdeae9fff766f74d",
   "3c9431794e07b8736b39d3865af355c1",
   "14ed4f225518a8a5d50d272154f9c6b0",
   "d26829d40cb4f20bcf1026447022b8f2",
@@ -12048,6 +12050,7 @@
   "48557290c5ce14a28b9ea8fccdbc7d20",
   "63336b9cd9263a863b245c18a3d5b6b3",
   "cb93caa64de3ee6e24a16d7efb6aad86",
-  "28fcac3833f61ba29d5b8f841be64a56"
+  "28fcac3833f61ba29d5b8f841be64a56",
+  "79be3732a406485c5ce2b8c32e2bfac7"
  ]
 }
