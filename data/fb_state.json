@@ -12245,6 +12245,9 @@
   ],
   "the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship": [
    "2026-12-26T17:51:54.426681+00:00"
+  ],
+  "uk-nursing-assistants-visa-switch-deadline-1-january": [
+   "2026-12-26T18:01:54.426842+00:00"
   ]
  },
  "days": {
@@ -12284,12 +12287,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2751
+  "2026-12-26": 2752
  },
- "last_ts": "2026-12-26T17:51:54.426681+00:00",
+ "last_ts": "2026-12-26T18:01:54.426842+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fddf70bdc3137035c1d960b94b234c48",
   "7de1e840986214ae6b5ac3545c09709c",
   "26121d42e34a83d01e4730d12b7d1be7",
   "4334a150918871599777dfc0d8cbf61d",
@@ -12348,6 +12350,7 @@
   "b9dbdb5afd9e06d644f909ca097b6259",
   "2ff578b8dbbf82e96fcd0eb211b33edf",
   "f08e0374aa2a9e7cfd87569008ee2301",
-  "05562f87ba57167652f253f08b744587"
+  "05562f87ba57167652f253f08b744587",
+  "807ed3fc069fb1ed70123e170e17136e"
  ]
 }
