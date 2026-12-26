@@ -12233,6 +12233,9 @@
   ],
   "eu-introduces-new-protections-for-non-eu-workers-holding-residence-and-work-perm": [
    "2026-12-26T17:11:54.425962+00:00"
+  ],
+  "germany-explains-how-foreign-workers-can-apply-for-eu-blue-card-visa-online": [
+   "2026-12-26T17:21:54.426118+00:00"
   ]
  },
  "days": {
@@ -12272,12 +12275,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2747
+  "2026-12-26": 2748
  },
- "last_ts": "2026-12-26T17:11:54.425962+00:00",
+ "last_ts": "2026-12-26T17:21:54.426118+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3ca31f4be530fca5ba126bfb4a2b962c",
   "d0626755adb8f8fc3a786a5a4faa9e6f",
   "fddf70bdc3137035c1d960b94b234c48",
   "7de1e840986214ae6b5ac3545c09709c",
@@ -12336,6 +12338,7 @@
   "3a2dd03ec36fd520ab9fde6a59280390",
   "c22b2d34bce2b000277b18d8f36bf7a5",
   "b9dbdb5afd9e06d644f909ca097b6259",
-  "2ff578b8dbbf82e96fcd0eb211b33edf"
+  "2ff578b8dbbf82e96fcd0eb211b33edf",
+  "f08e0374aa2a9e7cfd87569008ee2301"
  ]
 }
