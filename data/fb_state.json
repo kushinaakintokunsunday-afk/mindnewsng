@@ -12167,6 +12167,9 @@
   ],
   "yuletide-nigerian-passengers-lament-rising-domestic-airfares": [
    "2026-12-26T13:21:54.421888+00:00"
+  ],
+  "netherlands-publishes-new-salary-requirements-for-foreign-workers-from-january-2": [
+   "2026-12-26T13:31:54.422105+00:00"
   ]
  },
  "days": {
@@ -12206,12 +12209,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2724
+  "2026-12-26": 2725
  },
- "last_ts": "2026-12-26T13:21:54.421888+00:00",
+ "last_ts": "2026-12-26T13:31:54.422105+00:00",
  "nogood": 0,
  "img_hashes": [
-  "63336b9cd9263a863b245c18a3d5b6b3",
   "cb93caa64de3ee6e24a16d7efb6aad86",
   "28fcac3833f61ba29d5b8f841be64a56",
   "79be3732a406485c5ce2b8c32e2bfac7",
@@ -12270,6 +12272,7 @@
   "02b74b3da7cbb281e0303cdcf5c4393e",
   "77d06648d0000e6caf3aa9a769d69218",
   "9db5886665b1b1a14c3c429d48766c4b",
-  "a3578000c219c93263d88732fb73c1a9"
+  "a3578000c219c93263d88732fb73c1a9",
+  "468949faeff54cb29e67f29fc8d6c6cc"
  ]
 }
