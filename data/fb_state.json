@@ -12002,6 +12002,9 @@
   ],
   "families-in-dr-congo-grieve-over-christmas-after-deadly-floods": [
    "2026-12-26T04:11:54.412351+00:00"
+  ],
+  "us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow": [
+   "2026-12-26T04:21:54.412562+00:00"
   ]
  },
  "days": {
@@ -12041,12 +12044,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2669
+  "2026-12-26": 2670
  },
- "last_ts": "2026-12-26T04:11:54.412351+00:00",
+ "last_ts": "2026-12-26T04:21:54.412562+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c36ed1864298d97a851e2752af9b1e2e",
   "51fd9c951d3cd8e7afb1af11ffd6d024",
   "d47c2c2cea509195133d1737c30f3379",
   "169993f60df423d5d816069370e73811",
@@ -12105,6 +12107,7 @@
   "b9e3e8b853a71501bc028075f04686cb",
   "1bfb8cb592d6243da03badaef077d61f",
   "b64639271f350458fb478c8b946837fb",
-  "9ccfd833db2ded00651e33d469bbace4"
+  "9ccfd833db2ded00651e33d469bbace4",
+  "b684fee4316ba8e3f7d529f185ece4a7"
  ]
 }
