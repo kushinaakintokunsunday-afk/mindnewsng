@@ -11969,6 +11969,9 @@
   ],
   "iraqi-christians-mark-christmas-in-qaraqosh-a-decade-after-isil": [
    "2026-12-26T02:21:54.410557+00:00"
+  ],
+  "king-charles-warns-of-technology-s-potential-for-harm-in-christmas-message": [
+   "2026-12-26T02:31:54.410731+00:00"
   ]
  },
  "days": {
@@ -12008,12 +12011,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2658
+  "2026-12-26": 2659
  },
- "last_ts": "2026-12-26T02:21:54.410557+00:00",
+ "last_ts": "2026-12-26T02:31:54.410731+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e58dad5dcb6a25399e2fc33c190de1a4",
   "0f8a2f7e2d55d18f010180bffc3aba2b",
   "dfce803d198c580803af2374b326b6f0",
   "66cdcc0a33d2b3c1640083d0ee158fe6",
@@ -12072,6 +12074,7 @@
   "da4272870f5f3cd4be17ec88db6889b2",
   "ed506d60a26fd307d153b583426197a1",
   "e359f6fecdc63c14737c6ea687a6b4e7",
-  "42f7355eff644f7b03445bbd62fdd743"
+  "42f7355eff644f7b03445bbd62fdd743",
+  "1004f0bb7610bd17833dda9f34d6d38f"
  ]
 }
