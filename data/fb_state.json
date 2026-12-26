@@ -12212,6 +12212,9 @@
   ],
   "christmas-day-fire-kills-14-injures-eight-at-brazilian-retirement-home": [
    "2026-12-26T16:01:54.424671+00:00"
+  ],
+  "relegation-threatened-man-united-face-crucial-festive-tests": [
+   "2026-12-26T16:11:54.424880+00:00"
   ]
  },
  "days": {
@@ -12251,12 +12254,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2740
+  "2026-12-26": 2741
  },
- "last_ts": "2026-12-26T16:01:54.424671+00:00",
+ "last_ts": "2026-12-26T16:11:54.424880+00:00",
  "nogood": 0,
  "img_hashes": [
-  "972d87f5e037c0802db1ef935d1da451",
   "b9e3e8b853a71501bc028075f04686cb",
   "1bfb8cb592d6243da03badaef077d61f",
   "b64639271f350458fb478c8b946837fb",
@@ -12315,6 +12317,7 @@
   "9293a4832fd130555cd61fe1618d118c",
   "15f23e24327d4740a33c1630a125e5a0",
   "e133166c203239850d715e934a60e9b7",
-  "cf793c9372f0b79f9a1cb433f17c4ac7"
+  "cf793c9372f0b79f9a1cb433f17c4ac7",
+  "bb2012cbd6976d898a9505cfe1daafa8"
  ]
 }
