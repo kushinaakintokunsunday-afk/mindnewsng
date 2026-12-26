@@ -12284,6 +12284,9 @@
   ],
   "oauthc-doctors-begin-indefinite-strike-over-colleague-s-alleged-assault": [
    "2026-12-26T20:01:54.428943+00:00"
+  ],
+  "maldives-permanently-bans-1-country-in-new-immigration-law-gives-reason": [
+   "2026-12-26T20:11:54.429181+00:00"
   ]
  },
  "days": {
@@ -12323,12 +12326,11 @@
   "2026-12-23": 2355,
   "2026-12-24": 2499,
   "2026-12-25": 2643,
-  "2026-12-26": 2764
+  "2026-12-26": 2765
  },
- "last_ts": "2026-12-26T20:01:54.428943+00:00",
+ "last_ts": "2026-12-26T20:11:54.429181+00:00",
  "nogood": 0,
  "img_hashes": [
-  "aee91f006bbe1fb1225aa84b0325c1ba",
   "a1dfcf438ed8e37dadb14f574af3a34d",
   "5b09a263ba4502fb27ae9b8780e5fc32",
   "c83bfb32a70f121f246de7fb7955168f",
@@ -12387,6 +12389,7 @@
   "55b450d3dc57dcf19dc06a8cb7e3973b",
   "e5a1996bd6e4cf851c268ef4a69c12fc",
   "4c492ad806e6cb8a1091d0cc9cd590f7",
-  "a3824bb582c98002b1569c73d40fbaea"
+  "a3824bb582c98002b1569c73d40fbaea",
+  "2d02f0fedeb27fbd956f68197be89371"
  ]
 }
