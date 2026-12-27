@@ -12365,6 +12365,9 @@
   ],
   "plateau-attacks-fg-gives-ncdc-2-weeks-to-start-rebuilding-burnt-communities": [
    "2026-12-27T00:31:54.433819+00:00"
+  ],
+  "extreme-facial-swelling-during-pregnancy-not-normal-say-gynaecologists": [
+   "2026-12-27T00:41:54.434000+00:00"
   ]
  },
  "days": {
@@ -12405,12 +12408,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2791
+  "2026-12-27": 2792
  },
- "last_ts": "2026-12-27T00:31:54.433819+00:00",
+ "last_ts": "2026-12-27T00:41:54.434000+00:00",
  "nogood": 0,
  "img_hashes": [
-  "40ed61bd74c1089fe6f4394dbc544624",
   "c28bf880687804d7d68bd1ee6b8a5e64",
   "37c4839765d2e68a5c864eb44525c046",
   "b577289d0367221e252d365e92f20917",
@@ -12469,6 +12471,7 @@
   "d542a926d5089a7b50e2a966d1e9b662",
   "269f7b99828538b48a04f2e0f5dbd76a",
   "69f2f089b0aec2e88e2a722284754249",
-  "89f7baa974781746be28ddefc42aa985"
+  "89f7baa974781746be28ddefc42aa985",
+  "da665ab0027d95926d8732ae1d9d5d3a"
  ]
 }
