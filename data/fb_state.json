@@ -12653,6 +12653,9 @@
   ],
   "denmark-opens-work-permit-route-with-dkk-333-000-minimum-salary-for-16-countries": [
    "2026-12-27T16:41:54.450468+00:00"
+  ],
+  "switzerland-makes-8-500-work-permits-available-from-january-1-nigerians-can-qual": [
+   "2026-12-27T16:51:54.450602+00:00"
   ]
  },
  "days": {
@@ -12693,12 +12696,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2888
+  "2026-12-27": 2889
  },
- "last_ts": "2026-12-27T16:41:54.450468+00:00",
+ "last_ts": "2026-12-27T16:51:54.450602+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4dc87427e003c2326136fe62778e711f",
   "fe84ba8f4876bd2d9029216ef2860f5d",
   "83f114fd0d69b2aac62b0c7f6dbbfa9b",
   "36c9e93dd6feaa876a2569634b1a0366",
@@ -12757,6 +12759,7 @@
   "3ef76ca343b49be32ce709a2b9e66b8e",
   "f1ef41b774cfbee03ffec134b39bf9a0",
   "a12ad5fa3e6c66044bd5b2066371a27e",
-  "ed258221399c5d9b1f018a5d74ab30a1"
+  "ed258221399c5d9b1f018a5d74ab30a1",
+  "61c3cdf3a0941c4187abcbe3e15235d6"
  ]
 }
