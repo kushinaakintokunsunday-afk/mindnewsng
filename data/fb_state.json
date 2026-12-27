@@ -12614,6 +12614,9 @@
   ],
   "i-ll-stand-by-you-no-matter-what-pastor-bolaji-s-wife-tells-husband": [
    "2026-12-27T14:21:54.448143+00:00"
+  ],
+  "tcn-restores-lagos-towers-destroyed-by-truck": [
+   "2026-12-27T14:31:54.448330+00:00"
   ]
  },
  "days": {
@@ -12654,12 +12657,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2874
+  "2026-12-27": 2875
  },
- "last_ts": "2026-12-27T14:21:54.448143+00:00",
+ "last_ts": "2026-12-27T14:31:54.448330+00:00",
  "nogood": 0,
  "img_hashes": [
-  "89f7baa974781746be28ddefc42aa985",
   "da665ab0027d95926d8732ae1d9d5d3a",
   "fd070b4e29e9b772ab4bebd28d3cc21b",
   "ab11a3641735dbcebba48111216d3260",
@@ -12718,6 +12720,7 @@
   "921710fde604e4adac53b2daaed42648",
   "43c8297ffc6a26230d8a1d3f538e49ce",
   "a651ee536902d548c3571c2be31ac2eb",
-  "651f15a8fd690c337a3d41f8ee88c22b"
+  "651f15a8fd690c337a3d41f8ee88c22b",
+  "66156cbbf7a46497113a186b33b935c8"
  ]
 }
