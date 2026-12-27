@@ -12455,6 +12455,9 @@
   ],
   "israel-releases-footage-of-deadly-airstrike-in-southern-syria": [
    "2026-12-27T05:31:54.439170+00:00"
+  ],
+  "serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts": [
+   "2026-12-27T05:41:54.439373+00:00"
   ]
  },
  "days": {
@@ -12495,12 +12498,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2821
+  "2026-12-27": 2822
  },
- "last_ts": "2026-12-27T05:31:54.439170+00:00",
+ "last_ts": "2026-12-27T05:41:54.439373+00:00",
  "nogood": 0,
  "img_hashes": [
-  "15f23e24327d4740a33c1630a125e5a0",
   "e133166c203239850d715e934a60e9b7",
   "cf793c9372f0b79f9a1cb433f17c4ac7",
   "bb2012cbd6976d898a9505cfe1daafa8",
@@ -12559,6 +12561,7 @@
   "81a2a4939a73b0f2b2af9a15d6a0b514",
   "be620d08fa8e8f7584eac250f40126e9",
   "3770396a2abcae2189dbcf5827186a27",
-  "79f039b0f6b8e627265670abd14bb0d0"
+  "79f039b0f6b8e627265670abd14bb0d0",
+  "dbf63cb934c27888f837822fef325d6d"
  ]
 }
