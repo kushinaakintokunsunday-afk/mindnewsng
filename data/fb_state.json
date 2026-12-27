@@ -12716,6 +12716,9 @@
   ],
   "hong-kong-opens-skilled-trade-visa-without-degree-bars-3-countries-from-applying": [
    "2026-12-27T20:11:54.453962+00:00"
+  ],
+  "high-airfares-not-evidence-of-failed-economic-policy-fg": [
+   "2026-12-27T20:21:54.454129+00:00"
   ]
  },
  "days": {
@@ -12756,12 +12759,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2909
+  "2026-12-27": 2910
  },
- "last_ts": "2026-12-27T20:11:54.453962+00:00",
+ "last_ts": "2026-12-27T20:21:54.454129+00:00",
  "nogood": 0,
  "img_hashes": [
-  "dbf63cb934c27888f837822fef325d6d",
   "f3a87420e98677b439411343e4139652",
   "e3f1f86192c06f9f2b60fab264f8c733",
   "78df691cff7af41afea25bd8b112e34e",
@@ -12820,6 +12822,7 @@
   "1341b416985351938dcddc7d6c71096c",
   "99d8fbf698c4f8a4238788baf58d7e94",
   "0187e3738034170e8cb059ee54e7af78",
-  "881bc47251964a731aa0f6df168fc5a9"
+  "881bc47251964a731aa0f6df168fc5a9",
+  "eb3460a5ab116555304ffac9aca4f378"
  ]
 }
