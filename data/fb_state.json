@@ -12575,6 +12575,9 @@
   ],
   "crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria": [
    "2026-12-27T12:11:54.445869+00:00"
+  ],
+  "bangladesh-prosecutor-vows-to-arrest-ex-pm-hasina-on-return-from-exile": [
+   "2026-12-27T12:21:54.446125+00:00"
   ]
  },
  "days": {
@@ -12615,12 +12618,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2861
+  "2026-12-27": 2862
  },
- "last_ts": "2026-12-27T12:11:54.445869+00:00",
+ "last_ts": "2026-12-27T12:21:54.446125+00:00",
  "nogood": 0,
  "img_hashes": [
-  "03c400a9ac00ed2677952f7aa1de9751",
   "1dc6f1ee6caba77e4647b6ef841afc5a",
   "3ccaa1949cd4e4570d60c3bde01dd5af",
   "cc062438a2eb9fee4fbd70879f70749c",
@@ -12679,6 +12681,7 @@
   "86bf0d155da0c9320dfcb34834247f32",
   "fa7c2160c0c41a29ad276d40e65f2995",
   "b7e60ff76834a2e7ddec9caaae13e5b0",
-  "0372cc8474c2f955adf8fdc8d15f35e6"
+  "0372cc8474c2f955adf8fdc8d15f35e6",
+  "e9aa5ada56e5b1ee3eadb4b360284161"
  ]
 }
