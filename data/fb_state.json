@@ -12434,6 +12434,9 @@
   ],
   "beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": [
    "2026-12-27T04:21:54.437824+00:00"
+  ],
+  "2027-elections-ll-hold-with-or-without-atiku-lagos-apc-tells-kenneth-okonkwo": [
+   "2026-12-27T04:31:54.437990+00:00"
   ]
  },
  "days": {
@@ -12474,12 +12477,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2814
+  "2026-12-27": 2815
  },
- "last_ts": "2026-12-27T04:21:54.437824+00:00",
+ "last_ts": "2026-12-27T04:31:54.437990+00:00",
  "nogood": 0,
  "img_hashes": [
-  "549331122c62bd79d9a1ce7b35544217",
   "2ed52304fb86746c9b9f4b645456ab34",
   "9287d8e1346d4814630e9b21347bf3b6",
   "92b89c39ace7e5141bffbea90cfbc443",
@@ -12538,6 +12540,7 @@
   "485f4498a70048bdd02f21dd28c47b63",
   "c72e78b988ff60023f8bf6a1126b1512",
   "33a60e0aa843a22e38cd98f015f615e8",
-  "54de43939e3af74f7e0f36cf3c52ed06"
+  "54de43939e3af74f7e0f36cf3c52ed06",
+  "d274b30a592c71cc3f772988dd79a33b"
  ]
 }
