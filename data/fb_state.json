@@ -12386,6 +12386,9 @@
   ],
   "my-husband-sent-suicide-note-threatening-to-jump-into-lagoon-before-disappearing": [
    "2026-12-27T01:41:54.435046+00:00"
+  ],
+  "upgraded-but-underutilised-why-nigerian-men-shun-primary-healthcare-centres": [
+   "2026-12-27T01:51:54.435212+00:00"
   ]
  },
  "days": {
@@ -12426,12 +12429,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2798
+  "2026-12-27": 2799
  },
- "last_ts": "2026-12-27T01:41:54.435046+00:00",
+ "last_ts": "2026-12-27T01:51:54.435212+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8e02228155c0347deb4e0ad1749b0f0c",
   "c228f23339e52743b72e2f79aa6e02ad",
   "9375f0946e6c6e1dda4886229fc332f8",
   "02b74b3da7cbb281e0303cdcf5c4393e",
@@ -12490,6 +12492,7 @@
   "531763348c7212f8ebeb8eb53361c826",
   "a581570100d0fabdd3ddfbb74e2df18b",
   "e5272b0e6fcc284e40d4c82ec8d39d3d",
-  "6654c247b2cc6fc1f2f3dbaa4d2a5226"
+  "6654c247b2cc6fc1f2f3dbaa4d2a5226",
+  "e74b71eac4e8820a16bb93c5f625e382"
  ]
 }
