@@ -12593,6 +12593,9 @@
   ],
   "11-confirmed-dead-11-hospitalised-as-stampede-rocks-ebonyi": [
    "2026-12-27T13:11:54.446932+00:00"
+  ],
+  "okpebholo-awards-scholarships-to-two-children-at-edo-carnival": [
+   "2026-12-27T13:21:54.447115+00:00"
   ]
  },
  "days": {
@@ -12633,12 +12636,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2867
+  "2026-12-27": 2868
  },
- "last_ts": "2026-12-27T13:11:54.446932+00:00",
+ "last_ts": "2026-12-27T13:21:54.447115+00:00",
  "nogood": 0,
  "img_hashes": [
-  "da180fb6ecec10816ef256c4c3fa43f7",
   "7b93ea77c2830c283e38c1fd0f60e86f",
   "ced7dc00991789c36dd33e9de585c7d4",
   "18cf70fd15e067ecbad49732d2ef51ef",
@@ -12697,6 +12699,7 @@
   "4289a2554f72cfc187048c806a3d405e",
   "6fbeb30b5058eddf89e737999bfad3a7",
   "de4fa0e8409953bb3c21e2d54c8b1287",
-  "e840f2587c24ad1d125e0ad595131537"
+  "e840f2587c24ad1d125e0ad595131537",
+  "480442b0daa5a4aaa2b59d9f65016299"
  ]
 }
