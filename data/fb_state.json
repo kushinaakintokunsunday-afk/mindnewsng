@@ -12632,6 +12632,9 @@
   ],
   "photos-shettima-governors-attend-ex-niger-gov-s-son-s-wedding": [
    "2026-12-27T15:31:54.449333+00:00"
+  ],
+  "two-suspected-robbers-arrested-after-attacking-motorist-on-third-mainland-bridge": [
+   "2026-12-27T15:41:54.449502+00:00"
   ]
  },
  "days": {
@@ -12672,12 +12675,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2881
+  "2026-12-27": 2882
  },
- "last_ts": "2026-12-27T15:31:54.449333+00:00",
+ "last_ts": "2026-12-27T15:41:54.449502+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e5272b0e6fcc284e40d4c82ec8d39d3d",
   "6654c247b2cc6fc1f2f3dbaa4d2a5226",
   "e74b71eac4e8820a16bb93c5f625e382",
   "63f9bc7ac2b3d99f4df0bf08aee793c9",
@@ -12736,6 +12738,7 @@
   "d54fb34ddbae7fff584fccb858b27784",
   "415421b4e98b8d73ab0ee116ec6a1270",
   "5fe055aec400d4be8ab53c76faa60d02",
-  "f70a639b5171383acae4c384b6aac7b7"
+  "f70a639b5171383acae4c384b6aac7b7",
+  "00f98ad5e1f35cd8e1439b5abb90e324"
  ]
 }
