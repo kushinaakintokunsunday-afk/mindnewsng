@@ -12560,6 +12560,9 @@
   ],
   "nine-women-die-in-stampede-at-french-rapper-tiakola-s-concert-in-cameroon": [
    "2026-12-27T11:21:54.445000+00:00"
+  ],
+  "peter-obi-premium-times-and-the-test-of-editorial-independence": [
+   "2026-12-27T11:31:54.445215+00:00"
   ]
  },
  "days": {
@@ -12600,12 +12603,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2856
+  "2026-12-27": 2857
  },
- "last_ts": "2026-12-27T11:21:54.445000+00:00",
+ "last_ts": "2026-12-27T11:31:54.445215+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4c492ad806e6cb8a1091d0cc9cd590f7",
   "a3824bb582c98002b1569c73d40fbaea",
   "2d02f0fedeb27fbd956f68197be89371",
   "03c400a9ac00ed2677952f7aa1de9751",
@@ -12664,6 +12666,7 @@
   "34403aefda064ee10eac7ff0711d8181",
   "cf1a546fed0452804d25fda0ffe9e660",
   "5fd7149d81b57a7e9fe4474336923fef",
-  "86bf0d155da0c9320dfcb34834247f32"
+  "86bf0d155da0c9320dfcb34834247f32",
+  "fa7c2160c0c41a29ad276d40e65f2995"
  ]
 }
