@@ -12623,6 +12623,9 @@
   ],
   "adc-warns-tinubu-against-excluding-atiku-other-candidates-from-elections": [
    "2026-12-27T14:51:54.448682+00:00"
+  ],
+  "nasarawa-police-warn-donors-residents-against-palliative-stampedes": [
+   "2026-12-27T15:01:54.448827+00:00"
   ]
  },
  "days": {
@@ -12663,12 +12666,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2877
+  "2026-12-27": 2878
  },
- "last_ts": "2026-12-27T14:51:54.448682+00:00",
+ "last_ts": "2026-12-27T15:01:54.448827+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ab11a3641735dbcebba48111216d3260",
   "531763348c7212f8ebeb8eb53361c826",
   "a581570100d0fabdd3ddfbb74e2df18b",
   "e5272b0e6fcc284e40d4c82ec8d39d3d",
@@ -12727,6 +12729,7 @@
   "651f15a8fd690c337a3d41f8ee88c22b",
   "66156cbbf7a46497113a186b33b935c8",
   "12a033ae01f88268a30ce8e09f905e04",
-  "d54fb34ddbae7fff584fccb858b27784"
+  "d54fb34ddbae7fff584fccb858b27784",
+  "415421b4e98b8d73ab0ee116ec6a1270"
  ]
 }
