@@ -12752,6 +12752,9 @@
   ],
   "apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy": [
    "2026-12-27T22:11:54.455971+00:00"
+  ],
+  "man-utd-beat-forest-to-climb-out-of-premier-league-relegation-zone": [
+   "2026-12-27T22:21:54.456159+00:00"
   ]
  },
  "days": {
@@ -12792,12 +12795,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2921
+  "2026-12-27": 2922
  },
- "last_ts": "2026-12-27T22:11:54.455971+00:00",
+ "last_ts": "2026-12-27T22:21:54.456159+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b2cdd4aa7c61af7eb0f26f98bf103da2",
   "e98b6ca6dece6cdac72a80196daa6987",
   "55da08eb207283be9e60c470ab85c994",
   "34403aefda064ee10eac7ff0711d8181",
@@ -12856,6 +12858,7 @@
   "a487ea05209978b3989d133e17ff622e",
   "4098386ce232e070ffe538346b2c426d",
   "7ca4af12c08b2d26484111119a9f7989",
-  "c511359ad1a1d024aea9129adf48b8e6"
+  "c511359ad1a1d024aea9129adf48b8e6",
+  "749e34c2616fe269afd763b7b7301b57"
  ]
 }
