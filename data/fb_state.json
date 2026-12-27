@@ -12581,6 +12581,9 @@
   ],
   "palliative-stampede-police-in-nasarawa-issues-warnings-to-residents-donors": [
    "2026-12-27T12:31:54.446288+00:00"
+  ],
+  "engine-oil-explosion-kills-two-injures-four-in-kano": [
+   "2026-12-27T12:41:54.446458+00:00"
   ]
  },
  "days": {
@@ -12621,12 +12624,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2863
+  "2026-12-27": 2864
  },
- "last_ts": "2026-12-27T12:31:54.446288+00:00",
+ "last_ts": "2026-12-27T12:41:54.446458+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3ccaa1949cd4e4570d60c3bde01dd5af",
   "cc062438a2eb9fee4fbd70879f70749c",
   "b36aa3772852133039be84410b2b1166",
   "a994dd40158696809c3fcf1724235bb7",
@@ -12685,6 +12687,7 @@
   "b7e60ff76834a2e7ddec9caaae13e5b0",
   "0372cc8474c2f955adf8fdc8d15f35e6",
   "e9aa5ada56e5b1ee3eadb4b360284161",
-  "0beb5abd6bc90c80ed354dd98bb4ccd0"
+  "0beb5abd6bc90c80ed354dd98bb4ccd0",
+  "4289a2554f72cfc187048c806a3d405e"
  ]
 }
