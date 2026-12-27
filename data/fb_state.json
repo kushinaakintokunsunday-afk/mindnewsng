@@ -12749,6 +12749,9 @@
   ],
   "pdp-calls-for-probe-into-ebonyi-stampede-that-killed-12": [
    "2026-12-27T22:01:54.455752+00:00"
+  ],
+  "apc-accuses-obi-of-diverting-attention-from-asset-declaration-controversy": [
+   "2026-12-27T22:11:54.455971+00:00"
   ]
  },
  "days": {
@@ -12789,12 +12792,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2920
+  "2026-12-27": 2921
  },
- "last_ts": "2026-12-27T22:01:54.455752+00:00",
+ "last_ts": "2026-12-27T22:11:54.455971+00:00",
  "nogood": 0,
  "img_hashes": [
-  "eb346d20cb86e03217e1a4dbbc688afc",
   "b2cdd4aa7c61af7eb0f26f98bf103da2",
   "e98b6ca6dece6cdac72a80196daa6987",
   "55da08eb207283be9e60c470ab85c994",
@@ -12853,6 +12855,7 @@
   "f5d1f0477525a49c9e4559b7b4455297",
   "a487ea05209978b3989d133e17ff622e",
   "4098386ce232e070ffe538346b2c426d",
-  "7ca4af12c08b2d26484111119a9f7989"
+  "7ca4af12c08b2d26484111119a9f7989",
+  "c511359ad1a1d024aea9129adf48b8e6"
  ]
 }
