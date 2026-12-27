@@ -12485,6 +12485,9 @@
   ],
   "i-saw-people-trampled-on-never-got-up-survivors-relive-calabar-stampede-horror": [
    "2026-12-27T07:11:54.440930+00:00"
+  ],
+  "boxing-day-tragedy-fresh-stampede-kills-20-in-bauchi": [
+   "2026-12-27T07:21:54.441094+00:00"
   ]
  },
  "days": {
@@ -12525,12 +12528,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2831
+  "2026-12-27": 2832
  },
- "last_ts": "2026-12-27T07:11:54.440930+00:00",
+ "last_ts": "2026-12-27T07:21:54.441094+00:00",
  "nogood": 0,
  "img_hashes": [
-  "05562f87ba57167652f253f08b744587",
   "807ed3fc069fb1ed70123e170e17136e",
   "90dc5bd20d1d267a5d065f772ada917c",
   "b29c2c6f91918f7262f4cf8596a91c8d",
@@ -12589,6 +12591,7 @@
   "b93ac01eafff5ec49b30daae9d0df282",
   "80d19b1d230c6c803e18c58b0fc0d1e3",
   "735834c3ad3c26ced143b646da70dd3b",
-  "eb346d20cb86e03217e1a4dbbc688afc"
+  "eb346d20cb86e03217e1a4dbbc688afc",
+  "b2cdd4aa7c61af7eb0f26f98bf103da2"
  ]
 }
