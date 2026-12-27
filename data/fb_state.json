@@ -12635,6 +12635,9 @@
   ],
   "two-suspected-robbers-arrested-after-attacking-motorist-on-third-mainland-bridge": [
    "2026-12-27T15:41:54.449502+00:00"
+  ],
+  "serbia-votes-for-president-in-shadow-of-deadly-factory-blast": [
+   "2026-12-27T15:51:54.449670+00:00"
   ]
  },
  "days": {
@@ -12675,12 +12678,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2882
+  "2026-12-27": 2883
  },
- "last_ts": "2026-12-27T15:41:54.449502+00:00",
+ "last_ts": "2026-12-27T15:51:54.449670+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6654c247b2cc6fc1f2f3dbaa4d2a5226",
   "e74b71eac4e8820a16bb93c5f625e382",
   "63f9bc7ac2b3d99f4df0bf08aee793c9",
   "8d2c61445250e3a18c6a12de04624551",
@@ -12739,6 +12741,7 @@
   "415421b4e98b8d73ab0ee116ec6a1270",
   "5fe055aec400d4be8ab53c76faa60d02",
   "f70a639b5171383acae4c384b6aac7b7",
-  "00f98ad5e1f35cd8e1439b5abb90e324"
+  "00f98ad5e1f35cd8e1439b5abb90e324",
+  "dcadcd3a4034537cb7a70b802f1e0201"
  ]
 }
