@@ -12659,6 +12659,9 @@
   ],
   "germany-s-2027-work-visa-allows-nigerians-without-university-degrees-to-qualify-": [
    "2026-12-27T17:01:54.450787+00:00"
+  ],
+  "china-2027-scholarship-offers-free-tuition-up-to-730-000-monthly-and-free-accomm": [
+   "2026-12-27T17:11:54.450955+00:00"
   ]
  },
  "days": {
@@ -12699,12 +12702,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2890
+  "2026-12-27": 2891
  },
- "last_ts": "2026-12-27T17:01:54.450787+00:00",
+ "last_ts": "2026-12-27T17:11:54.450955+00:00",
  "nogood": 0,
  "img_hashes": [
-  "fe84ba8f4876bd2d9029216ef2860f5d",
   "83f114fd0d69b2aac62b0c7f6dbbfa9b",
   "36c9e93dd6feaa876a2569634b1a0366",
   "485f4498a70048bdd02f21dd28c47b63",
@@ -12763,6 +12765,7 @@
   "f1ef41b774cfbee03ffec134b39bf9a0",
   "a12ad5fa3e6c66044bd5b2066371a27e",
   "ed258221399c5d9b1f018a5d74ab30a1",
-  "61c3cdf3a0941c4187abcbe3e15235d6"
+  "61c3cdf3a0941c4187abcbe3e15235d6",
+  "f572ef6d6e40d637588cf83f2621bdbb"
  ]
 }
