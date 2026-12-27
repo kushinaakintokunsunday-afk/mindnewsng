@@ -12689,6 +12689,9 @@
   ],
   "igp-warns-against-unregulated-giveaways-after-deadly-stampedes-in-three-states": [
    "2026-12-27T18:41:54.452465+00:00"
+  ],
+  "stampedes-ebonyi-oyo-police-urge-safety-measures-at-festive-gatherings": [
+   "2026-12-27T18:51:54.452634+00:00"
   ]
  },
  "days": {
@@ -12729,12 +12732,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2900
+  "2026-12-27": 2901
  },
- "last_ts": "2026-12-27T18:41:54.452465+00:00",
+ "last_ts": "2026-12-27T18:51:54.452634+00:00",
  "nogood": 0,
  "img_hashes": [
-  "33a60e0aa843a22e38cd98f015f615e8",
   "54de43939e3af74f7e0f36cf3c52ed06",
   "d274b30a592c71cc3f772988dd79a33b",
   "9d788d4e5d9a1ecd6604617c71fd1262",
@@ -12793,6 +12795,7 @@
   "b36c6f647c3154c90c2b67689c5e8a05",
   "4465fa337d0470ed2895befbabb24d0e",
   "fc8704626cec34dd8910231845f5a2de",
-  "8a7477af64990223b1b7244c83d9dbb0"
+  "8a7477af64990223b1b7244c83d9dbb0",
+  "9720de636f340dc8ee0a018392754b86"
  ]
 }
