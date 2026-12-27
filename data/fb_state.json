@@ -12608,6 +12608,9 @@
   ],
   "i-have-so-much-respect-for-this-group-aluko-reflects-on-historic-epl-debut": [
    "2026-12-27T14:01:54.447765+00:00"
+  ],
+  "soldiers-arrest-more-suspects-linked-to-plateau-attack": [
+   "2026-12-27T14:11:54.447963+00:00"
   ]
  },
  "days": {
@@ -12648,12 +12651,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2872
+  "2026-12-27": 2873
  },
- "last_ts": "2026-12-27T14:01:54.447765+00:00",
+ "last_ts": "2026-12-27T14:11:54.447963+00:00",
  "nogood": 0,
  "img_hashes": [
-  "269f7b99828538b48a04f2e0f5dbd76a",
   "69f2f089b0aec2e88e2a722284754249",
   "89f7baa974781746be28ddefc42aa985",
   "da665ab0027d95926d8732ae1d9d5d3a",
@@ -12712,6 +12714,7 @@
   "bc89a7fe1c54edb64f156e5e13a14ded",
   "3a2dd03ec36fd520ab9fde6a59280390",
   "921710fde604e4adac53b2daaed42648",
-  "43c8297ffc6a26230d8a1d3f538e49ce"
+  "43c8297ffc6a26230d8a1d3f538e49ce",
+  "a651ee536902d548c3571c2be31ac2eb"
  ]
 }
