@@ -12569,6 +12569,9 @@
   ],
   "stampede-we-lost-about-19-people-cross-river-gov-briefs-tinubu": [
    "2026-12-27T11:51:54.445541+00:00"
+  ],
+  "video-don-t-abandon-child-over-dna-result-actor-mike-ezuruonye-tells-men": [
+   "2026-12-27T12:01:54.445716+00:00"
   ]
  },
  "days": {
@@ -12609,12 +12612,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2859
+  "2026-12-27": 2860
  },
- "last_ts": "2026-12-27T11:51:54.445541+00:00",
+ "last_ts": "2026-12-27T12:01:54.445716+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a3824bb582c98002b1569c73d40fbaea",
   "2d02f0fedeb27fbd956f68197be89371",
   "03c400a9ac00ed2677952f7aa1de9751",
   "1dc6f1ee6caba77e4647b6ef841afc5a",
@@ -12673,6 +12675,7 @@
   "cf1a546fed0452804d25fda0ffe9e660",
   "5fd7149d81b57a7e9fe4474336923fef",
   "86bf0d155da0c9320dfcb34834247f32",
-  "fa7c2160c0c41a29ad276d40e65f2995"
+  "fa7c2160c0c41a29ad276d40e65f2995",
+  "b7e60ff76834a2e7ddec9caaae13e5b0"
  ]
 }
