@@ -12770,6 +12770,9 @@
   ],
   "can-iraq-s-pm-bring-armed-factions-under-government-control": [
    "2026-12-27T23:11:54.456973+00:00"
+  ],
+  "2027-politics-watch-inec-records-contradict-yobe-reports-obi-s-asset-declaration": [
+   "2026-12-27T23:21:54.457134+00:00"
   ]
  },
  "days": {
@@ -12810,12 +12813,11 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2927
+  "2026-12-27": 2928
  },
- "last_ts": "2026-12-27T23:11:54.456973+00:00",
+ "last_ts": "2026-12-27T23:21:54.457134+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5fd7149d81b57a7e9fe4474336923fef",
   "86bf0d155da0c9320dfcb34834247f32",
   "fa7c2160c0c41a29ad276d40e65f2995",
   "b7e60ff76834a2e7ddec9caaae13e5b0",
@@ -12874,6 +12876,7 @@
   "4aab0f3e0953e818f9bc8eeff9349c6c",
   "b2082a3cabf32381f2c34ac8605eabb1",
   "eb015cc69e8e73ab1ebaa15d888a03c0",
-  "a02ddf320d338b0d644138fe4abe6a35"
+  "a02ddf320d338b0d644138fe4abe6a35",
+  "e5d5e8a305d8c221b7be2975952e046f"
  ]
 }
