@@ -13043,6 +13043,9 @@
   ],
   "2027-tinubu-shunning-debates-brings-his-capacity-to-govern-into-question-atiku": [
    "2026-12-28T14:21:54.472588+00:00"
+  ],
+  "as-yemen-s-war-escalates-consumers-cut-spending-and-businesses-suffer": [
+   "2026-12-28T14:31:54.472739+00:00"
   ]
  },
  "days": {
@@ -13084,12 +13087,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3018
+  "2026-12-28": 3019
  },
- "last_ts": "2026-12-28T14:21:54.472588+00:00",
+ "last_ts": "2026-12-28T14:31:54.472739+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a5eaadefab09e4e605510f3d284bb9f2",
   "114b54a45980ce5f1bfe55b912b5c77e",
   "9209eabf96f07393852fdc6b1998f871",
   "cc5192055a1cd853b19025aa93b7beb4",
@@ -13148,6 +13150,7 @@
   "8b62a09356769d345b0e5d71a8b8a5a5",
   "03699ddfaa8a50a13293467a5b76385c",
   "711525ba100de6e1fc82b36585c0ba14",
-  "ade83f41113ac632cd963b4a51209138"
+  "ade83f41113ac632cd963b4a51209138",
+  "b09a7d2f0c1e3d1f4050a0cb525bad43"
  ]
 }
