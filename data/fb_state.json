@@ -13181,6 +13181,9 @@
   ],
   "state-police-will-end-insecurity-banditry-kidnapping-akpabio": [
    "2026-12-28T22:11:54.480817+00:00"
+  ],
+  "rivers-of-blood-beyond-the-probe-by-dakuku-peterside": [
+   "2026-12-28T22:21:54.480985+00:00"
   ]
  },
  "days": {
@@ -13222,12 +13225,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3065
+  "2026-12-28": 3066
  },
- "last_ts": "2026-12-28T22:11:54.480817+00:00",
+ "last_ts": "2026-12-28T22:21:54.480985+00:00",
  "nogood": 0,
  "img_hashes": [
-  "db7a2795db251346ecadec114b7c78e2",
   "2ce3bb98b53f77a5bb4fab4cfbe978ce",
   "8f4d217268e7f3af625721075cc477fc",
   "00390ac57539ec006feaf3b5b85fa28a",
@@ -13286,6 +13288,7 @@
   "cdf06bc05b28ea8668447c0ff49968ff",
   "0608bad24c9c0d8e2a98c54a04c9e73f",
   "a5570168cd5ef836efa0119f8cf836d8",
-  "e08903a4fbcd4488b711e0cdb22ae80f"
+  "e08903a4fbcd4488b711e0cdb22ae80f",
+  "a5b8864281aed0d62b1faa757ee74a11"
  ]
 }
