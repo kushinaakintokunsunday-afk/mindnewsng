@@ -13163,6 +13163,9 @@
   ],
   "al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz": [
    "2026-12-28T21:11:54.479759+00:00"
+  ],
+  "2027-how-over-voting-marred-zamfara-north-apc-primary-shinkafi-tells-court": [
+   "2026-12-28T21:21:54.479886+00:00"
   ]
  },
  "days": {
@@ -13204,12 +13207,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3059
+  "2026-12-28": 3060
  },
- "last_ts": "2026-12-28T21:11:54.479759+00:00",
+ "last_ts": "2026-12-28T21:21:54.479886+00:00",
  "nogood": 0,
  "img_hashes": [
-  "76dac332a2d786e88abc215efe150fe7",
   "476957a494c63cc494fab8a6648f825b",
   "921710fde604e4adac53b2daaed42648",
   "17bc7023672c9f73cf83fa018f55eb59",
@@ -13268,6 +13270,7 @@
   "2d798de424ac32f38cfa3716982befe6",
   "a12544c9ff5a13946a44188aeaddbcd2",
   "aa5be91dacc938a5a8fdcf7758467bdd",
-  "206a0bf4077361728fc4933e1640272c"
+  "206a0bf4077361728fc4933e1640272c",
+  "abc6c57792d4072484cd8b7e2bc7a74b"
  ]
 }
