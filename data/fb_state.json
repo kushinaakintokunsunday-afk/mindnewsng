@@ -13208,6 +13208,9 @@
   ],
   "an-appeal-to-africans-in-2027-refuse-to-be-the-architect-of-your-own-misfortune-": [
    "2026-12-28T23:41:54.482279+00:00"
+  ],
+  "troops-rescue-six-abducted-travellers-in-niger-community": [
+   "2026-12-28T23:51:54.482458+00:00"
   ]
  },
  "days": {
@@ -13249,12 +13252,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3074
+  "2026-12-28": 3075
  },
- "last_ts": "2026-12-28T23:41:54.482279+00:00",
+ "last_ts": "2026-12-28T23:51:54.482458+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3c28e78baa6142ea57ebe87002a518b1",
   "bc12d291458f859ae952dad54541ca91",
   "2911c17ece5b4fec02bff6992aa9e111",
   "bfa4a917ec820c6ecb82e1b3af8f8a4d",
@@ -13313,6 +13315,7 @@
   "0b5a2049abf885b12442741cd25b60d9",
   "59d051ef5d829105d583f67d156ed9b7",
   "91a3675b79ab1a901f47c50da5c58dc1",
-  "3d67199d0d100eb7f11a54aa8ac8d027"
+  "3d67199d0d100eb7f11a54aa8ac8d027",
+  "14ae98a2efcb99793dc3425c9e344f0a"
  ]
 }
