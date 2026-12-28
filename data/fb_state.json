@@ -12899,6 +12899,9 @@
   ],
   "death-by-rice-cruel-spectacle-of-political-hunger-games": [
    "2026-12-28T06:21:54.464333+00:00"
+  ],
+  "state-police-falana-warns-against-replicating-federal-police-abuses": [
+   "2026-12-28T06:31:54.464505+00:00"
   ]
  },
  "days": {
@@ -12940,12 +12943,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2970
+  "2026-12-28": 2971
  },
- "last_ts": "2026-12-28T06:21:54.464333+00:00",
+ "last_ts": "2026-12-28T06:31:54.464505+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4717d3367bc7b9752876eb7b13794ba0",
   "6f91d5c36defe7a5d719b1cdc20c2717",
   "1341b416985351938dcddc7d6c71096c",
   "99d8fbf698c4f8a4238788baf58d7e94",
@@ -13004,6 +13006,7 @@
   "aeefc524e80d4159b6d13ee2d214a09d",
   "76dac332a2d786e88abc215efe150fe7",
   "476957a494c63cc494fab8a6648f825b",
-  "921710fde604e4adac53b2daaed42648"
+  "921710fde604e4adac53b2daaed42648",
+  "17bc7023672c9f73cf83fa018f55eb59"
  ]
 }
