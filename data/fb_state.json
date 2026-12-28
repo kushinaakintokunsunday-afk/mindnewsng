@@ -12923,6 +12923,9 @@
   ],
   "caf-hails-aluko-as-first-african-manager-in-epl": [
    "2026-12-28T07:41:54.465698+00:00"
+  ],
+  "group-urges-oredo-voters-to-prioritise-candidate-with-community-ties": [
+   "2026-12-28T07:51:54.465858+00:00"
   ]
  },
  "days": {
@@ -12964,12 +12967,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2978
+  "2026-12-28": 2979
  },
- "last_ts": "2026-12-28T07:41:54.465698+00:00",
+ "last_ts": "2026-12-28T07:51:54.465858+00:00",
  "nogood": 0,
  "img_hashes": [
-  "881bc47251964a731aa0f6df168fc5a9",
   "eb3460a5ab116555304ffac9aca4f378",
   "a994dd40158696809c3fcf1724235bb7",
   "dcaea529c759a8b4d5057d25bbe7ff15",
@@ -13028,6 +13030,7 @@
   "0c3190c88bd6c33d515b0e58c450e6f9",
   "a19faf873c5bb7362a8f1c235dbd75dc",
   "db7a2795db251346ecadec114b7c78e2",
-  "2ce3bb98b53f77a5bb4fab4cfbe978ce"
+  "2ce3bb98b53f77a5bb4fab4cfbe978ce",
+  "8f4d217268e7f3af625721075cc477fc"
  ]
 }
