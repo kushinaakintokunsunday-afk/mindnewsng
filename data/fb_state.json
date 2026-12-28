@@ -12968,6 +12968,9 @@
   ],
   "nscdc-arrests-23-suspects-over-illegal-mining-in-ondo": [
    "2026-12-28T10:11:54.468295+00:00"
+  ],
+  "igp-disu-commiserates-with-inspector-ajayi-on-wife-s-death-vows-support-for-late": [
+   "2026-12-28T10:21:54.468462+00:00"
   ]
  },
  "days": {
@@ -13009,12 +13012,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2993
+  "2026-12-28": 2994
  },
- "last_ts": "2026-12-28T10:11:54.468295+00:00",
+ "last_ts": "2026-12-28T10:21:54.468462+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b2082a3cabf32381f2c34ac8605eabb1",
   "eb015cc69e8e73ab1ebaa15d888a03c0",
   "a02ddf320d338b0d644138fe4abe6a35",
   "e5d5e8a305d8c221b7be2975952e046f",
@@ -13073,6 +13075,7 @@
   "fe7204055096f9d583a8e4c8afc99507",
   "bf2a3dd1d5b223ae6f83788dbc48a079",
   "49ab62a29b86b0bca882f7925ddc9777",
-  "0d97eb13f8cec42740254d95d31c053c"
+  "0d97eb13f8cec42740254d95d31c053c",
+  "4baa70e182a66ea87622f33bfae3cf94"
  ]
 }
