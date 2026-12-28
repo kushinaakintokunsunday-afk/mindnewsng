@@ -12947,6 +12947,9 @@
   ],
   "transport-correspondents-laud-akwa-ibom-governor-on-50-cng-buses": [
    "2026-12-28T09:01:54.467034+00:00"
+  ],
+  "apc-pcc-to-peter-obi-don-t-divert-attention-come-clean-on-alleged-offshore-asset": [
+   "2026-12-28T09:11:54.467216+00:00"
   ]
  },
  "days": {
@@ -12988,12 +12991,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2986
+  "2026-12-28": 2987
  },
- "last_ts": "2026-12-28T09:01:54.467034+00:00",
+ "last_ts": "2026-12-28T09:11:54.467216+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f5d1f0477525a49c9e4559b7b4455297",
   "a487ea05209978b3989d133e17ff622e",
   "4098386ce232e070ffe538346b2c426d",
   "7ca4af12c08b2d26484111119a9f7989",
@@ -13052,6 +13054,7 @@
   "23685abb1defc18c6950a12067366fdc",
   "3c28e78baa6142ea57ebe87002a518b1",
   "bc12d291458f859ae952dad54541ca91",
-  "2911c17ece5b4fec02bff6992aa9e111"
+  "2911c17ece5b4fec02bff6992aa9e111",
+  "bfa4a917ec820c6ecb82e1b3af8f8a4d"
  ]
 }
