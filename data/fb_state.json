@@ -12977,6 +12977,9 @@
   ],
   "family-breakdown-responsible-for-society-s-moral-decay-catholic-priest": [
    "2026-12-28T10:41:54.468788+00:00"
+  ],
+  "corps-marshal-commends-personnel-motorists-on-discipline-during-christmas-travel": [
+   "2026-12-28T10:51:54.468947+00:00"
   ]
  },
  "days": {
@@ -13018,12 +13021,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2996
+  "2026-12-28": 2997
  },
- "last_ts": "2026-12-28T10:41:54.468788+00:00",
+ "last_ts": "2026-12-28T10:51:54.468947+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a02ddf320d338b0d644138fe4abe6a35",
   "e5d5e8a305d8c221b7be2975952e046f",
   "801381f062b8b8f52cb7d16c53fd6634",
   "4c90b7a80e75ea9c5c6361c19debaf5b",
@@ -13082,6 +13084,7 @@
   "49ab62a29b86b0bca882f7925ddc9777",
   "0d97eb13f8cec42740254d95d31c053c",
   "4baa70e182a66ea87622f33bfae3cf94",
-  "e69131f9ced698e5d4d85244555f11de"
+  "e69131f9ced698e5d4d85244555f11de",
+  "03b7fa6b430844c8b695c9392669057c"
  ]
 }
