@@ -13025,6 +13025,9 @@
   ],
   "2027-atiku-reaffirms-commitment-to-fuel-subsidy-restoration-job-creation-others": [
    "2026-12-28T13:21:54.471538+00:00"
+  ],
+  "keyamo-accuses-obi-of-dodging-scrutiny-over-asset-declaration-allegations": [
+   "2026-12-28T13:31:54.471697+00:00"
   ]
  },
  "days": {
@@ -13066,12 +13069,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3012
+  "2026-12-28": 3013
  },
- "last_ts": "2026-12-28T13:21:54.471538+00:00",
+ "last_ts": "2026-12-28T13:31:54.471697+00:00",
  "nogood": 0,
  "img_hashes": [
-  "eedfc6138bd0fe23f7ccb06180cc078d",
   "995e9699c7faa1b97958447e825ddd36",
   "c08b7472844a01e78a09b1645a1c56ad",
   "63fa7d0c73e7e5692197db850f8e20c6",
@@ -13130,6 +13132,7 @@
   "0f9d5c4d4ea4c0298c952463e8bd8c3d",
   "3705e1bde5785e8ff0955ead591aa27c",
   "4724dc9d86a6797bac43eb2a2a8da7e4",
-  "b94fcdbeb9828237fac1c1c868c3ee4c"
+  "b94fcdbeb9828237fac1c1c868c3ee4c",
+  "8b62a09356769d345b0e5d71a8b8a5a5"
  ]
 }
