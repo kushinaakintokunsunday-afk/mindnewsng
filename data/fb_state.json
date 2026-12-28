@@ -12782,6 +12782,9 @@
   ],
   "cppe-projects-5-5-gdp-growth-for-nigeria-in-2027-warns-of-election-risks": [
    "2026-12-27T23:51:54.457702+00:00"
+  ],
+  "rebuilding-abia-began-with-clearing-inherited-problems-otti": [
+   "2026-12-28T00:01:54.457856+00:00"
   ]
  },
  "days": {
@@ -12822,12 +12825,12 @@
   "2026-12-24": 2499,
   "2026-12-25": 2643,
   "2026-12-26": 2787,
-  "2026-12-27": 2931
+  "2026-12-27": 2931,
+  "2026-12-28": 2932
  },
- "last_ts": "2026-12-27T23:51:54.457702+00:00",
+ "last_ts": "2026-12-28T00:01:54.457856+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0372cc8474c2f955adf8fdc8d15f35e6",
   "e9aa5ada56e5b1ee3eadb4b360284161",
   "0beb5abd6bc90c80ed354dd98bb4ccd0",
   "4289a2554f72cfc187048c806a3d405e",
@@ -12886,6 +12889,7 @@
   "e5d5e8a305d8c221b7be2975952e046f",
   "801381f062b8b8f52cb7d16c53fd6634",
   "4c90b7a80e75ea9c5c6361c19debaf5b",
-  "4b128efa6f4d393e762af1a694936110"
+  "4b128efa6f4d393e762af1a694936110",
+  "5c61dc4da923132c2de604749ce2603e"
  ]
 }
