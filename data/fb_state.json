@@ -12959,6 +12959,9 @@
   ],
   "why-nigerians-must-allow-tinubu-run-for-another-term-oluyede": [
    "2026-12-28T09:41:54.467768+00:00"
+  ],
+  "iban-appoints-hassan-as-pioneer-executive-secretary": [
+   "2026-12-28T09:51:54.467922+00:00"
   ]
  },
  "days": {
@@ -13000,12 +13003,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2990
+  "2026-12-28": 2991
  },
- "last_ts": "2026-12-28T09:41:54.467768+00:00",
+ "last_ts": "2026-12-28T09:51:54.467922+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c511359ad1a1d024aea9129adf48b8e6",
   "749e34c2616fe269afd763b7b7301b57",
   "4aab0f3e0953e818f9bc8eeff9349c6c",
   "b2082a3cabf32381f2c34ac8605eabb1",
@@ -13064,6 +13066,7 @@
   "bfa4a917ec820c6ecb82e1b3af8f8a4d",
   "9ae97ac69a54f5da66b046344c616819",
   "bbefcec4574fcfd212f904e3613d696c",
-  "fe7204055096f9d583a8e4c8afc99507"
+  "fe7204055096f9d583a8e4c8afc99507",
+  "bf2a3dd1d5b223ae6f83788dbc48a079"
  ]
 }
