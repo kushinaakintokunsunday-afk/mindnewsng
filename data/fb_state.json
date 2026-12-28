@@ -13178,6 +13178,9 @@
   ],
   "us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike": [
    "2026-12-28T22:01:54.480654+00:00"
+  ],
+  "state-police-will-end-insecurity-banditry-kidnapping-akpabio": [
+   "2026-12-28T22:11:54.480817+00:00"
   ]
  },
  "days": {
@@ -13219,12 +13222,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3064
+  "2026-12-28": 3065
  },
- "last_ts": "2026-12-28T22:01:54.480654+00:00",
+ "last_ts": "2026-12-28T22:11:54.480817+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a19faf873c5bb7362a8f1c235dbd75dc",
   "db7a2795db251346ecadec114b7c78e2",
   "2ce3bb98b53f77a5bb4fab4cfbe978ce",
   "8f4d217268e7f3af625721075cc477fc",
@@ -13283,6 +13285,7 @@
   "4f8689fc31aa450829c38798dd41e61c",
   "cdf06bc05b28ea8668447c0ff49968ff",
   "0608bad24c9c0d8e2a98c54a04c9e73f",
-  "a5570168cd5ef836efa0119f8cf836d8"
+  "a5570168cd5ef836efa0119f8cf836d8",
+  "e08903a4fbcd4488b711e0cdb22ae80f"
  ]
 }
