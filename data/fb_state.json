@@ -13103,6 +13103,9 @@
   ],
   "two-countries-grant-nigerians-visa-free-entry": [
    "2026-12-28T17:41:54.475996+00:00"
+  ],
+  "oloyede-elected-into-the-fellowship-of-continental-science-academy-by-prof-olale": [
+   "2026-12-28T17:51:54.476155+00:00"
   ]
  },
  "days": {
@@ -13144,12 +13147,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 3038
+  "2026-12-28": 3039
  },
- "last_ts": "2026-12-28T17:41:54.475996+00:00",
+ "last_ts": "2026-12-28T17:51:54.476155+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0b0de4e14ed2db12d460dee78841b2af",
   "6c8ece24a24804b2f3a4186d7f98e314",
   "3754a4b3cc7d96f8199ab7f701f8fa0b",
   "b3f0231cbb3a59b5e285652ace7ba66e",
@@ -13208,6 +13210,7 @@
   "b1a4b949c02afe7a781a7542c14dce22",
   "ddf1e30ebfd538cc6709d9cebda27170",
   "ae51e70210a14d8b6a7d649a563d3828",
-  "789ff8aa7a8fd8b2cdf2d143c7af61b5"
+  "789ff8aa7a8fd8b2cdf2d143c7af61b5",
+  "9fd436a061f511a825735aec8330169a"
  ]
 }
