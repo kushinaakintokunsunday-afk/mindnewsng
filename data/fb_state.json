@@ -12965,6 +12965,9 @@
   ],
   "yuletide-group-urges-christians-to-embrace-peaceful-coexistence": [
    "2026-12-28T10:01:54.468121+00:00"
+  ],
+  "nscdc-arrests-23-suspects-over-illegal-mining-in-ondo": [
+   "2026-12-28T10:11:54.468295+00:00"
   ]
  },
  "days": {
@@ -13006,12 +13009,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2992
+  "2026-12-28": 2993
  },
- "last_ts": "2026-12-28T10:01:54.468121+00:00",
+ "last_ts": "2026-12-28T10:11:54.468295+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4aab0f3e0953e818f9bc8eeff9349c6c",
   "b2082a3cabf32381f2c34ac8605eabb1",
   "eb015cc69e8e73ab1ebaa15d888a03c0",
   "a02ddf320d338b0d644138fe4abe6a35",
@@ -13070,6 +13072,7 @@
   "bbefcec4574fcfd212f904e3613d696c",
   "fe7204055096f9d583a8e4c8afc99507",
   "bf2a3dd1d5b223ae6f83788dbc48a079",
-  "49ab62a29b86b0bca882f7925ddc9777"
+  "49ab62a29b86b0bca882f7925ddc9777",
+  "0d97eb13f8cec42740254d95d31c053c"
  ]
 }
