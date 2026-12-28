@@ -12842,6 +12842,9 @@
   ],
   "kebbi-killing-adc-faults-arrests-govt-alleges-political-violence": [
    "2026-12-28T03:11:54.461095+00:00"
+  ],
+  "serap-urges-tinubu-atiku-obi-to-reject-violence": [
+   "2026-12-28T03:21:54.461269+00:00"
   ]
  },
  "days": {
@@ -12883,12 +12886,11 @@
   "2026-12-25": 2643,
   "2026-12-26": 2787,
   "2026-12-27": 2931,
-  "2026-12-28": 2951
+  "2026-12-28": 2952
  },
- "last_ts": "2026-12-28T03:11:54.461095+00:00",
+ "last_ts": "2026-12-28T03:21:54.461269+00:00",
  "nogood": 0,
  "img_hashes": [
-  "415421b4e98b8d73ab0ee116ec6a1270",
   "5fe055aec400d4be8ab53c76faa60d02",
   "f70a639b5171383acae4c384b6aac7b7",
   "00f98ad5e1f35cd8e1439b5abb90e324",
@@ -12947,6 +12949,7 @@
   "ba71927f8f7f9729bf3ed6326b1439bb",
   "4849818169f1631f6a3842fa7572b178",
   "6ef94152c8eab9446173373682f3b7ec",
-  "d6bde44bb8bec3e9008b5d0afb0af654"
+  "d6bde44bb8bec3e9008b5d0afb0af654",
+  "d098bf34c314a13f1542232fc1cf6040"
  ]
 }
