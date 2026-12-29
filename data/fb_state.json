@@ -13220,6 +13220,9 @@
   ],
   "inec-won-t-succumb-to-pressure-to-postpone-2027-election-amupitan": [
    "2026-12-29T00:21:54.482933+00:00"
+  ],
+  "alleged-diversion-of-20bn-from-foreign-reserves-false-misleading-presidency": [
+   "2026-12-29T00:31:54.483117+00:00"
   ]
  },
  "days": {
@@ -13262,12 +13265,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3078
+  "2026-12-29": 3079
  },
- "last_ts": "2026-12-29T00:21:54.482933+00:00",
+ "last_ts": "2026-12-29T00:31:54.483117+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bfa4a917ec820c6ecb82e1b3af8f8a4d",
   "9ae97ac69a54f5da66b046344c616819",
   "bbefcec4574fcfd212f904e3613d696c",
   "fe7204055096f9d583a8e4c8afc99507",
@@ -13326,6 +13328,7 @@
   "3d67199d0d100eb7f11a54aa8ac8d027",
   "14ae98a2efcb99793dc3425c9e344f0a",
   "d881b7fa7626554bba4553db9c472a6c",
-  "5a0bd9d8bff0698213baeb59a1c84793"
+  "5a0bd9d8bff0698213baeb59a1c84793",
+  "ef39652af1e39b4af7f70944f9ce53cf"
  ]
 }
