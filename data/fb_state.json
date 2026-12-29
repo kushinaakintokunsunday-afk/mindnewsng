@@ -13586,6 +13586,9 @@
   ],
   "lagos-leads-2027-jamb-utme-registration-with-135-643-candidates-see-top-10": [
    "2026-12-29T21:32:26.654353+00:00"
+  ],
+  "tinubu-orders-investigation-into-owerri-plane-crash-medical-care-for-survivor": [
+   "2026-12-29T21:42:26.654630+00:00"
   ]
  },
  "days": {
@@ -13628,12 +13631,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3201
+  "2026-12-29": 3202
  },
- "last_ts": "2026-12-29T21:32:26.654353+00:00",
+ "last_ts": "2026-12-29T21:42:26.654630+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e155940cdd1d1e7b7bfa7d38f9db5570",
   "e3a29f8d1e9083bf447becc26cc4e960",
   "d818f61b41e46579bd7c3964d88a0a7d",
   "3941820a85ea416fbdd3846cb49a0ad3",
@@ -13692,6 +13694,7 @@
   "b7060d630bd1a332b324af707f412b62",
   "d5237c289d11b2a3ab3c1749815d8c00",
   "9b614c0528ab7f44a3173a880c0931eb",
-  "fe730fc17baabb858483137adf60bb44"
+  "fe730fc17baabb858483137adf60bb44",
+  "fe7204055096f9d583a8e4c8afc99507"
  ]
 }
