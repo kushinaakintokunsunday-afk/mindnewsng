@@ -13589,6 +13589,9 @@
   ],
   "tinubu-orders-investigation-into-owerri-plane-crash-medical-care-for-survivor": [
    "2026-12-29T21:42:26.654630+00:00"
+  ],
+  "18-days-to-election-atiku-raises-alarm-over-tinubu-s-four-inec-appointees": [
+   "2026-12-29T21:52:26.654793+00:00"
   ]
  },
  "days": {
@@ -13631,12 +13634,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3202
+  "2026-12-29": 3203
  },
- "last_ts": "2026-12-29T21:42:26.654630+00:00",
+ "last_ts": "2026-12-29T21:52:26.654793+00:00",
  "nogood": 0,
  "img_hashes": [
-  "e3a29f8d1e9083bf447becc26cc4e960",
   "d818f61b41e46579bd7c3964d88a0a7d",
   "3941820a85ea416fbdd3846cb49a0ad3",
   "2f47f934b1aa8fbfc072fc1707546588",
@@ -13695,6 +13697,7 @@
   "d5237c289d11b2a3ab3c1749815d8c00",
   "9b614c0528ab7f44a3173a880c0931eb",
   "fe730fc17baabb858483137adf60bb44",
-  "fe7204055096f9d583a8e4c8afc99507"
+  "fe7204055096f9d583a8e4c8afc99507",
+  "ffa64ec9fcf5d461ff48684e4a4918a8"
  ]
 }
