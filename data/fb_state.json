@@ -13427,6 +13427,9 @@
   ],
   "truck-crash-kills-at-least-41-in-nigeria": [
    "2026-12-29T12:32:26.645017+00:00"
+  ],
+  "2027-i-want-to-deliver-a-free-fair-credible-election-amupitan": [
+   "2026-12-29T12:42:26.645184+00:00"
   ]
  },
  "days": {
@@ -13469,12 +13472,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3147
+  "2026-12-29": 3148
  },
- "last_ts": "2026-12-29T12:32:26.645017+00:00",
+ "last_ts": "2026-12-29T12:42:26.645184+00:00",
  "nogood": 0,
  "img_hashes": [
-  "abc6c57792d4072484cd8b7e2bc7a74b",
   "4f8689fc31aa450829c38798dd41e61c",
   "cdf06bc05b28ea8668447c0ff49968ff",
   "0608bad24c9c0d8e2a98c54a04c9e73f",
@@ -13533,6 +13535,7 @@
   "6e6d2afac211f7f277f0be4eeaed6b32",
   "c5d87652d8f2d6df1cfca90c661d1a5d",
   "816f23ec32c3e6cc3e726baff1fb0248",
-  "17e56bebbcbe9da03f10f8e2476d7c59"
+  "17e56bebbcbe9da03f10f8e2476d7c59",
+  "f7277b6370bac7b04a2915300eaa120f"
  ]
 }
