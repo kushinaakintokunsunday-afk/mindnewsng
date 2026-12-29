@@ -42,6 +42,16 @@ const RSS_FEEDS = [
 
   { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(scholarship OR scholarships OR fellowship OR "fully funded" OR grant) ("African students" OR Africans OR Nigerians OR Nigeria) (apply OR application OR deadline OR 2027) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
 
+  // Scholarship opportunities: undergraduate, master's, PhD, fellowships & grants
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(scholarship OR scholarships OR "fully funded" OR "full scholarship") (Nigerians OR Nigeria OR "African students" OR Africans) (apply OR application OR deadline OR eligible OR open) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(scholarship OR scholarships OR fellowship OR grant) (undergraduate OR bachelor OR masters OR "master\u0027s" OR PhD OR postgraduate) ("African students" OR Africans OR Nigerians OR Nigeria) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(fellowship OR fellowships OR grant OR grants OR "funding opportunity" OR "call for applications") (Nigerians OR Africans OR "African researchers" OR "African students" OR "young Africans") (apply OR application OR deadline OR open) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
+  { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(scholarship OR scholarships OR "fully funded") ("no IELTS" OR "without IELTS" OR "study abroad") (Nigerians OR Africans OR "African students") (apply OR application OR open) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },
+
   // Work permits, sponsorship & permanent residence
 
   { source: 'Google News', category: 'Jobs & Education', url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("work permit" OR "work visa" OR "skilled worker visa" OR sponsorship OR "visa sponsorship" OR "permanent residence" OR residency OR relocation) (Nigeria OR Nigerians OR Africa OR Africans) (apply OR eligible OR opens OR requirements OR jobs OR opportunity) when:14d') + '&hl=en-NG&gl=NG&ceid=NG:en' },

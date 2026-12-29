@@ -76,6 +76,10 @@ IMMIGRATION_RE = re.compile(
     r"permanent residence|green card|citizenship|sponsor(?:ship|ed)?|"
     r"skilled worker|shortage list|express entry|diversity visa|"
     r"work abroad|jobs abroad|passport|deport\w*|asylum|refugee)\b", re.I)
+# Scholarship stories get top priority among opportunities.
+SCHOLARSHIP_PRIORITY_RE = re.compile(
+    r"\b(scholarships?|fellowships?|bursar(?:y|ies)|fully[- ]funded|"
+    r"full scholarship|grants?|tuition[- ]free)\b", re.I)
 
 
 def is_opportunity(article):
@@ -85,10 +89,22 @@ def is_opportunity(article):
     return bool(OPPORTUNITY_RE.search(title)) and not bool(CRIME_RE.search(title))
 
 
+def is_scholarship_opportunity(article):
+    """True for scholarship / fellowship / grant opportunities (top priority)."""
+    title = article.get("title") or ""
+    return (is_opportunity(article)
+            and bool(SCHOLARSHIP_PRIORITY_RE.search(title)))
+
+
 def prioritize_opportunities(articles):
-    """Immigration-opportunity stories first, then everything else.
-    Python's sort is stable, so newest-first order inside each group is kept."""
-    return sorted(articles, key=lambda a: 0 if is_opportunity(a) else 1)
+    """Scholarship opportunities first, then other immigration opportunities,
+    then everything else. Python's sort is stable, so newest-first order
+    inside each group is kept."""
+    def rank(a):
+        if is_opportunity(a):
+            return 0 if is_scholarship_opportunity(a) else 1
+        return 2
+    return sorted(articles, key=rank)
 
 
 def normalize_category(article):
@@ -744,11 +760,14 @@ def main():
             print(f"FAILED (queue) {aid}: {e}")
 
     # ---------- 2. auto-fetched articles ----------
-    # Opportunity stories (visa openings, scholarships, work permits) go first;
-    # newest-first order is preserved within each group.
+    # Scholarship opportunities first, then other opportunity stories (visa
+    # openings, work permits), then everything else; newest-first order is
+    # preserved within each group.
     arts = prioritize_opportunities(fetch_articles())
+    schol_count = sum(1 for a in arts if is_scholarship_opportunity(a))
     opp_count = sum(1 for a in arts if is_opportunity(a))
-    print(f"auto candidates: {len(arts)} ({opp_count} opportunity stories prioritised)")
+    print(f"auto candidates: {len(arts)} ({schol_count} scholarship + "
+          f"{opp_count - schol_count} other opportunity stories prioritised)")
     for a in arts:
         left, quota = quota_left()
         if left <= 0 or quota <= 0:
