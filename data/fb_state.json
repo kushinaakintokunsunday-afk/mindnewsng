@@ -13601,6 +13601,9 @@
   ],
   "gas-explosion-kills-4-in-niger": [
    "2026-12-29T22:22:26.655309+00:00"
+  ],
+  "applications-now-open-isdb-scholarships-2027-2028-fully-funded-undergraduate-mas": [
+   "2026-12-29T22:32:26.655488+00:00"
   ]
  },
  "days": {
@@ -13643,13 +13646,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3206
+  "2026-12-29": 3207
  },
- "last_ts": "2026-12-29T22:22:26.655309+00:00",
+ "last_ts": "2026-12-29T22:32:26.655488+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3941820a85ea416fbdd3846cb49a0ad3",
-  "2f47f934b1aa8fbfc072fc1707546588",
   "28cfc404d1d4d03a3fdef2862a8cd167",
   "d47af1aa4801c93b11794e268c1a27d2",
   "5558439dd838b7625f776c82cbfe3db1",
@@ -13707,6 +13708,8 @@
   "fe730fc17baabb858483137adf60bb44",
   "fe7204055096f9d583a8e4c8afc99507",
   "ffa64ec9fcf5d461ff48684e4a4918a8",
-  "f01dae03e7fc975b4ef8bd94f7e27bca"
+  "f01dae03e7fc975b4ef8bd94f7e27bca",
+  "c8df0897048c0b5fb1e66d31c8a09b9c",
+  "669fa4622e43cfc65a620ecb374a3100"
  ]
 }
