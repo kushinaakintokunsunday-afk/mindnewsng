@@ -13331,6 +13331,9 @@
   ],
   "canada-extends-pnp-work-permit-relief-until-december-2027-what-it-means-for-fore": [
    "2026-12-29T06:50:32.813044+00:00"
+  ],
+  "experts-fault-high-aviation-taxes-restrictive-visa-policies": [
+   "2026-12-29T07:00:32.813204+00:00"
   ]
  },
  "days": {
@@ -13373,12 +13376,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3115
+  "2026-12-29": 3116
  },
- "last_ts": "2026-12-29T06:50:32.813044+00:00",
+ "last_ts": "2026-12-29T07:00:32.813204+00:00",
  "nogood": 0,
  "img_hashes": [
-  "93b61cca7b751b76050047db31923a34",
   "b30a6938551b831a7f5c9dc997742985",
   "45d86aa305221bee41cda809fdf6a903",
   "22833f41d797d47e46c55c8251340618",
@@ -13437,6 +13439,7 @@
   "0b8bde7d9da8635d6a02403cb6d6bb9b",
   "50c214113203451dd4634fe3a833aee0",
   "9a7c017e587da52315733b9b38c2fd21",
-  "effe5c5f03fb9ae42b2bab18fbc9d130"
+  "effe5c5f03fb9ae42b2bab18fbc9d130",
+  "b2271cd2964d6dac2a3e1014a0639e82"
  ]
 }
