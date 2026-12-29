@@ -14,8 +14,17 @@ const TIMEOUT_MS = 15000;
 
 const arts = JSON.parse(fs.readFileSync(DATA, 'utf8'));
 const textLen = a => (a.content || '').replace(/<[^>]+>/g, '').trim().length;
-const usableImg = u => u && /^https?:\/\//i.test(u) && !/placehold\.co|youtube\.com|youtu\.be/i.test(u) && !/\/(logo|banner|avatar|icon|sprite|share)[\/\-_.]/i.test(u);
-const candidates = arts.filter(a => textLen(a) <= 120 && /^https?:\/\//i.test(a.url || '')).slice(0, LIMIT);
+const usableImg = u => {
+  if (!u || !/^https?:\/\//i.test(u)) return false;
+  if (/placehold\.co|youtube\.com|youtu\.be/i.test(u)) return false;
+  let pathname = u;
+  try { pathname = new URL(u).pathname; } catch (e) {}
+  if (/\.svg$/i.test(pathname)) return false;
+  if (/logo|brandmark|brand-mark/i.test(pathname)) return false;
+  if (/\/(logo|banner|avatar|icon|sprite|share)[\/\-_.]/i.test(pathname)) return false;
+  return true;
+};
+const candidates = arts.filter(a => !a.manual && textLen(a) <= 120 && /^https?:\/\//i.test(a.url || '')).slice(0, LIMIT);
 console.log(`repair: ${candidates.length} of ${arts.length} article(s) this run`);
 
 function decode(s) {
@@ -93,9 +102,11 @@ async function repair(a) {
     }
   };
   await Promise.all(Array.from({ length: CONC }, worker));
-  // keep the data file well under GitHub's 100MB limit: cap each body
+  // Keep the data file well under GitHub's 100MB limit by capping auto-repaired feed bodies only.
+  // NEVER truncate hand-written originals (manual: true) - the 4000-char cap was cutting guides mid-section.
   const CAP = 4000;
   for (const a of arts) {
+    if (a.manual) continue;
     const c = a.content || '';
     if (c.length <= CAP) continue;
     const head = c.slice(0, CAP);

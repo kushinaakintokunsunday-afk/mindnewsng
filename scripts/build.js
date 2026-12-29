@@ -66,7 +66,7 @@ const NAV_PRIMARY = ['Politics', 'Entertainment', 'Sports', 'Money', 'Jobs & Edu
 
 const NAV_ITEMS = [
 
-  { label: 'Home', href: '../index.html' },
+  { label: 'Home', href: '/' },
 
   ...NAV_PRIMARY.map(c => ({ label: c, href: `../pages/${slugify(c)}.html` })),
 
@@ -150,9 +150,7 @@ function decodeHtml(str) {
 
 
 
-function normalizeCategory(cat) {
-
-  const map = {
+const NORMALIZED_CATEGORY_MAP = {
 
     Business: 'Money',
 
@@ -210,11 +208,13 @@ function normalizeCategory(cat) {
 
     Transport: 'News',
 
-  };
+};
+
+function normalizeCategory(cat) {
 
   const clean = decodeHtml(cat);
 
-  return map[clean] || clean || 'News';
+  return NORMALIZED_CATEGORY_MAP[clean] || clean || 'News';
 
 }
 
@@ -227,7 +227,20 @@ const CATEGORY_OVERRIDES = {
   'us-court-convicts-huawei-of-stealing-trade-secrets': 'Politics',
 };
 
+// Pure helpers memoized by object identity (article fields are never mutated during a build).
+// Prevents ~672M repeated normalizeCategory/sanitizeHtml computations on a 25k-article build.
+const _articleCategoryCache = new WeakMap();
 function articleCategory(article) {
+  if (article && typeof article === 'object') {
+    const hit = _articleCategoryCache.get(article);
+    if (hit !== undefined) return hit;
+  }
+  const val = computeArticleCategory(article);
+  if (article && typeof article === 'object') _articleCategoryCache.set(article, val);
+  return val;
+}
+
+function computeArticleCategory(article) {
   if (article && CATEGORY_OVERRIDES[article.slug || article.id]) {
     return CATEGORY_OVERRIDES[article.slug || article.id];
   }
@@ -249,7 +262,18 @@ function articleCategory(article) {
 
 
 
+const _readingTimeCache = new WeakMap();
 function readingTime(article) {
+  if (article && typeof article === 'object') {
+    const hit = _readingTimeCache.get(article);
+    if (hit !== undefined) return hit;
+  }
+  const val = computeReadingTime(article);
+  if (article && typeof article === 'object') _readingTimeCache.set(article, val);
+  return val;
+}
+
+function computeReadingTime(article) {
 
   const body = sanitizeHtml(article.content || article.body || '');
 
@@ -347,6 +371,26 @@ function articlePlaceholder(article, w = 600, h = 338) {
 
 
 
+// Publisher/party/org logos, brandmarks and site icons/banners must never be used as
+// story photos, featured images or og:image (mirrors scripts/post_fb.py).
+function isLogoImageUrl(url) {
+
+  if (!url || typeof url !== 'string' || !/^https?:\/\//i.test(url)) return false;
+
+  let pathname = url;
+
+  try { pathname = new URL(url).pathname; } catch (e) {}
+
+  if (/\.svg$/i.test(pathname)) return true;
+
+  if (/logo|brandmark|brand-mark/i.test(pathname)) return true;
+
+  if (/\/(logo|banner|avatar|icon|sprite)[\/\-_.]/i.test(pathname)) return true;
+
+  return false;
+
+}
+
 function isSafeImageUrl(url) {
 
   if (!url) return false;
@@ -356,6 +400,8 @@ function isSafeImageUrl(url) {
   if (/youtube\.com|youtu\.be|youtube-nocookie\.com/i.test(url)) return false;
 
   if (/\[object/i.test(url)) return false;
+
+  if (isLogoImageUrl(url)) return false;
 
   return true;
 
@@ -436,6 +482,11 @@ function sanitizeHtml(html) {
     .replace(/<[^>]*on\w+="[^"]*"[^>]*>/gi, '')   // strip inline event handlers
 
     .replace(/javascript:/gi, '')
+
+    .replace(/<img\b[^>]*>/gi, (tag) => {
+      const m = tag.match(/\b(?:src|data-src)=["']([^"']+)["']/i);
+      return m && isLogoImageUrl(m[1].replace(/&amp;/gi, '&')) ? '' : tag;
+    })
 
     .trim();
 
@@ -627,7 +678,7 @@ function newsArticleSchema(article, cat) {
 
     datePublished: pubDate,
 
-    dateModified: pubDate,
+    dateModified: !isNaN(new Date(article.dateModified || article.date).getTime()) ? new Date(article.dateModified || article.date).toISOString() : pubDate,
 
     articleSection: cat,
 
@@ -705,10 +756,18 @@ function authorSchema(author, articles) {
 
 
 
+const _sortNewestCache = new WeakMap();
 function sortNewest(articles) {
-
+  // Return a fresh shallow copy of the cached sorted array so callers may safely
+  // mutate/reverse/splice the result without affecting cached order. Sort is stable.
+  if (articles && typeof articles === 'object') {
+    const hit = _sortNewestCache.get(articles);
+    if (hit) return hit.slice();
+    const sorted = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+    _sortNewestCache.set(articles, sorted);
+    return sorted.slice();
+  }
   return [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
-
 }
 
 
@@ -796,7 +855,7 @@ function header(activePage = 'Home', articles = []) {
 
             </button>
 
-            <a href="../index.html" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+            <a href="/" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
             <button class="search-btn" id="searchBtn" aria-label="Search">
 
@@ -891,6 +950,23 @@ function footer() {
                 <h4>Categories</h4>
 
                 <ul>${CATEGORIES.map(c => `<li><a href="${absUrl(`/pages/${slugify(c)}.html`)}">${c}</a></li>`).join('\n')}</ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h4>Guides &amp; Resources</h4>
+
+                <ul>
+                    <li><a href="${absUrl('/articles/uk-seasonal-worker-visa-2027-requirements.html')}">UK Seasonal Worker Visa 2027</a></li>
+                    <li><a href="${absUrl('/uk-visa-checklist/')}">Free UK Visa Checklist</a></li>
+                    <li><a href="${absUrl('/articles/2027-elections-nigeria-voter-guide.html')}">2027 Elections Voter Guide</a></li>
+                    <li><a href="${absUrl('/articles/how-to-get-nigerian-passport-renewal-guide.html')}">Nigerian Passport Guide</a></li>
+                    <li><a href="${absUrl('/articles/nysc-guide-registration-camp-posting.html')}">NYSC Guide</a></li>
+                    <li><a href="${absUrl('/articles/how-to-verify-uk-care-worker-sponsorship-before-paying-an-agent.html')}">UK Care Visa Sponsorship Checks</a></li>
+                    <li><a href="${absUrl('/articles/schengen-visa-nigerians-refusal-reasons-how-to-apply.html')}">Schengen Visa Guide</a></li>
+                    <li><a href="${absUrl('/pages/guides.html')}">All Guides &amp; Explainers</a></li>
+                </ul>
 
             </div>
 
@@ -1183,29 +1259,52 @@ function buildSeoPages(articles) {
 
 
 
-  // Sitemap
+  // Sitemap: canonical, indexable URLs that actually exist on disk; real lastmod only (never build time)
+  const isoDay = v => {
+    if (!v) return '';
+    const d = new Date(v);
+    return isNaN(d.getTime()) ? '' : d.toISOString().slice(0, 10);
+  };
+  const entries = new Map();
+  const addUrl = (u, lastmod) => {
+    if (!entries.has(u)) entries.set(u, { loc: `${SITE.url}${u}`, lastmod: lastmod || '' });
+  };
 
-  const urls = [
+  addUrl('/', '');
+  for (const p of ['/about.html', '/contact.html', '/privacy.html', '/terms.html', '/editorial-policy.html',
+    '/how-we-report.html', '/corrections.html', '/affiliate-disclosure.html', '/uk-visa-checklist/', '/authors/index.html']) {
+    addUrl(p, '');
+  }
 
-    '/', '/about.html', '/contact.html', '/privacy.html', '/terms.html', '/editorial-policy.html', '/authors/index.html',
+  // Hand-authored static articles (e.g. UK seasonal worker visa guide): use their own declared dateModified
+  const staticArticlesDir = path.join(ROOT, 'static-articles');
+  if (fs.existsSync(staticArticlesDir)) {
+    for (const f of fs.readdirSync(staticArticlesDir).sort()) {
+      if (!f.endsWith('.html')) continue;
+      let lm = '';
+      try {
+        const html = fs.readFileSync(path.join(staticArticlesDir, f), 'utf8');
+        const m = html.match(/"dateModified"\s*:\s*"([^"]+)"/);
+        lm = m ? isoDay(m[1]) : '';
+      } catch (e) {}
+      addUrl(`/articles/${f}`, lm);
+    }
+  }
 
-    ...CATEGORIES.map(c => `/pages/${slugify(c)}.html`),
+  for (const c of CATEGORIES) addUrl(`/pages/${slugify(c)}.html`, '');
 
-    ...articles.filter(a => !isThinArticle(a) && !redirects[a.slug]).map(a => `/articles/${a.slug}.html`),
+  for (const a of articles.filter(a => isIndexableArticle(a) && !redirects[a.slug])) {
+    addUrl(`/articles/${a.slug}.html`, isoDay(a.dateModified || a.date));
+  }
 
-    ...authorsNames(articles).map(name => `/authors/${slugify(name)}.html`),
-
-  ];
+  const authorSlugs = new Set(Object.keys(authorGroups(articles)).map(name => slugify(name)));
+  for (const s of [...authorSlugs].sort()) addUrl(`/authors/${s}.html`, '');
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  ${urls.map(u => `
-
-  <url><loc>${SITE.url}${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}
-
-</urlset>`;
+${[...entries.values()].map(e => `  <url><loc>${e.loc}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}</url>`).join('\n')}
+</urlset>
+`;
 
 
 
@@ -1273,17 +1372,10 @@ function buildSeoPages(articles) {
   const searchIndex = articles.filter(a => !_redirects[a.slug]).map(a => ({ id: a.id, title: a.title, slug: a.slug, category: articleCategory(a) }));
   fs.writeFileSync(path.join(OUT, 'data', 'articles-index.json'), JSON.stringify(searchIndex));
 
-  if (SITE.adsense) {
+  // Always publish the real publisher record; never emit a placeholder pub-0000... line.
+  const adsensePublisher = (SITE.adsense || 'ca-pub-7585642142236720').replace(/^ca-/, '');
 
-    fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${SITE.adsense.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
-
-  } else {
-
-    const sample = 'google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0';
-
-    fs.writeFileSync(path.join(OUT, 'ads.txt'), '# Remove the # below to enable AdSense ads\n' + sample + '\n');
-
-  }
+  fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${adsensePublisher}, DIRECT, f08c47fec0942fa0\n`);
 
   console.log(`  Built: rss.xml, sitemap.xml, news-sitemap.xml (${newsArts.length} fresh), robots.txt, ads.txt`);
 
@@ -1313,11 +1405,26 @@ function buildIndex(articles) {
 
 
 
-  const guidesArticles = normalized.filter(a => articleCategory(a) === 'Guides');
+  // Only indexable originals in the Guides block (never feature noindexed syndication as a guide)
+  const indexablePool = sortNewest(normalized.filter(a => isIndexableArticle(a)));
+  const catGuides = indexablePool.filter(a => articleCategory(a) === 'Guides');
+  const guidesArticles = [...catGuides, ...indexablePool.filter(a => articleCategory(a) !== 'Guides')];
 
-  const everPool = [...normalized.filter(a => articleCategory(a) === 'Lifestyle'), ...normalized];
+  const guidesFallback = guidesArticles;
 
-  const guidesFallback = everPool.slice(8, 12);
+  // Curated Desk originals for homepage discovery (pinned cornerstone topics first)
+  const deskOriginals = normalized.filter(a => a.manual && a.author === 'Mindnewsng Desk');
+  const pinnedSlugs = [
+    '2027-elections-nigeria-voter-guide',
+    'how-to-get-nigerian-passport-renewal-guide',
+    'uk-student-visa-nigerians-basics',
+    'how-to-verify-uk-care-worker-sponsorship-before-paying-an-agent',
+    'schengen-visa-nigerians-refusal-reasons-how-to-apply',
+    'how-to-spot-a-fake-job-offer-or-recruitment-agency-in-nigeria',
+  ];
+  const pinnedDesk = pinnedSlugs.map(s => normalized.find(a => a.slug === s)).filter(Boolean);
+  const restDesk = deskOriginals.filter(a => !pinnedSlugs.includes(a.slug));
+  const homeOriginalLinks = [...pinnedDesk, ...restDesk].slice(0, 12);
 
 
 
@@ -1385,7 +1492,7 @@ function buildIndex(articles) {
 
             </button>
 
-<h1 class="site-logo"><a href="index.html"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a></h1>
+<h1 class="site-logo"><a href="/"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a></h1>
 
             <button class="search-btn" id="searchBtn" aria-label="Search">
 
@@ -1399,7 +1506,7 @@ function buildIndex(articles) {
 
             <ul>
 
-                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="/" class="active">Home</a></li>
 
                 ${NAV_PRIMARY.map(c => `<li><a href="pages/${slugify(c)}.html">${c}</a></li>`).join('\n')}
 
@@ -1683,6 +1790,28 @@ function buildIndex(articles) {
 
 
 
+        <!-- ORIGINAL GUIDES & RESOURCES -->
+
+        <section class="original-guides" aria-label="Original guides and resources" style="margin:1.5rem 0 2rem;padding:1.25rem 1.5rem;background:#f8f8f8;border:1px solid #eee;border-top:3px solid #db0000">
+
+            <h2 style="margin:0 0 0.75rem;font-size:1.15rem">Original Guides &amp; Resources</h2>
+
+            <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0.5rem 1.5rem">
+
+                <li><a href="/articles/uk-seasonal-worker-visa-2027-requirements.html" style="font-weight:600;color:#111">UK Seasonal Worker Visa 2027: Complete Guide for Nigerians</a></li>
+
+                <li><a href="/uk-visa-checklist/" style="font-weight:600;color:#111">Free UK Visa Checklist for Nigerians</a></li>
+
+                ${homeOriginalLinks.map(a => `<li><a href="/articles/${a.slug}.html" style="font-weight:600;color:#111">${esc(a.title)}</a></li>`).join('\n                ')}
+
+            </ul>
+
+            <p style="margin:0.75rem 0 0"><a href="/pages/guides.html">Browse all Mindnewsng guides &rarr;</a></p>
+
+        </section>
+
+
+
         <div class="two-column">
 
             <div class="main-column">
@@ -1939,11 +2068,23 @@ function buildCategoryPage(category, articles) {
 
   const crumbs = [
 
-    { label: 'Home', href: '../index.html' },
+    { label: 'Home', href: '/' },
 
     { label: category },
 
   ];
+
+
+
+  // Original (indexable) guides surfaced prominently on every category page
+
+  const catOriginals = sortNewest(catArticles.filter(a => isIndexableArticle(a)));
+
+  const otherOriginals = sortNewest(articles.filter(a => isIndexableArticle(a) && !catOriginals.some(o => o.slug === a.slug)));
+
+  const categoryGuides = [...catOriginals, ...otherOriginals].slice(0, 8);
+
+  const showUkVisaLinks = ['Guides', 'Jobs & Education', 'Money'].includes(category);
 
 
 
@@ -2015,6 +2156,22 @@ function buildCategoryPage(category, articles) {
 
             <div class="main-column">
 
+                <section class="guides-explainer-block" style="margin-bottom:1.5rem;padding:1rem 1.25rem;background:#f8f8f8;border:1px solid #eee;border-left:4px solid #db0000">
+
+                    <h2 style="margin:0 0 0.5rem;font-size:1.05rem">Original Guides &amp; Explainers</h2>
+
+                    <ul style="margin:0;padding-left:1.1rem">
+
+                        ${showUkVisaLinks ? `<li style="margin-bottom:4px"><a href="/articles/uk-seasonal-worker-visa-2027-requirements.html">UK Seasonal Worker Visa 2027: Complete Guide for Nigerians</a></li>
+
+                        <li style="margin-bottom:4px"><a href="/uk-visa-checklist/">Free UK Visa Checklist for Nigerians</a></li>` : ''}
+
+                        ${categoryGuides.map(g => `<li style="margin-bottom:4px"><a href="/articles/${g.slug}.html">${esc(g.title)}</a></li>`).join('\n                        ')}
+
+                    </ul>
+
+                </section>
+
                 <div class="article-column">
 
                     ${allArticles.slice(0, 15).map(a => articleCard(a, 'full')).join('\n')}
@@ -2085,6 +2242,23 @@ function buildCategoryPage(category, articles) {
 
 
 
+// Group articles by category once per source array, preserving exact array order.
+// Keeps related-pool selection O(bucket) per article instead of O(allArticles^2), with identical results.
+let _catBucketSource = null;
+let _catBucketMap = null;
+function articlesInCategory(allArticles, cat) {
+  if (_catBucketSource !== allArticles) {
+    _catBucketMap = new Map();
+    for (const a of allArticles) {
+      const c = articleCategory(a);
+      if (!_catBucketMap.has(c)) _catBucketMap.set(c, []);
+      _catBucketMap.get(c).push(a);
+    }
+    _catBucketSource = allArticles;
+  }
+  return _catBucketMap.get(cat) || [];
+}
+
 function buildArticlePage(article, allArticles) {
 
   const cat = articleCategory(article);
@@ -2092,11 +2266,13 @@ function buildArticlePage(article, allArticles) {
   // never label a story "Google News" - attribute the desk and, where real, the publisher
   const showSource = Boolean(article.source) && !isBannedSourceName(article.source) && !/google news/i.test(String(article.source));
 
-  const related = allArticles
+  const relatedPool = articlesInCategory(allArticles, cat).filter(a => a.id !== article.id && a.slug !== article.slug);
 
-    .filter(a => a.id !== article.id && articleCategory(a) === cat)
+  const relatedOriginals = relatedPool.filter(a => isIndexableArticle(a));
 
-    .slice(0, 8);
+  const relatedFill = relatedPool.filter(a => !isIndexableArticle(a));
+
+  const related = [...relatedOriginals.slice(0, 8), ...relatedFill].slice(0, 8);
 
   const isThinContent = isThinArticle(article);
   const robotsMeta = isThinContent ? 'noindex, follow' : 'index, follow, max-image-preview:large';
@@ -2105,7 +2281,7 @@ function buildArticlePage(article, allArticles) {
 
   const breadcrumbs = [
 
-    { label: 'Home', href: '../index.html' },
+    { label: 'Home', href: '/' },
 
     { label: cat, href: `../pages/${slugify(cat)}.html` },
 
@@ -2368,7 +2544,7 @@ function authorBio(name) {
   return `Reporter and contributor for ${SITE.name}.`;
 }
 
-function buildAuthorPages(articles) {
+function authorGroups(articles) {
 
   const byAuthor = {};
 
@@ -2405,6 +2581,14 @@ function buildAuthorPages(articles) {
     }
 
   }
+
+  return byAuthor;
+
+}
+
+function buildAuthorPages(articles) {
+
+  const byAuthor = authorGroups(articles);
 
 
 
@@ -2462,7 +2646,7 @@ function buildAuthorPages(articles) {
 
             </button>
 
-            <a href="../index.html" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+            <a href="/" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
             <button class="search-btn" id="searchBtn" aria-label="Search">
 
@@ -2592,7 +2776,7 @@ function buildAuthorPages(articles) {
 
             </button>
 
-            <a href="../index.html" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+            <a href="/" class="site-logo"><img src="../images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
             <button class="search-btn" id="searchBtn" aria-label="Search">
 
@@ -2708,6 +2892,8 @@ function buildStaticPages() {
 
     <meta name="robots" content="index, follow">
 
+    <link rel="canonical" href="${absUrl('/about.html')}">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -2730,7 +2916,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -2796,6 +2982,8 @@ function buildStaticPages() {
 
     <meta name="robots" content="index, follow">
 
+    <link rel="canonical" href="${absUrl('/contact.html')}">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -2818,7 +3006,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -2876,6 +3064,8 @@ function buildStaticPages() {
 
     <meta name="robots" content="index, follow">
 
+    <link rel="canonical" href="${absUrl('/privacy.html')}">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -2898,7 +3088,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -2992,6 +3182,8 @@ function buildStaticPages() {
 
     <meta name="robots" content="index, follow">
 
+    <link rel="canonical" href="${absUrl('/terms.html')}">
+
     <meta name="theme-color" content="#db0000">
 
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
@@ -3014,7 +3206,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -3112,7 +3304,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -3192,7 +3384,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 
@@ -3204,9 +3396,9 @@ function buildStaticPages() {
 
         <p>The page you're looking for doesn't exist, may have been removed, or its name may have changed as we refresh our coverage.</p>
 
-        <p>Head back to the <a href="index.html">homepage</a> for the latest Nigeria news, or try searching above.</p>
+        <p>Head back to the <a href="/">homepage</a> for the latest Nigeria news, or try searching above.</p>
 
-        <p><a href="index.html" class="btn">&larr; Back to Homepage</a></p>
+        <p><a href="/" class="btn">&larr; Back to Homepage</a></p>
 
         <p id="redirect-hint" style="color:#02b290;font-weight:600"></p>
 
@@ -3303,7 +3495,7 @@ function buildStaticPages() {
 
         <button class="burger-btn" id="burgerBtn" aria-label="Menu"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></button>
 
-        <a href="index.html" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
+        <a href="/" class="site-logo"><img src="images/logo.png" alt="Mindnewsng logo" style="height:2.7rem;width:auto;" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" onload="this.style.display='block';this.nextElementSibling.style.display='none'"><span class="logo-text-fallback" style="display:none">Mind<span>news</span>ng</span></a>
 
         <button class="search-btn" id="searchBtn" aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></button>
 

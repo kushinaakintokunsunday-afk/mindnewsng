@@ -137,6 +137,25 @@ function categorize(text) {
 
 
 
+// Publisher/party/org logos, brandmarks and site icons/banners are never story photos
+function isLogoImage(url) {
+
+  if (!url || typeof url !== 'string' || !/^https?:\/\//i.test(url)) return false;
+
+  let pathname = url;
+
+  try { pathname = new URL(url).pathname; } catch (e) {}
+
+  if (/\.svg$/i.test(pathname)) return true;
+
+  if (/logo|brandmark|brand-mark/i.test(pathname)) return true;
+
+  if (/\/(logo|banner|avatar|icon|sprite)[\/\-_.]/i.test(pathname)) return true;
+
+  return false;
+
+}
+
 // Reject URLs that are not real images (e.g. youtube embed pages)
 
 function isImageUrl(url) {
@@ -147,6 +166,8 @@ function isImageUrl(url) {
 
   // Never use a publisher logo / ad banner / avatar / placeholder as the story photo
   if (/placehold\.co|\/(logo|banner|avatar|icon|sprite|share)[\/\-_.]/i.test(url)) return false;
+
+  if (isLogoImage(url)) return false;
 
   return /\.(jpe?g|png|webp|gif|avif|svg|bmp)(\?|#|$)/i.test(url) === false
 
@@ -860,6 +881,9 @@ Failed to read existing articles.json: ${e.message}`);
 
 
   const final = sorted;
+
+  // Strip logo/brandmark image URLs (including ones carried over from previous merges)
+  for (const a of final) { if (a && isLogoImage(a.image)) a.image = null; }
 
 
 
