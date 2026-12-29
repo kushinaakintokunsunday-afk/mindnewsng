@@ -13532,6 +13532,9 @@
   ],
   "canada-invites-2-foreign-military-recruits-to-apply-for-permanent-residence-list": [
    "2026-12-29T18:32:26.651138+00:00"
+  ],
+  "world-bank-paid-internship-2027-nigerian-students-can-apply-from-january-to-febr": [
+   "2026-12-29T18:42:26.651326+00:00"
   ]
  },
  "days": {
@@ -13574,12 +13577,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3183
+  "2026-12-29": 3184
  },
- "last_ts": "2026-12-29T18:32:26.651138+00:00",
+ "last_ts": "2026-12-29T18:42:26.651326+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6ef94152c8eab9446173373682f3b7ec",
   "4849818169f1631f6a3842fa7572b178",
   "f25f2d8c184f4a7206a5200de9892f7f",
   "d79ae53e988be6e88c7943f9b24e7cc9",
@@ -13638,6 +13640,7 @@
   "5e4c30b775c157a447055c03a86aac5c",
   "59d5c166fbc4d394ad9ca5ed2d6c26c8",
   "329bb6377c14b443ef51519259f11556",
-  "342638bc34ac39a7b747aed653ab8c1e"
+  "342638bc34ac39a7b747aed653ab8c1e",
+  "4b6e992588e5bf033595adfb399cf40b"
  ]
 }
