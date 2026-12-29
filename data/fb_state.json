@@ -13547,6 +13547,9 @@
   ],
   "africa-finance-corporation-afc-2027-summer-internship-programme-fully-supported-": [
    "2026-12-29T19:22:26.652024+00:00"
+  ],
+  "canada-lists-100-jobs-where-1-798-foreigners-received-permanent-residence-invite": [
+   "2026-12-29T19:32:26.652181+00:00"
   ]
  },
  "days": {
@@ -13589,12 +13592,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3188
+  "2026-12-29": 3189
  },
- "last_ts": "2026-12-29T19:22:26.652024+00:00",
+ "last_ts": "2026-12-29T19:32:26.652181+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a762057e0cb75dae6a9270e6c32000f5",
   "27f2017dcbbe27211792d7b14b0ff64f",
   "0b8bde7d9da8635d6a02403cb6d6bb9b",
   "50c214113203451dd4634fe3a833aee0",
@@ -13653,6 +13655,7 @@
   "4b6e992588e5bf033595adfb399cf40b",
   "ed8cd030d91d5c4c314a4c17ef92efc2",
   "bf9bdb2aaea92de12390ab6749deaa8f",
-  "6ce20e7210bd7f8cc038092cb74a700d"
+  "6ce20e7210bd7f8cc038092cb74a700d",
+  "705238e6428427cfed0b0007c8fd205f"
  ]
 }
