@@ -13415,6 +13415,9 @@
   ],
   "2027-africa-climate-mobility-academy-call-for-applications-for-emerging-african-": [
    "2026-12-29T11:52:26.644367+00:00"
+  ],
+  "uk-fm-says-britain-can-t-support-us-cuba-strikes": [
+   "2026-12-29T12:02:26.644520+00:00"
   ]
  },
  "days": {
@@ -13457,12 +13460,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3143
+  "2026-12-29": 3144
  },
- "last_ts": "2026-12-29T11:52:26.644367+00:00",
+ "last_ts": "2026-12-29T12:02:26.644520+00:00",
  "nogood": 0,
  "img_hashes": [
-  "aa5be91dacc938a5a8fdcf7758467bdd",
   "206a0bf4077361728fc4933e1640272c",
   "abc6c57792d4072484cd8b7e2bc7a74b",
   "4f8689fc31aa450829c38798dd41e61c",
@@ -13521,6 +13523,7 @@
   "4825ffd04f9909417210945bdd0940e5",
   "0597b6e2f406e78db8fbaa5f895d6e3c",
   "6e6d2afac211f7f277f0be4eeaed6b32",
-  "c5d87652d8f2d6df1cfca90c661d1a5d"
+  "c5d87652d8f2d6df1cfca90c661d1a5d",
+  "816f23ec32c3e6cc3e726baff1fb0248"
  ]
 }
