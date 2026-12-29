@@ -13559,6 +13559,9 @@
   ],
   "el-salvador-visa-and-entry-permit-options-for-nigerians": [
    "2026-12-29T20:02:26.652760+00:00"
+  ],
+  "fg-unveils-list-of-specialist-care-available-in-federal-hospitals": [
+   "2026-12-29T20:12:26.652953+00:00"
   ]
  },
  "days": {
@@ -13601,12 +13604,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3192
+  "2026-12-29": 3193
  },
- "last_ts": "2026-12-29T20:02:26.652760+00:00",
+ "last_ts": "2026-12-29T20:12:26.652953+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0b8bde7d9da8635d6a02403cb6d6bb9b",
   "50c214113203451dd4634fe3a833aee0",
   "9a7c017e587da52315733b9b38c2fd21",
   "effe5c5f03fb9ae42b2bab18fbc9d130",
@@ -13665,6 +13667,7 @@
   "bf9bdb2aaea92de12390ab6749deaa8f",
   "6ce20e7210bd7f8cc038092cb74a700d",
   "705238e6428427cfed0b0007c8fd205f",
-  "ef3985fdf41dabaa86bc2c6bf8fb1766"
+  "ef3985fdf41dabaa86bc2c6bf8fb1766",
+  "7161a61edf7810165536d919abc94c28"
  ]
 }
