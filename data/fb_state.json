@@ -13361,6 +13361,9 @@
   ],
   "nsib-investigates-fatal-xejet-plane-crash-near-owerri-airport": [
    "2026-12-29T08:52:26.641188+00:00"
+  ],
+  "owerri-plane-crash-ukrainian-pilot-three-female-crew-members-killed-keyamo": [
+   "2026-12-29T09:02:26.641390+00:00"
   ]
  },
  "days": {
@@ -13403,12 +13406,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3125
+  "2026-12-29": 3126
  },
- "last_ts": "2026-12-29T08:52:26.641188+00:00",
+ "last_ts": "2026-12-29T09:02:26.641390+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae51e70210a14d8b6a7d649a563d3828",
   "789ff8aa7a8fd8b2cdf2d143c7af61b5",
   "9fd436a061f511a825735aec8330169a",
   "3778f219f7d252a669080ef112eacfa1",
@@ -13467,6 +13469,7 @@
   "ee31279639fc561219ddcc87a4ce9f42",
   "e155940cdd1d1e7b7bfa7d38f9db5570",
   "e3a29f8d1e9083bf447becc26cc4e960",
-  "d818f61b41e46579bd7c3964d88a0a7d"
+  "d818f61b41e46579bd7c3964d88a0a7d",
+  "3941820a85ea416fbdd3846cb49a0ad3"
  ]
 }
