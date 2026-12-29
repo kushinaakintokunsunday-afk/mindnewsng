@@ -13484,6 +13484,9 @@
   ],
   "mtn-acquires-n754-bn-spectrum-to-deliver-faster-home-mobile-internet": [
    "2026-12-29T15:42:26.648244+00:00"
+  ],
+  "uk-teenager-sentenced-to-16-months-in-prison-for-racist-attack-on-nigerian-man": [
+   "2026-12-29T15:52:26.648407+00:00"
   ]
  },
  "days": {
@@ -13526,12 +13529,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3166
+  "2026-12-29": 3167
  },
- "last_ts": "2026-12-29T15:42:26.648244+00:00",
+ "last_ts": "2026-12-29T15:52:26.648407+00:00",
  "nogood": 0,
  "img_hashes": [
-  "35c55ef24a8d3064f8de940486359127",
   "31fc74c04679f365f4b2cf115f3bc619",
   "d579f9eaab740887c3f61b57e44f59f5",
   "f440d2ab6417ebef048c9079d86c785a",
@@ -13590,6 +13592,7 @@
   "9afab8da4a32e00eaf04af28ceb6bec9",
   "cdea42773131ac6ff0639eca9fe4eba9",
   "baaf93068e987b3ed030149633a9b5ca",
-  "89397bb180df545539e197df8a46f323"
+  "89397bb180df545539e197df8a46f323",
+  "ac93c40bb9b7b088f0f3734ce5fa9aa4"
  ]
 }
