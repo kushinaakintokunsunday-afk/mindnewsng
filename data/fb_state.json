@@ -13535,6 +13535,9 @@
   ],
   "world-bank-paid-internship-2027-nigerian-students-can-apply-from-january-to-febr": [
    "2026-12-29T18:42:26.651326+00:00"
+  ],
+  "hong-kong-removes-6-universities-from-talent-visa-list-changes-eligibility-for-f": [
+   "2026-12-29T18:52:26.651527+00:00"
   ]
  },
  "days": {
@@ -13577,12 +13580,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3184
+  "2026-12-29": 3185
  },
- "last_ts": "2026-12-29T18:42:26.651326+00:00",
+ "last_ts": "2026-12-29T18:52:26.651527+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4849818169f1631f6a3842fa7572b178",
   "f25f2d8c184f4a7206a5200de9892f7f",
   "d79ae53e988be6e88c7943f9b24e7cc9",
   "a762057e0cb75dae6a9270e6c32000f5",
@@ -13641,6 +13643,7 @@
   "59d5c166fbc4d394ad9ca5ed2d6c26c8",
   "329bb6377c14b443ef51519259f11556",
   "342638bc34ac39a7b747aed653ab8c1e",
-  "4b6e992588e5bf033595adfb399cf40b"
+  "4b6e992588e5bf033595adfb399cf40b",
+  "ed8cd030d91d5c4c314a4c17ef92efc2"
  ]
 }
