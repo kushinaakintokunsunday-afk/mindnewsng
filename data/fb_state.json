@@ -13469,6 +13469,9 @@
   ],
   "kano-pillars-beat-rivers-united-top-npfl-table-as-first-2026-27-season-stanza-en": [
    "2026-12-29T14:52:26.647381+00:00"
+  ],
+  "2027-lagos-apc-raises-alarm-over-destruction-of-campaign-materials": [
+   "2026-12-29T15:02:26.647558+00:00"
   ]
  },
  "days": {
@@ -13511,12 +13514,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3161
+  "2026-12-29": 3162
  },
- "last_ts": "2026-12-29T14:52:26.647381+00:00",
+ "last_ts": "2026-12-29T15:02:26.647558+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d881b7fa7626554bba4553db9c472a6c",
   "5a0bd9d8bff0698213baeb59a1c84793",
   "ef39652af1e39b4af7f70944f9ce53cf",
   "d327affdf99920303a6bf5501c2284c7",
@@ -13575,6 +13577,7 @@
   "9fcf3027eb796e8d20acfe8b3cfd9fd9",
   "63194f857e7d9a8ddfc1c849e99ce32a",
   "5e6558eb057d3e9dd644fab11f62fb68",
-  "f91a00037592d035b0b54aeb13f41f34"
+  "f91a00037592d035b0b54aeb13f41f34",
+  "9afab8da4a32e00eaf04af28ceb6bec9"
  ]
 }
