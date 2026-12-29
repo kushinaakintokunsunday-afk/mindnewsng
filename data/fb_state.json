@@ -13385,6 +13385,9 @@
   ],
   "kano-expands-adult-literacy-foreign-scholarships-for-fulani-youths": [
    "2026-12-29T10:12:26.642630+00:00"
+  ],
+  "apply-for-10-fully-funded-makerere-university-scholarships-for-african-scholars-": [
+   "2026-12-29T10:22:26.642789+00:00"
   ]
  },
  "days": {
@@ -13427,12 +13430,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3133
+  "2026-12-29": 3134
  },
- "last_ts": "2026-12-29T10:12:26.642630+00:00",
+ "last_ts": "2026-12-29T10:22:26.642789+00:00",
  "nogood": 0,
  "img_hashes": [
-  "08203cd03672b0ae1ee226036b1abe06",
   "54bb3a9233be1a02587d946659e7d45b",
   "bdb7e8114e3ba78fa0f0372af396ab9f",
   "20af576d52a226921e4f7ebb486ccb04",
@@ -13491,6 +13493,7 @@
   "d47af1aa4801c93b11794e268c1a27d2",
   "5558439dd838b7625f776c82cbfe3db1",
   "6177c70a5caf7225e15acddddc1e0fa7",
-  "89f5466ab02255f5413adc4930119388"
+  "89f5466ab02255f5413adc4930119388",
+  "022416503f05c31d6b74022918d3b18b"
  ]
 }
