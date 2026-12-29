@@ -13448,6 +13448,9 @@
   ],
   "pantami-faults-gombe-govt-over-poverty-unemployment": [
    "2026-12-29T13:42:26.646218+00:00"
+  ],
+  "gunmen-kill-21-in-zamfara-a-day-before-apc-s-presidential-campaign-there": [
+   "2026-12-29T13:52:26.646382+00:00"
   ]
  },
  "days": {
@@ -13490,12 +13493,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3154
+  "2026-12-29": 3155
  },
- "last_ts": "2026-12-29T13:42:26.646218+00:00",
+ "last_ts": "2026-12-29T13:52:26.646382+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a5b8864281aed0d62b1faa757ee74a11",
   "0b5a2049abf885b12442741cd25b60d9",
   "59d051ef5d829105d583f67d156ed9b7",
   "91a3675b79ab1a901f47c50da5c58dc1",
@@ -13554,6 +13556,7 @@
   "327880340cedfd7a8408408f4b1b4bb0",
   "6537bf0b9624bf04d02c95aec93f41d4",
   "6096bec1d8681ab9d61a4d909e274b16",
-  "594ba5b7d02cd95f36a2cae1dbf14e13"
+  "594ba5b7d02cd95f36a2cae1dbf14e13",
+  "08aec4c8cb3f0b440946679e7828c570"
  ]
 }
