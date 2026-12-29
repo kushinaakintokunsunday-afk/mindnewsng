@@ -13616,6 +13616,9 @@
   ],
   "ssrc-peacebuilding-fellowship-worth-up-to-12-000-is-open-to-nigerians-apply-by-1": [
    "2026-12-29T23:12:26.656160+00:00"
+  ],
+  "us-sets-1-condition-that-could-cost-foreigners-their-approved-citizenship": [
+   "2026-12-29T23:22:26.656324+00:00"
   ]
  },
  "days": {
@@ -13658,12 +13661,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3211
+  "2026-12-29": 3212
  },
- "last_ts": "2026-12-29T23:12:26.656160+00:00",
+ "last_ts": "2026-12-29T23:22:26.656324+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d47af1aa4801c93b11794e268c1a27d2",
   "5558439dd838b7625f776c82cbfe3db1",
   "6177c70a5caf7225e15acddddc1e0fa7",
   "89f5466ab02255f5413adc4930119388",
@@ -13722,6 +13724,7 @@
   "f01dae03e7fc975b4ef8bd94f7e27bca",
   "c8df0897048c0b5fb1e66d31c8a09b9c",
   "669fa4622e43cfc65a620ecb374a3100",
-  "348954a1ae55101cdd13f50db8d79e97"
+  "348954a1ae55101cdd13f50db8d79e97",
+  "9d730dea006a3ffb6f533675f17cfbea"
  ]
 }
