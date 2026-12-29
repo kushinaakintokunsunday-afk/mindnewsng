@@ -13541,6 +13541,9 @@
   ],
   "canada-sends-permanent-residence-invites-to-3-000-foreigners-who-passed-french-t": [
    "2026-12-29T19:02:26.651711+00:00"
+  ],
+  "us-work-visas-nigerian-founders-can-still-try-in-2027-o-1a-and-l-1a-and-what-eac": [
+   "2026-12-29T19:12:26.651858+00:00"
   ]
  },
  "days": {
@@ -13583,12 +13586,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3186
+  "2026-12-29": 3187
  },
- "last_ts": "2026-12-29T19:02:26.651711+00:00",
+ "last_ts": "2026-12-29T19:12:26.651858+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d79ae53e988be6e88c7943f9b24e7cc9",
   "a762057e0cb75dae6a9270e6c32000f5",
   "27f2017dcbbe27211792d7b14b0ff64f",
   "0b8bde7d9da8635d6a02403cb6d6bb9b",
@@ -13647,6 +13649,7 @@
   "342638bc34ac39a7b747aed653ab8c1e",
   "4b6e992588e5bf033595adfb399cf40b",
   "ed8cd030d91d5c4c314a4c17ef92efc2",
-  "bf9bdb2aaea92de12390ab6749deaa8f"
+  "bf9bdb2aaea92de12390ab6749deaa8f",
+  "6ce20e7210bd7f8cc038092cb74a700d"
  ]
 }
