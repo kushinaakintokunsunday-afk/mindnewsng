@@ -13265,6 +13265,9 @@
   ],
   "oyo-lg-poll-police-restrict-movement-apc-alleges-sham": [
    "2026-12-29T03:10:32.809056+00:00"
+  ],
+  "ebonyi-stampede-pdp-governorship-candidate-suspends-campaign": [
+   "2026-12-29T03:20:32.809213+00:00"
   ]
  },
  "days": {
@@ -13307,12 +13310,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3093
+  "2026-12-29": 3094
  },
- "last_ts": "2026-12-29T03:10:32.809056+00:00",
+ "last_ts": "2026-12-29T03:20:32.809213+00:00",
  "nogood": 0,
  "img_hashes": [
-  "bf6707e46828b8c3a9a8344f53d7b83b",
   "0f9d5c4d4ea4c0298c952463e8bd8c3d",
   "3705e1bde5785e8ff0955ead591aa27c",
   "4724dc9d86a6797bac43eb2a2a8da7e4",
@@ -13371,6 +13373,7 @@
   "00de5779850f1709649df5c1b7f470a4",
   "cc4c950cff925f00258a6512f60a1dcc",
   "5d9d037f7cd835624dc8b0464a6ebf98",
-  "e7616b97aa5bf9626ca7e0935c6723e4"
+  "e7616b97aa5bf9626ca7e0935c6723e4",
+  "6ef94152c8eab9446173373682f3b7ec"
  ]
 }
