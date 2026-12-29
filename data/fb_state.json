@@ -13511,6 +13511,9 @@
   ],
   "niger-apc-candidate-gives-n20m-scholarship-to-over-100-students": [
    "2026-12-29T17:22:26.649991+00:00"
+  ],
+  "erasmus-mundus-scholarship-2027-applications-now-open-for-fully-funded-msc-in-ge": [
+   "2026-12-29T17:32:26.650169+00:00"
   ]
  },
  "days": {
@@ -13553,12 +13556,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3176
+  "2026-12-29": 3177
  },
- "last_ts": "2026-12-29T17:22:26.649991+00:00",
+ "last_ts": "2026-12-29T17:32:26.650169+00:00",
  "nogood": 0,
  "img_hashes": [
-  "09e196ce13a28f904e7ee4530e4e7761",
   "00de5779850f1709649df5c1b7f470a4",
   "cc4c950cff925f00258a6512f60a1dcc",
   "5d9d037f7cd835624dc8b0464a6ebf98",
@@ -13617,6 +13619,7 @@
   "1dd052b53811ac35b64e71c3bad56368",
   "3d80f0d9c1c769508d36d406123f8ab7",
   "818deca1c30f5f06367d0dc139151f54",
-  "ca7b3f0f5ceab4b9592cd45bc89a6b3d"
+  "ca7b3f0f5ceab4b9592cd45bc89a6b3d",
+  "a76da724fa930a469fda339a1c061d02"
  ]
 }
