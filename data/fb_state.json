@@ -13439,6 +13439,9 @@
   ],
   "2027-inec-bars-19-staff-over-voter-registration-fraud-allegations": [
    "2026-12-29T13:12:26.645718+00:00"
+  ],
+  "seven-killed-as-ethnic-violence-flares-in-india-s-manipur": [
+   "2026-12-29T13:22:26.645879+00:00"
   ]
  },
  "days": {
@@ -13481,12 +13484,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3151
+  "2026-12-29": 3152
  },
- "last_ts": "2026-12-29T13:12:26.645718+00:00",
+ "last_ts": "2026-12-29T13:22:26.645879+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0608bad24c9c0d8e2a98c54a04c9e73f",
   "a5570168cd5ef836efa0119f8cf836d8",
   "e08903a4fbcd4488b711e0cdb22ae80f",
   "a5b8864281aed0d62b1faa757ee74a11",
@@ -13545,6 +13547,7 @@
   "17e56bebbcbe9da03f10f8e2476d7c59",
   "f7277b6370bac7b04a2915300eaa120f",
   "c7ddbd10726d4a194607b9c5dd907fa6",
-  "327880340cedfd7a8408408f4b1b4bb0"
+  "327880340cedfd7a8408408f4b1b4bb0",
+  "6537bf0b9624bf04d02c95aec93f41d4"
  ]
 }
