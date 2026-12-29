@@ -13250,6 +13250,9 @@
   ],
   "kwara-south-monarchs-warn-politicians-against-attacks-on-traditional-rulers": [
    "2026-12-29T02:20:32.808205+00:00"
+  ],
+  "sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks": [
+   "2026-12-29T02:30:32.808386+00:00"
   ]
  },
  "days": {
@@ -13292,12 +13295,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3088
+  "2026-12-29": 3089
  },
- "last_ts": "2026-12-29T02:20:32.808205+00:00",
+ "last_ts": "2026-12-29T02:30:32.808386+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4baa70e182a66ea87622f33bfae3cf94",
   "e69131f9ced698e5d4d85244555f11de",
   "03b7fa6b430844c8b695c9392669057c",
   "eb3460a5ab116555304ffac9aca4f378",
@@ -13356,6 +13358,7 @@
   "31fc74c04679f365f4b2cf115f3bc619",
   "d579f9eaab740887c3f61b57e44f59f5",
   "f440d2ab6417ebef048c9079d86c785a",
-  "136843a56c31182bf3ad8164ee52fb00"
+  "136843a56c31182bf3ad8164ee52fb00",
+  "09e196ce13a28f904e7ee4530e4e7761"
  ]
 }
