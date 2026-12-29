@@ -13568,6 +13568,9 @@
   ],
   "2027-reps-minority-leader-takes-campaign-to-bayelsa-creek": [
    "2026-12-29T20:32:26.653278+00:00"
+  ],
+  "video-scene-of-xejet-aircraft-crash-in-imo": [
+   "2026-12-29T20:42:26.653456+00:00"
   ]
  },
  "days": {
@@ -13610,12 +13613,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3195
+  "2026-12-29": 3196
  },
- "last_ts": "2026-12-29T20:32:26.653278+00:00",
+ "last_ts": "2026-12-29T20:42:26.653456+00:00",
  "nogood": 0,
  "img_hashes": [
-  "effe5c5f03fb9ae42b2bab18fbc9d130",
   "b2271cd2964d6dac2a3e1014a0639e82",
   "bef9d487a4c6c8b3ac35f1a78a16a0a1",
   "24c80e332818a98c575d20b8aef3631f",
@@ -13674,6 +13676,7 @@
   "ef3985fdf41dabaa86bc2c6bf8fb1766",
   "7161a61edf7810165536d919abc94c28",
   "c93bf8d190b9e4c9e286e5602feea020",
-  "8f324dd62e9dc2c196f1806ff453d83b"
+  "8f324dd62e9dc2c196f1806ff453d83b",
+  "0b8bde7d9da8635d6a02403cb6d6bb9b"
  ]
 }
