@@ -32,8 +32,7 @@ const SITE = {
 
   url: 'https://mindnewsng.com',
 
-  // AdSense is not approved yet: keep empty so no ad blocks or placeholders render.
-  adsense: '',
+  adsense: 'ca-pub-7585642142236720',
 
   // Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX).
 
