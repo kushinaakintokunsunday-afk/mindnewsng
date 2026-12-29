@@ -13475,6 +13475,9 @@
   ],
   "police-arrest-18-suspects-over-kidnapping-fuel-theft-other-crimes-in-niger": [
    "2026-12-29T15:12:26.647722+00:00"
+  ],
+  "2027-elections-haiti-bars-two-former-presidents-ex-first-lady": [
+   "2026-12-29T15:22:26.647885+00:00"
   ]
  },
  "days": {
@@ -13517,12 +13520,11 @@
   "2026-12-26": 2787,
   "2026-12-27": 2931,
   "2026-12-28": 3075,
-  "2026-12-29": 3163
+  "2026-12-29": 3164
  },
- "last_ts": "2026-12-29T15:12:26.647722+00:00",
+ "last_ts": "2026-12-29T15:22:26.647885+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ef39652af1e39b4af7f70944f9ce53cf",
   "d327affdf99920303a6bf5501c2284c7",
   "35c55ef24a8d3064f8de940486359127",
   "31fc74c04679f365f4b2cf115f3bc619",
@@ -13581,6 +13583,7 @@
   "5e6558eb057d3e9dd644fab11f62fb68",
   "f91a00037592d035b0b54aeb13f41f34",
   "9afab8da4a32e00eaf04af28ceb6bec9",
-  "cdea42773131ac6ff0639eca9fe4eba9"
+  "cdea42773131ac6ff0639eca9fe4eba9",
+  "baaf93068e987b3ed030149633a9b5ca"
  ]
 }
