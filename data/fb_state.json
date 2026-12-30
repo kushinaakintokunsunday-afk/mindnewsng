@@ -13988,6 +13988,9 @@
   ],
   "german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate": [
    "2026-12-30T20:02:26.677425+00:00"
+  ],
+  "2027-atiku-unveils-adc-blueprint-to-rescue-north-west": [
+   "2026-12-30T20:12:26.677591+00:00"
   ]
  },
  "days": {
@@ -14031,12 +14034,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3336
+  "2026-12-30": 3337
  },
- "last_ts": "2026-12-30T20:02:26.677425+00:00",
+ "last_ts": "2026-12-30T20:12:26.677591+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8854b0d4eebd90b850396c90ba4e2405",
   "75330ad6afbff16df8af7c39d7e1cb08",
   "ba94badf236f2735158e14fddaa6a659",
   "c25f437c253736360c6aa33d888a0209",
@@ -14095,6 +14097,7 @@
   "db501231c1ea644802ea773b525b29aa",
   "4c2d6a677145106cf4a4fb8c5eb7f144",
   "78fdaabd77c283bef20df67ba76613ca",
-  "b9a13f612f3269a5bea5306b672cdef3"
+  "b9a13f612f3269a5bea5306b672cdef3",
+  "43cb278cc5217256f1c0d654318debf6"
  ]
 }
