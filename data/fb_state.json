@@ -13730,6 +13730,9 @@
   ],
   "nigerian-health-workers-cdc-funded-fellowship-covers-travel-and-closes-31-januar": [
    "2026-12-30T05:32:26.662455+00:00"
+  ],
+  "stampedes-house-of-representatives-demand-fg-s-intervention": [
+   "2026-12-30T05:42:26.662616+00:00"
   ]
  },
  "days": {
@@ -13773,12 +13776,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3249
+  "2026-12-30": 3250
  },
- "last_ts": "2026-12-30T05:32:26.662455+00:00",
+ "last_ts": "2026-12-30T05:42:26.662616+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1dd052b53811ac35b64e71c3bad56368",
   "3d80f0d9c1c769508d36d406123f8ab7",
   "818deca1c30f5f06367d0dc139151f54",
   "ca7b3f0f5ceab4b9592cd45bc89a6b3d",
@@ -13837,6 +13839,7 @@
   "0104caa8492d9d4cdeec599919b72c61",
   "e3a9bb4f4e1bb81b82a8de67ce709dd4",
   "bb39219ac8343fa22c5ebfc47d834fe2",
-  "9e8ac513b0a886cb4ad6b61a7470bc35"
+  "9e8ac513b0a886cb4ad6b61a7470bc35",
+  "f6e9752482c5a31d85851fd819ec892b"
  ]
 }
