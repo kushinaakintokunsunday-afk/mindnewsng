@@ -13955,6 +13955,9 @@
   ],
   "lasg-vows-crackdown-on-artists-promoters-after-seyi-vibez-concert-deaths": [
    "2026-12-30T18:12:26.675424+00:00"
+  ],
+  "train-crashes-into-suv-stuck-on-railway-tracks-in-new-york": [
+   "2026-12-30T18:22:26.675632+00:00"
   ]
  },
  "days": {
@@ -13998,12 +14001,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3325
+  "2026-12-30": 3326
  },
- "last_ts": "2026-12-30T18:12:26.675424+00:00",
+ "last_ts": "2026-12-30T18:22:26.675632+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4cbcfc9b7d974192e3858f345118b3c5",
   "4469b6acec676c8212f4e26dd0839517",
   "0104caa8492d9d4cdeec599919b72c61",
   "e3a9bb4f4e1bb81b82a8de67ce709dd4",
@@ -14062,6 +14064,7 @@
   "9bdf2962cc325a02e27667e062794177",
   "539f8a6351f74d976bb11dcb31551c84",
   "8b2403d116d51af90f1f3874edb2eb40",
-  "c7685e6d7b8030bf6a10bf21a18a6ec5"
+  "c7685e6d7b8030bf6a10bf21a18a6ec5",
+  "73ee78f149426935307383fd05298b5f"
  ]
 }
