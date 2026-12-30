@@ -13916,6 +13916,9 @@
   ],
   "china-publishes-official-cost-of-3-year-residence-permit-for-foreigners": [
    "2026-12-30T15:52:26.673000+00:00"
+  ],
+  "netherlands-raises-minimum-salary-for-foreign-workers-seeking-residence-permits": [
+   "2026-12-30T16:12:26.673410+00:00"
   ]
  },
  "days": {
@@ -13959,12 +13962,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3312
+  "2026-12-30": 3313
  },
- "last_ts": "2026-12-30T16:02:26.673236+00:00",
+ "last_ts": "2026-12-30T16:12:26.673410+00:00",
  "nogood": 0,
  "img_hashes": [
-  "000dac517cd83c987c07292ee63ed3e7",
   "79af2e9eb059e5549edc4d6b875d8e07",
   "b932d630733354d87c6588a4ba47d7bc",
   "ae9081aba158bcd418c0508fae5a2320",
@@ -14023,6 +14025,7 @@
   "3935fdb8ac1713eaead3f633aa272edd",
   "532aedbfaa4996d793810ea38454051c",
   "1c6ced47130770157e2a880e8305c6c0",
-  "92d014cf74a2106991a42dceeba4bf92"
+  "92d014cf74a2106991a42dceeba4bf92",
+  "1078eab09f9511283bfcecc1b83aba3e"
  ]
 }
