@@ -13958,6 +13958,9 @@
   ],
   "train-crashes-into-suv-stuck-on-railway-tracks-in-new-york": [
    "2026-12-30T18:22:26.675632+00:00"
+  ],
+  "santos-goalkeeper-diogenes-dies-aged-25-after-speedboat-accident-in-brazil": [
+   "2026-12-30T18:32:26.675786+00:00"
   ]
  },
  "days": {
@@ -14001,12 +14004,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3326
+  "2026-12-30": 3327
  },
- "last_ts": "2026-12-30T18:22:26.675632+00:00",
+ "last_ts": "2026-12-30T18:32:26.675786+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4469b6acec676c8212f4e26dd0839517",
   "0104caa8492d9d4cdeec599919b72c61",
   "e3a9bb4f4e1bb81b82a8de67ce709dd4",
   "bb39219ac8343fa22c5ebfc47d834fe2",
@@ -14065,6 +14067,7 @@
   "539f8a6351f74d976bb11dcb31551c84",
   "8b2403d116d51af90f1f3874edb2eb40",
   "c7685e6d7b8030bf6a10bf21a18a6ec5",
-  "73ee78f149426935307383fd05298b5f"
+  "73ee78f149426935307383fd05298b5f",
+  "72bafa42690cb7b32be817d8192307e9"
  ]
 }
