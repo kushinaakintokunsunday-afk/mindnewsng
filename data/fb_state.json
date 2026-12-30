@@ -13925,6 +13925,9 @@
   ],
   "kaduna-apc-condemns-destruction-of-campaign-materials-police-arrest-55-suspected": [
    "2026-12-30T16:32:26.673753+00:00"
+  ],
+  "fintiri-upgrades-four-adamawa-traditional-institutions-to-first-class-status": [
+   "2026-12-30T16:42:26.673920+00:00"
   ]
  },
  "days": {
@@ -13968,12 +13971,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3315
+  "2026-12-30": 3316
  },
- "last_ts": "2026-12-30T16:32:26.673753+00:00",
+ "last_ts": "2026-12-30T16:42:26.673920+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae9081aba158bcd418c0508fae5a2320",
   "eb95db66be6e9fda5dc8ad5b99260bf6",
   "71c0bd62138344bc5af33d8f4dba340b",
   "fedb6b43f94fe33937be5c022e5fa2e2",
@@ -14032,6 +14034,7 @@
   "92d014cf74a2106991a42dceeba4bf92",
   "1078eab09f9511283bfcecc1b83aba3e",
   "aa84dcf7d20b44dce48cef1657061ca4",
-  "8097a89dbedcff0735f78e122c04e20f"
+  "8097a89dbedcff0735f78e122c04e20f",
+  "1d578b7d429025e86a210c2b47270f0b"
  ]
 }
