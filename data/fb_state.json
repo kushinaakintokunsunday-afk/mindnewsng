@@ -13907,6 +13907,9 @@
   ],
   "ramdda-phd-scholarships-four-african-universities-offer-six-month-research-mobil": [
    "2026-12-30T15:22:26.672512+00:00"
+  ],
+  "canada-work-permit-requests-take-days-ircc-explains-when-you-can-work": [
+   "2026-12-30T15:32:26.672681+00:00"
   ]
  },
  "days": {
@@ -13950,12 +13953,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3308
+  "2026-12-30": 3309
  },
- "last_ts": "2026-12-30T15:22:26.672512+00:00",
+ "last_ts": "2026-12-30T15:32:26.672681+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d85226d5b10e7900498373581f1a319c",
   "a84557dd11292cc0b4953b0a571f5a36",
   "000dac517cd83c987c07292ee63ed3e7",
   "79af2e9eb059e5549edc4d6b875d8e07",
@@ -14014,6 +14016,7 @@
   "ab5f401a9a08943b5f42f7851b463cdd",
   "067d55fd486ea9ca7abaea210c93234c",
   "3935fdb8ac1713eaead3f633aa272edd",
-  "532aedbfaa4996d793810ea38454051c"
+  "532aedbfaa4996d793810ea38454051c",
+  "1c6ced47130770157e2a880e8305c6c0"
  ]
 }
