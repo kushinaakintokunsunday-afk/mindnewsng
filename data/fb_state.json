@@ -13718,6 +13718,9 @@
   ],
   "gas-cylinder-explosion-kills-four-in-niger-auto-workshop": [
    "2026-12-30T04:52:26.661769+00:00"
+  ],
+  "detty-december-rush-uk-holidays-worsen-lagos-airport-congestion": [
+   "2026-12-30T05:02:26.661927+00:00"
   ]
  },
  "days": {
@@ -13761,12 +13764,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3245
+  "2026-12-30": 3246
  },
- "last_ts": "2026-12-30T04:52:26.661769+00:00",
+ "last_ts": "2026-12-30T05:02:26.661927+00:00",
  "nogood": 0,
  "img_hashes": [
-  "baaf93068e987b3ed030149633a9b5ca",
   "89397bb180df545539e197df8a46f323",
   "ac93c40bb9b7b088f0f3734ce5fa9aa4",
   "1dd052b53811ac35b64e71c3bad56368",
@@ -13825,6 +13827,7 @@
   "9fa1b30227b6d9501486851523fea862",
   "4cbcfc9b7d974192e3858f345118b3c5",
   "4469b6acec676c8212f4e26dd0839517",
-  "0104caa8492d9d4cdeec599919b72c61"
+  "0104caa8492d9d4cdeec599919b72c61",
+  "e3a9bb4f4e1bb81b82a8de67ce709dd4"
  ]
 }
