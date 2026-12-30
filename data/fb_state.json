@@ -13760,6 +13760,9 @@
   ],
   "oyo-lg-election-a-huge-success-makinde": [
    "2026-12-30T07:12:26.664074+00:00"
+  ],
+  "niger-accident-frsc-mourns-condemns-use-of-trucks-to-convey-passengers": [
+   "2026-12-30T07:22:26.664237+00:00"
   ]
  },
  "days": {
@@ -13803,12 +13806,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3259
+  "2026-12-30": 3260
  },
- "last_ts": "2026-12-30T07:12:26.664074+00:00",
+ "last_ts": "2026-12-30T07:22:26.664237+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4b6e992588e5bf033595adfb399cf40b",
   "ed8cd030d91d5c4c314a4c17ef92efc2",
   "bf9bdb2aaea92de12390ab6749deaa8f",
   "6ce20e7210bd7f8cc038092cb74a700d",
@@ -13867,6 +13869,7 @@
   "75330ad6afbff16df8af7c39d7e1cb08",
   "ba94badf236f2735158e14fddaa6a659",
   "c25f437c253736360c6aa33d888a0209",
-  "02c8a9f00793d238ce33d1c6308ddc84"
+  "02c8a9f00793d238ce33d1c6308ddc84",
+  "03b7fa6b430844c8b695c9392669057c"
  ]
 }
