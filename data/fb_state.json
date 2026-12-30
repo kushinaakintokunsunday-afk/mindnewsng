@@ -13793,6 +13793,9 @@
   ],
   "lawmaker-lauds-tinubu-minister-over-330bn-export-grant-claims-for-207-nigerian-c": [
    "2026-12-30T09:02:26.665974+00:00"
+  ],
+  "canada-brazil-mexico-express-deep-concern-about-us-strikes-on-cuba": [
+   "2026-12-30T09:12:26.666142+00:00"
   ]
  },
  "days": {
@@ -13836,12 +13839,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3270
+  "2026-12-30": 3271
  },
- "last_ts": "2026-12-30T09:02:26.665974+00:00",
+ "last_ts": "2026-12-30T09:12:26.666142+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0b8bde7d9da8635d6a02403cb6d6bb9b",
   "035db4d9e759c23bd334844215625c6d",
   "b7060d630bd1a332b324af707f412b62",
   "d5237c289d11b2a3ab3c1749815d8c00",
@@ -13900,6 +13902,7 @@
   "ba65b9245d05a07710939e98a0599015",
   "57448fde997ee984c9cdf47b7728e99b",
   "0ac02170c32992671fdf5d8132e3cdcc",
-  "af02291ac881642ab564e10ae88a9056"
+  "af02291ac881642ab564e10ae88a9056",
+  "9a7a72d59fa4e1720533a3c01db74de3"
  ]
 }
