@@ -14003,6 +14003,9 @@
   ],
   "santos-goalkeeper-feared-dead-after-speedboat-accident-in-brazil": [
    "2026-12-30T20:52:26.678324+00:00"
+  ],
+  "seven-killed-in-fresh-attack-on-benue-community": [
+   "2026-12-30T21:02:26.678473+00:00"
   ]
  },
  "days": {
@@ -14046,12 +14049,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3341
+  "2026-12-30": 3342
  },
- "last_ts": "2026-12-30T20:52:26.678324+00:00",
+ "last_ts": "2026-12-30T21:02:26.678473+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ba94badf236f2735158e14fddaa6a659",
   "c25f437c253736360c6aa33d888a0209",
   "02c8a9f00793d238ce33d1c6308ddc84",
   "03b7fa6b430844c8b695c9392669057c",
@@ -14110,6 +14112,7 @@
   "78fdaabd77c283bef20df67ba76613ca",
   "b9a13f612f3269a5bea5306b672cdef3",
   "43cb278cc5217256f1c0d654318debf6",
-  "5b7f19ff6e77f7af2d654ba84c2cbb55"
+  "5b7f19ff6e77f7af2d654ba84c2cbb55",
+  "605043b980fb70995af81fac8e810023"
  ]
 }
