@@ -13835,6 +13835,9 @@
   ],
   "uk-slashes-graduate-visa-period-from-two-years-to-18-months": [
    "2026-12-30T11:22:26.668269+00:00"
+  ],
+  "peter-obi-speaks-on-controversial-fidelity-bank-letter-but-questions-remain": [
+   "2026-12-30T11:32:26.668429+00:00"
   ]
  },
  "days": {
@@ -13878,12 +13881,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3284
+  "2026-12-30": 3285
  },
- "last_ts": "2026-12-30T11:22:26.668269+00:00",
+ "last_ts": "2026-12-30T11:32:26.668429+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f01dae03e7fc975b4ef8bd94f7e27bca",
   "c8df0897048c0b5fb1e66d31c8a09b9c",
   "669fa4622e43cfc65a620ecb374a3100",
   "348954a1ae55101cdd13f50db8d79e97",
@@ -13942,6 +13944,7 @@
   "5638ddee8264f3ac36d9a6dad0293757",
   "3336e5c82247706992e24bd216e0cd63",
   "fba1920d1f0554ab65bda3b0d31419f8",
-  "dfd947e4c3edacd981ef31d6df4a9a6c"
+  "dfd947e4c3edacd981ef31d6df4a9a6c",
+  "b1023dd54ca3edb961317a2144a4f9a1"
  ]
 }
