@@ -13859,6 +13859,9 @@
   ],
   "2026-the-year-we-went-through-a-lot-but-still-found-time-for-cruise": [
    "2026-12-30T12:42:26.669689+00:00"
+  ],
+  "2027-elections-appeal-court-ruling-on-suswam-strange-occurrence-in-temple-of-jus": [
+   "2026-12-30T12:52:26.669826+00:00"
   ]
  },
  "days": {
@@ -13902,12 +13905,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3292
+  "2026-12-30": 3293
  },
- "last_ts": "2026-12-30T12:42:26.669689+00:00",
+ "last_ts": "2026-12-30T12:52:26.669826+00:00",
  "nogood": 0,
  "img_hashes": [
-  "08ac80ed3f5f9970da6bd3b186dcb74a",
   "43bea38074846a493e2230abeb213d72",
   "ea00500ce6d7b80babe14f9a4f6ee116",
   "656577d7fd05bcb2f6e98a44f7147e01",
@@ -13966,6 +13968,7 @@
   "67eb47d9c07645e59bc3fe160caee6f4",
   "01225a5fad7ba81e34e12c1d265c035c",
   "ef14867e29c22831105b2214af20ff43",
-  "f65130f66ae44c6fdfd59f79024f4203"
+  "f65130f66ae44c6fdfd59f79024f4203",
+  "12213f5cabc8868e82b6bf0d4eb4ff46"
  ]
 }
