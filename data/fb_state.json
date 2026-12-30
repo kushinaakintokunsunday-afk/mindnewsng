@@ -13994,6 +13994,9 @@
   ],
   "benue-herdsmen-attack-community-10-killed-others-injured": [
    "2026-12-30T20:22:26.677768+00:00"
+  ],
+  "infantino-sends-special-end-of-year-message-to-ebomhe-nff": [
+   "2026-12-30T20:32:26.677922+00:00"
   ]
  },
  "days": {
@@ -14037,12 +14040,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3338
+  "2026-12-30": 3339
  },
- "last_ts": "2026-12-30T20:22:26.677768+00:00",
+ "last_ts": "2026-12-30T20:32:26.677922+00:00",
  "nogood": 0,
  "img_hashes": [
-  "75330ad6afbff16df8af7c39d7e1cb08",
   "ba94badf236f2735158e14fddaa6a659",
   "c25f437c253736360c6aa33d888a0209",
   "02c8a9f00793d238ce33d1c6308ddc84",
@@ -14101,6 +14103,7 @@
   "4c2d6a677145106cf4a4fb8c5eb7f144",
   "78fdaabd77c283bef20df67ba76613ca",
   "b9a13f612f3269a5bea5306b672cdef3",
-  "43cb278cc5217256f1c0d654318debf6"
+  "43cb278cc5217256f1c0d654318debf6",
+  "5b7f19ff6e77f7af2d654ba84c2cbb55"
  ]
 }
