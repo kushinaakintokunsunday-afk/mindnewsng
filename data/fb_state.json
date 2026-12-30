@@ -13910,6 +13910,9 @@
   ],
   "canada-work-permit-requests-take-days-ircc-explains-when-you-can-work": [
    "2026-12-30T15:32:26.672681+00:00"
+  ],
+  "congo-opens-visa-free-travel-for-africans-with-electronic-checks": [
+   "2026-12-30T15:42:26.672832+00:00"
   ]
  },
  "days": {
@@ -13953,9 +13956,9 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3309
+  "2026-12-30": 3310
  },
- "last_ts": "2026-12-30T15:32:26.672681+00:00",
+ "last_ts": "2026-12-30T15:42:26.672832+00:00",
  "nogood": 0,
  "img_hashes": [
   "a84557dd11292cc0b4953b0a571f5a36",
