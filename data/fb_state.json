@@ -13709,6 +13709,9 @@
   ],
   "nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies": [
    "2026-12-30T04:22:26.661277+00:00"
+  ],
+  "opponents-of-congo-president-released-from-20-year-prison-sentence": [
+   "2026-12-30T04:32:26.661438+00:00"
   ]
  },
  "days": {
@@ -13752,12 +13755,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3242
+  "2026-12-30": 3243
  },
- "last_ts": "2026-12-30T04:22:26.661277+00:00",
+ "last_ts": "2026-12-30T04:32:26.661438+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f91a00037592d035b0b54aeb13f41f34",
   "9afab8da4a32e00eaf04af28ceb6bec9",
   "cdea42773131ac6ff0639eca9fe4eba9",
   "baaf93068e987b3ed030149633a9b5ca",
@@ -13816,6 +13818,7 @@
   "058568ffd8c517d8afb5773b33659b31",
   "7b595f41bcecf5619ae5520402ad631e",
   "763ea29d86afb13ae8f1b435b887cf52",
-  "9fa1b30227b6d9501486851523fea862"
+  "9fa1b30227b6d9501486851523fea862",
+  "4cbcfc9b7d974192e3858f345118b3c5"
  ]
 }
