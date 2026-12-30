@@ -13772,6 +13772,9 @@
   ],
   "nscdc-trains-40-lagos-school-safety-officers-on-threat-assessment-emergency-resp": [
    "2026-12-30T07:52:26.664767+00:00"
+  ],
+  "kano-new-police-commissioner-assumes-office": [
+   "2026-12-30T08:02:26.664992+00:00"
   ]
  },
  "days": {
@@ -13815,9 +13818,9 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3263
+  "2026-12-30": 3264
  },
- "last_ts": "2026-12-30T07:52:26.664767+00:00",
+ "last_ts": "2026-12-30T08:02:26.664992+00:00",
  "nogood": 0,
  "img_hashes": [
   "6ce20e7210bd7f8cc038092cb74a700d",
