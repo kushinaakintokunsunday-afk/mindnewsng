@@ -13781,6 +13781,9 @@
   ],
   "pantami-accuses-gombe-government-of-failing-on-poverty-education-job-creation": [
    "2026-12-30T08:22:26.665362+00:00"
+  ],
+  "nigerian-doctors-other-health-workers-to-earn-up-to-n1-32m-n882-495-monthly": [
+   "2026-12-30T08:32:26.665524+00:00"
   ]
  },
  "days": {
@@ -13824,12 +13827,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3266
+  "2026-12-30": 3267
  },
- "last_ts": "2026-12-30T08:22:26.665362+00:00",
+ "last_ts": "2026-12-30T08:32:26.665524+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ef3985fdf41dabaa86bc2c6bf8fb1766",
   "7161a61edf7810165536d919abc94c28",
   "c93bf8d190b9e4c9e286e5602feea020",
   "8f324dd62e9dc2c196f1806ff453d83b",
@@ -13888,6 +13890,7 @@
   "d8286c88ba800201c8804f4fb34370c5",
   "fdbd5a861096de737e51d664a385f4f7",
   "1147a80837a1877243bf1f7e8e2b4844",
-  "db71e9005cf448375c257af6d030211d"
+  "db71e9005cf448375c257af6d030211d",
+  "ba65b9245d05a07710939e98a0599015"
  ]
 }
