@@ -13646,6 +13646,9 @@
   ],
   "us-adds-up-to-64-716-h-2b-visas-for-2027-nigeria-excluded-from-extra-allocation": [
    "2026-12-30T00:52:26.657831+00:00"
+  ],
+  "china-states-official-cost-of-5-year-residence-permit-for-foreigners": [
+   "2026-12-30T01:02:26.657985+00:00"
   ]
  },
  "days": {
@@ -13689,12 +13692,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3221
+  "2026-12-30": 3222
  },
- "last_ts": "2026-12-30T00:52:26.657831+00:00",
+ "last_ts": "2026-12-30T01:02:26.657985+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9e9dd4bc765900973b2174a2fe7c8850",
   "4825ffd04f9909417210945bdd0940e5",
   "0597b6e2f406e78db8fbaa5f895d6e3c",
   "6e6d2afac211f7f277f0be4eeaed6b32",
@@ -13753,6 +13755,7 @@
   "43bea38074846a493e2230abeb213d72",
   "ea00500ce6d7b80babe14f9a4f6ee116",
   "656577d7fd05bcb2f6e98a44f7147e01",
-  "226124d4b88f3ee82fc7ff5d2ba39f9d"
+  "226124d4b88f3ee82fc7ff5d2ba39f9d",
+  "722f266b7af60c1e3ed4c5ab5eacd961"
  ]
 }
