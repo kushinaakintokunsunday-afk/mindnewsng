@@ -14054,6 +14054,9 @@
   ],
   "santos-goalkeeper-diogenes-missing-after-speedboat-accident": [
    "2026-12-30T23:42:26.681061+00:00"
+  ],
+  "catholic-cardinal-accused-of-sexual-assault-steps-down-as-archbishop": [
+   "2026-12-30T23:52:26.681234+00:00"
   ]
  },
  "days": {
@@ -14097,12 +14100,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3358
+  "2026-12-30": 3359
  },
- "last_ts": "2026-12-30T23:42:26.681061+00:00",
+ "last_ts": "2026-12-30T23:52:26.681234+00:00",
  "nogood": 0,
  "img_hashes": [
-  "eb8c1c96db0c1b112cf675fc07047662",
   "ff0a6f374f75a7819465a13e3ff5a87b",
   "5638ddee8264f3ac36d9a6dad0293757",
   "3336e5c82247706992e24bd216e0cd63",
@@ -14161,6 +14163,7 @@
   "7fb367f9793f40de256a44d8d3573b8a",
   "19c7a1052ebaf48d73c9f01565b226d0",
   "79b0ad2cdde68615092b10a7ce6c1191",
-  "26a8fb7a99d9279cc141e1eb90624396"
+  "26a8fb7a99d9279cc141e1eb90624396",
+  "47e67cc3fbda543379d02ea6b4379a03"
  ]
 }
