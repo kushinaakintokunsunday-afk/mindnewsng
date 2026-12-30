@@ -13739,6 +13739,9 @@
   ],
   "cross-river-otu-approves-n150-million-for-victims-of-calabar-stampede": [
    "2026-12-30T06:02:26.662910+00:00"
+  ],
+  "kogi-police-recover-15-sacks-of-cannabis-in-obajana-arrest-2-suspects": [
+   "2026-12-30T06:12:26.663050+00:00"
   ]
  },
  "days": {
@@ -13782,12 +13785,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3252
+  "2026-12-30": 3253
  },
- "last_ts": "2026-12-30T06:02:26.662910+00:00",
+ "last_ts": "2026-12-30T06:12:26.663050+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ca7b3f0f5ceab4b9592cd45bc89a6b3d",
   "a76da724fa930a469fda339a1c061d02",
   "5e4c30b775c157a447055c03a86aac5c",
   "59d5c166fbc4d394ad9ca5ed2d6c26c8",
@@ -13846,6 +13848,7 @@
   "9e8ac513b0a886cb4ad6b61a7470bc35",
   "f6e9752482c5a31d85851fd819ec892b",
   "2cceda0d66cf360fe478712bf8babf87",
-  "b7d74716ca56eec6e76bfbd1f8a5f7a0"
+  "b7d74716ca56eec6e76bfbd1f8a5f7a0",
+  "89dd4dcacd7ba61142863afabb8bc875"
  ]
 }
