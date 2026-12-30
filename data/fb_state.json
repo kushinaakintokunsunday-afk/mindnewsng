@@ -13913,6 +13913,9 @@
   ],
   "congo-opens-visa-free-travel-for-africans-with-electronic-checks": [
    "2026-12-30T15:42:26.672832+00:00"
+  ],
+  "china-publishes-official-cost-of-3-year-residence-permit-for-foreigners": [
+   "2026-12-30T15:52:26.673000+00:00"
   ]
  },
  "days": {
@@ -13956,12 +13959,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3310
+  "2026-12-30": 3311
  },
- "last_ts": "2026-12-30T15:42:26.672832+00:00",
+ "last_ts": "2026-12-30T15:52:26.673000+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a84557dd11292cc0b4953b0a571f5a36",
   "000dac517cd83c987c07292ee63ed3e7",
   "79af2e9eb059e5549edc4d6b875d8e07",
   "b932d630733354d87c6588a4ba47d7bc",
@@ -14020,6 +14022,7 @@
   "067d55fd486ea9ca7abaea210c93234c",
   "3935fdb8ac1713eaead3f633aa272edd",
   "532aedbfaa4996d793810ea38454051c",
-  "1c6ced47130770157e2a880e8305c6c0"
+  "1c6ced47130770157e2a880e8305c6c0",
+  "92d014cf74a2106991a42dceeba4bf92"
  ]
 }
