@@ -13721,6 +13721,9 @@
   ],
   "detty-december-rush-uk-holidays-worsen-lagos-airport-congestion": [
    "2026-12-30T05:02:26.661927+00:00"
+  ],
+  "katsina-gov-mourns-41-travellers-killed-in-niger-crash": [
+   "2026-12-30T05:12:26.662094+00:00"
   ]
  },
  "days": {
@@ -13764,12 +13767,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3246
+  "2026-12-30": 3247
  },
- "last_ts": "2026-12-30T05:02:26.661927+00:00",
+ "last_ts": "2026-12-30T05:12:26.662094+00:00",
  "nogood": 0,
  "img_hashes": [
-  "89397bb180df545539e197df8a46f323",
   "ac93c40bb9b7b088f0f3734ce5fa9aa4",
   "1dd052b53811ac35b64e71c3bad56368",
   "3d80f0d9c1c769508d36d406123f8ab7",
@@ -13828,6 +13830,7 @@
   "4cbcfc9b7d974192e3858f345118b3c5",
   "4469b6acec676c8212f4e26dd0839517",
   "0104caa8492d9d4cdeec599919b72c61",
-  "e3a9bb4f4e1bb81b82a8de67ce709dd4"
+  "e3a9bb4f4e1bb81b82a8de67ce709dd4",
+  "bb39219ac8343fa22c5ebfc47d834fe2"
  ]
 }
