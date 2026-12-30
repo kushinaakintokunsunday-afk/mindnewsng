@@ -13658,6 +13658,9 @@
   ],
   "uk-names-5-countries-eritreans-can-be-permanent-residents-of-to-qualify-for-visi": [
    "2026-12-30T01:32:26.658471+00:00"
+  ],
+  "2027-polls-won-t-shift-tinubu": [
+   "2026-12-30T01:42:26.658633+00:00"
   ]
  },
  "days": {
@@ -13701,12 +13704,11 @@
   "2026-12-27": 2931,
   "2026-12-28": 3075,
   "2026-12-29": 3215,
-  "2026-12-30": 3225
+  "2026-12-30": 3226
  },
- "last_ts": "2026-12-30T01:32:26.658471+00:00",
+ "last_ts": "2026-12-30T01:42:26.658633+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6e6d2afac211f7f277f0be4eeaed6b32",
   "c5d87652d8f2d6df1cfca90c661d1a5d",
   "816f23ec32c3e6cc3e726baff1fb0248",
   "17e56bebbcbe9da03f10f8e2476d7c59",
@@ -13765,6 +13767,7 @@
   "226124d4b88f3ee82fc7ff5d2ba39f9d",
   "722f266b7af60c1e3ed4c5ab5eacd961",
   "42dfdecbcb897205266fcd9b1f0ef3a1",
-  "ba4510f11b36e74f11da7459230556e3"
+  "ba4510f11b36e74f11da7459230556e3",
+  "895d74c7d338c68b00bf76fa01638e15"
  ]
 }
