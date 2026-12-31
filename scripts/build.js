@@ -522,7 +522,48 @@ function articleBody(article) {
     const sourceUrl = (!banned && article.url && article.url !== '#') ? article.url : null;
     const sourceName = banned ? SITE.name : (article.source || 'the original source');
 
-    return `<p><em>This summary was compiled from <strong>${esc(sourceName)}</strong>. ${sourceUrl ? `Read the full story <a href="${esc(sourceUrl)}" target="_blank" rel="noopener nofollow">here</a> for complete coverage.` : ''}</em></p>`;
+    // Stub articles (e.g. Google News RSS items with no body): render a proper
+    // sourced summary instead of a one-line pointer. The text comes only from
+    // the feed description already held for the article, is clearly credited
+    // to the original publisher, and links to the source story.
+    const decodeEntities = (s) => String(s || '')
+      .replace(/&#(\d+);/g, (_, n) => { try { return String.fromCharCode(parseInt(n, 10)); } catch (e) { return ' '; } })
+      .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      .replace(/&quot;/g, '"').replace(/&#039;|&apos;/g, "'").replace(/&nbsp;/g, ' ');
+
+    const descText = scrubBannedAttribution(
+      decodeEntities(String(article.description || '').replace(/<[^>]+>/g, ' '))
+    )
+      .replace(/<a\s+href=["'][^"']*["'][^>]*>[\s\S]*?<\/a>/gi, ' ')
+      .replace(/^\s*<a\s+href=["'][^"']*["'][^>]*>/i, ' ')
+      .replace(/https?:\/\/\S+/gi, ' ')
+      .replace(/\b(?:news|www|com|org|net|io|co|ng)\.\s+(com|org|net|io|co|ng|https?)\b/gi, ' ')
+      .replace(/\s+/g, ' ').trim();
+
+    // The template already prints cleanDescription(...) (first ~160 chars)
+    // as the lead paragraph, so continue from there instead of repeating it.
+    const leadText = decodeEntities(cleanDescription(article.description) || '')
+      .replace(/\s+/g, ' ').trim();
+
+    const attributionLine = `<p><em>Reporting compiled by Mindnewsng Desk from <strong>${esc(sourceName)}</strong>. ${sourceUrl ? `Read the full story <a href="${esc(sourceUrl)}" target="_blank" rel="noopener nofollow">here</a> for complete coverage.` : ''}</em></p>`;
+
+    const remainder = leadText && descText.toLowerCase().startsWith(leadText.toLowerCase().slice(0, 60))
+      ? descText.slice(leadText.length).trim()
+      : descText;
+
+    if (remainder.length < 60) {
+      return attributionLine;
+    }
+
+    const sentences = (remainder.match(/[^.!?]+[.!?]+["']?\s*/g) || [remainder])
+      .map((s) => s.trim()).filter((s) => s.length > 12);
+    const chunks = [];
+    for (let i = 0; i < sentences.length; i += 2) chunks.push(sentences.slice(i, i + 2).join(' '));
+    if (!chunks.length) chunks.push(remainder);
+
+    const summaryParas = chunks.map((c) => `<p>${esc(c)}</p>`).join('\n');
+
+    return `${summaryParas}\n${attributionLine}`;
 
   }
 
