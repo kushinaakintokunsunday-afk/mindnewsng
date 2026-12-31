@@ -14369,6 +14369,9 @@
   ],
   "german-building-collapse-death-toll-rises-to-eight": [
    "2026-12-31T22:05:44.509699+00:00"
+  ],
+  "breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo": [
+   "2026-12-31T22:15:44.509873+00:00"
   ]
  },
  "days": {
@@ -14413,12 +14416,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3464
+  "2026-12-31": 3465
  },
- "last_ts": "2026-12-31T22:05:44.509699+00:00",
+ "last_ts": "2026-12-31T22:15:44.509873+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ae0c4440b19cce09af96f78f883928fb",
   "f898f167c0ea99d42cb32836ecf5eff2",
   "75a9ae975cd846b5150cf84bcabd15c4",
   "18cf70fd15e067ecbad49732d2ef51ef",
@@ -14477,6 +14479,7 @@
   "ebb3f54aa307ca814e11aab2d5d47cbf",
   "8002da3bfe94a646bb58af4b2641d780",
   "5263aa48014abcdd49c11dde30d19490",
-  "6d03b4805957d3bb42e2a2c7960beedd"
+  "6d03b4805957d3bb42e2a2c7960beedd",
+  "bfdf13be1f8d2fa58f20d59606f57955"
  ]
 }
