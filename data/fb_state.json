@@ -14126,6 +14126,9 @@
   ],
   "abia-north-2027-kalu-urges-voters-to-disregard-religious-sentiments-vote-for-com": [
    "2026-12-31T03:42:26.685142+00:00"
+  ],
+  "again-armed-herdsmen-kill-10-in-benue-community-many-injured": [
+   "2026-12-31T03:52:26.685296+00:00"
   ]
  },
  "days": {
@@ -14170,12 +14173,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3382
+  "2026-12-31": 3383
  },
- "last_ts": "2026-12-31T03:42:26.685142+00:00",
+ "last_ts": "2026-12-31T03:52:26.685296+00:00",
  "nogood": 0,
  "img_hashes": [
-  "31c29e07e17da5ea0e04450004454821",
   "ab5f401a9a08943b5f42f7851b463cdd",
   "067d55fd486ea9ca7abaea210c93234c",
   "3935fdb8ac1713eaead3f633aa272edd",
@@ -14234,6 +14236,7 @@
   "11da45e5e9f71cb96017197c5ed8c8d1",
   "1e88b837c0e9c17ba77fbfcf45a0c819",
   "ae0c4440b19cce09af96f78f883928fb",
-  "f898f167c0ea99d42cb32836ecf5eff2"
+  "f898f167c0ea99d42cb32836ecf5eff2",
+  "75a9ae975cd846b5150cf84bcabd15c4"
  ]
 }
