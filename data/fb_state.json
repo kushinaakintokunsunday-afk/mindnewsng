@@ -14120,6 +14120,9 @@
   ],
   "fan-violence-halts-football-game-in-mogadishu": [
    "2026-12-31T03:22:26.684790+00:00"
+  ],
+  "iraq-says-progress-made-in-al-zaidi-s-talks-with-iran-aligned-armed-group": [
+   "2026-12-31T03:32:26.684951+00:00"
   ]
  },
  "days": {
@@ -14164,12 +14167,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3380
+  "2026-12-31": 3381
  },
- "last_ts": "2026-12-31T03:22:26.684790+00:00",
+ "last_ts": "2026-12-31T03:32:26.684951+00:00",
  "nogood": 0,
  "img_hashes": [
-  "99a872bfc2802a58232e7294a145c702",
   "31c29e07e17da5ea0e04450004454821",
   "ab5f401a9a08943b5f42f7851b463cdd",
   "067d55fd486ea9ca7abaea210c93234c",
@@ -14228,6 +14230,7 @@
   "ce25fb09b71caaffcd81ac30f1929751",
   "11da45e5e9f71cb96017197c5ed8c8d1",
   "1e88b837c0e9c17ba77fbfcf45a0c819",
-  "ae0c4440b19cce09af96f78f883928fb"
+  "ae0c4440b19cce09af96f78f883928fb",
+  "f898f167c0ea99d42cb32836ecf5eff2"
  ]
 }
