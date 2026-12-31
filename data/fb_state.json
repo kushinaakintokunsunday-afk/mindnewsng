@@ -14309,6 +14309,9 @@
   ],
   "mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader": [
    "2026-12-31T18:45:44.506260+00:00"
+  ],
+  "from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change": [
+   "2026-12-31T18:55:44.506441+00:00"
   ]
  },
  "days": {
@@ -14353,12 +14356,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3444
+  "2026-12-31": 3445
  },
- "last_ts": "2026-12-31T18:45:44.506260+00:00",
+ "last_ts": "2026-12-31T18:55:44.506441+00:00",
  "nogood": 0,
  "img_hashes": [
-  "4d9bbd56422444d10bbfdb500a288d4d",
   "f9775ada930e57a6acfd0001225d41fc",
   "c682a7d4663331bf9f020fd8fbfa844e",
   "74cf8308246fcd8db238004bb97d5bb9",
@@ -14417,6 +14419,7 @@
   "081ea962d1ef19bd3972253fc3c78bdf",
   "e4d27de8e4cec3625426f6611296de1f",
   "04429bd8f8a297ceee673a035dda917e",
-  "ec7d242b2706114008d2e5d9013c224b"
+  "ec7d242b2706114008d2e5d9013c224b",
+  "e9352d127d156693977660e2a2e5771e"
  ]
 }
