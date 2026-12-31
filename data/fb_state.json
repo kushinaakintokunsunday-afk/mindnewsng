@@ -14189,6 +14189,9 @@
   ],
   "abia-south-senatorial-ticket-appeal-court-declares-erondu-apc-candidate": [
    "2026-12-31T07:12:26.688899+00:00"
+  ],
+  "united-nigeria-airlines-grounds-aircraft-after-bird-strike-in-kano": [
+   "2026-12-31T07:22:26.689118+00:00"
   ]
  },
  "days": {
@@ -14233,12 +14236,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3403
+  "2026-12-31": 3404
  },
- "last_ts": "2026-12-31T07:12:26.688899+00:00",
+ "last_ts": "2026-12-31T07:22:26.689118+00:00",
  "nogood": 0,
  "img_hashes": [
-  "9bdf2962cc325a02e27667e062794177",
   "539f8a6351f74d976bb11dcb31551c84",
   "8b2403d116d51af90f1f3874edb2eb40",
   "c7685e6d7b8030bf6a10bf21a18a6ec5",
@@ -14297,6 +14299,7 @@
   "a6b8648a8418b2452faba9c9b88c172a",
   "8055b1b2a4f41d5c092eb04f290292e2",
   "5b21a4918ccf7fb9a5f340d28899408a",
-  "abc6c57792d4072484cd8b7e2bc7a74b"
+  "abc6c57792d4072484cd8b7e2bc7a74b",
+  "1fb9b098266e79247804bd09d83d5092"
  ]
 }
