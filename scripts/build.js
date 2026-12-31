@@ -1313,7 +1313,7 @@ function buildSeoPages(articles) {
 
   addUrl('/', '');
   for (const p of ['/about.html', '/contact.html', '/privacy.html', '/terms.html', '/editorial-policy.html',
-    '/how-we-report.html', '/corrections.html', '/affiliate-disclosure.html', '/uk-visa-checklist/', '/authors/index.html']) {
+    '/how-we-report.html', '/corrections.html', '/affiliate-disclosure.html', '/travel-study-resources.html', '/uk-visa-checklist/', '/authors/index.html']) {
     addUrl(p, '');
   }
 
@@ -4046,7 +4046,7 @@ function main() {
 
   // Static landing pages (ebooks)
 
-  const landingFiles = ['tiktok-viral-prompt-pack.html', 'rooted-praying.html', 'World-Immigration-News.html', 'how-we-report.html', 'corrections.html', 'affiliate-disclosure.html'];
+  const landingFiles = ['tiktok-viral-prompt-pack.html', 'rooted-praying.html', 'travel-study-resources.html', 'World-Immigration-News.html', 'how-we-report.html', 'corrections.html', 'affiliate-disclosure.html'];
 
   for (const lf of landingFiles) {
 
