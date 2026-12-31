@@ -14108,6 +14108,9 @@
   ],
   "2027-appeal-court-upholds-erondu-s-candidacy-for-abia-south-senatorial-election": [
    "2026-12-31T02:42:26.684056+00:00"
+  ],
+  "google-reports-gemini-ai-models-attacked-by-hackers": [
+   "2026-12-31T02:52:26.684254+00:00"
   ]
  },
  "days": {
@@ -14152,9 +14155,9 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3376
+  "2026-12-31": 3377
  },
- "last_ts": "2026-12-31T02:42:26.684056+00:00",
+ "last_ts": "2026-12-31T02:52:26.684254+00:00",
  "nogood": 0,
  "img_hashes": [
   "ac67c49ee7f8da7cdb04cdfe5b1c915e",
