@@ -14222,6 +14222,9 @@
   ],
   "us-iran-trade-words-over-iranians-stranded-in-thailand": [
    "2026-12-31T09:02:26.690815+00:00"
+  ],
+  "atapoly-bauchi-and-the-crown-that-evidence-built": [
+   "2026-12-31T09:12:26.690973+00:00"
   ]
  },
  "days": {
@@ -14266,12 +14269,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3414
+  "2026-12-31": 3415
  },
- "last_ts": "2026-12-31T09:02:26.690815+00:00",
+ "last_ts": "2026-12-31T09:12:26.690973+00:00",
  "nogood": 0,
  "img_hashes": [
-  "db501231c1ea644802ea773b525b29aa",
   "4c2d6a677145106cf4a4fb8c5eb7f144",
   "78fdaabd77c283bef20df67ba76613ca",
   "b9a13f612f3269a5bea5306b672cdef3",
@@ -14330,6 +14332,7 @@
   "3c7bb88555be9f7798d5a0ce7d749f5d",
   "a95d568005c163d85844e9f37bbf3a12",
   "5204846c1d49d4d0974c27859d5f42d3",
-  "7f99e7d662ba1ebae1e5d6db5fd8896e"
+  "7f99e7d662ba1ebae1e5d6db5fd8896e",
+  "180bccb7e1d3ba88f3d140ae736893d8"
  ]
 }
