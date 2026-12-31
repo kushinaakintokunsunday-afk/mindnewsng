@@ -14168,6 +14168,9 @@
   ],
   "2027-elections-peter-obi-vows-transparency-in-handling-donations": [
    "2026-12-31T06:02:26.687551+00:00"
+  ],
+  "bangladesh-launches-security-crackdown-after-sheikh-hasina-s-failed-return": [
+   "2026-12-31T06:12:26.687730+00:00"
   ]
  },
  "days": {
@@ -14212,12 +14215,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3396
+  "2026-12-31": 3397
  },
- "last_ts": "2026-12-31T06:02:26.687551+00:00",
+ "last_ts": "2026-12-31T06:12:26.687730+00:00",
  "nogood": 0,
  "img_hashes": [
-  "aa84dcf7d20b44dce48cef1657061ca4",
   "8097a89dbedcff0735f78e122c04e20f",
   "1d578b7d429025e86a210c2b47270f0b",
   "f65b4b11686045d41346cf5dffe209c1",
@@ -14276,6 +14278,7 @@
   "bc34b63ab786c19b793a4735b39e79c6",
   "c0f7ab72b3e4d8b5dfece85933dd05fa",
   "449f108ca59f37cb7df9c063ff4c10c6",
-  "05fff32dffe663455c0c0871b3c707a2"
+  "05fff32dffe663455c0c0871b3c707a2",
+  "5bfa6fdbfe804f2997309f2e8f2bce97"
  ]
 }
