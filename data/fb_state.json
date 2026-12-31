@@ -14198,6 +14198,9 @@
   ],
   "ig-warns-utme-candidates-against-malpractice-threatens-arrest-prosecution": [
    "2026-12-31T07:42:26.689468+00:00"
+  ],
+  "russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce": [
+   "2026-12-31T07:52:26.689646+00:00"
   ]
  },
  "days": {
@@ -14242,12 +14245,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3406
+  "2026-12-31": 3407
  },
- "last_ts": "2026-12-31T07:42:26.689468+00:00",
+ "last_ts": "2026-12-31T07:52:26.689646+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8b2403d116d51af90f1f3874edb2eb40",
   "c7685e6d7b8030bf6a10bf21a18a6ec5",
   "73ee78f149426935307383fd05298b5f",
   "72bafa42690cb7b32be817d8192307e9",
@@ -14306,6 +14308,7 @@
   "5b21a4918ccf7fb9a5f340d28899408a",
   "abc6c57792d4072484cd8b7e2bc7a74b",
   "1fb9b098266e79247804bd09d83d5092",
-  "d7d601a0c758df2a9677042c175ff925"
+  "d7d601a0c758df2a9677042c175ff925",
+  "67d1c89f4bb6943661596c219de8a09b"
  ]
 }
