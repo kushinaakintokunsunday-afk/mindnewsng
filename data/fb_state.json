@@ -14288,6 +14288,9 @@
   ],
   "russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground": [
    "2026-12-31T17:35:44.505004+00:00"
+  ],
+  "russian-attacks-on-ukraine-kill-at-least-one-person-trap-miners-underground": [
+   "2026-12-31T17:45:44.505155+00:00"
   ]
  },
  "days": {
@@ -14332,9 +14335,9 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3437
+  "2026-12-31": 3438
  },
- "last_ts": "2026-12-31T17:35:44.505004+00:00",
+ "last_ts": "2026-12-31T17:45:44.505155+00:00",
  "nogood": 0,
  "img_hashes": [
   "19c7a1052ebaf48d73c9f01565b226d0",
