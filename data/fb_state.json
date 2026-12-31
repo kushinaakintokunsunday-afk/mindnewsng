@@ -14351,6 +14351,9 @@
   ],
   "xejet-plane-crash-sole-survivor-first-officer-benita-ndoms-has-passed-away-keyam": [
    "2026-12-31T21:05:44.508730+00:00"
+  ],
+  "trump-claims-us-cuba-hold-extremely-good-talks-after-airstrikes": [
+   "2026-12-31T21:15:44.508918+00:00"
   ]
  },
  "days": {
@@ -14395,12 +14398,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3458
+  "2026-12-31": 3459
  },
- "last_ts": "2026-12-31T21:05:44.508730+00:00",
+ "last_ts": "2026-12-31T21:15:44.508918+00:00",
  "nogood": 0,
  "img_hashes": [
-  "8f3bdaaa781f34e2c7e1cf5898f66808",
   "ce25fb09b71caaffcd81ac30f1929751",
   "11da45e5e9f71cb96017197c5ed8c8d1",
   "1e88b837c0e9c17ba77fbfcf45a0c819",
@@ -14459,6 +14461,7 @@
   "d9297af1d917d4139bf1145d5c8eef1b",
   "c912ae5b0efa8ae70f7ccb9d882a69c9",
   "0f1a475b46d29d4b9df5adf77248c104",
-  "dbab14b8e13dfa6e56a1db7a46fa02c1"
+  "dbab14b8e13dfa6e56a1db7a46fa02c1",
+  "ebb3f54aa307ca814e11aab2d5d47cbf"
  ]
 }
