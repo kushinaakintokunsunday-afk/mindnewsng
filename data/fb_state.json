@@ -14078,6 +14078,9 @@
   ],
   "uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking": [
    "2026-12-31T01:02:26.682388+00:00"
+  ],
+  "mtn-nigeria-secures-ncc-approval-for-n754-billion-mafab-spectrum-deal": [
+   "2026-12-31T01:12:26.682538+00:00"
   ]
  },
  "days": {
@@ -14122,12 +14125,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3366
+  "2026-12-31": 3367
  },
- "last_ts": "2026-12-31T01:02:26.682388+00:00",
+ "last_ts": "2026-12-31T01:12:26.682538+00:00",
  "nogood": 0,
  "img_hashes": [
-  "67eb47d9c07645e59bc3fe160caee6f4",
   "01225a5fad7ba81e34e12c1d265c035c",
   "ef14867e29c22831105b2214af20ff43",
   "f65130f66ae44c6fdfd59f79024f4203",
@@ -14186,6 +14188,7 @@
   "c682a7d4663331bf9f020fd8fbfa844e",
   "74cf8308246fcd8db238004bb97d5bb9",
   "66e789dc0481aefa6bdaabc34359d54a",
-  "af79b3c5adfff00212ba5c85b3eeb494"
+  "af79b3c5adfff00212ba5c85b3eeb494",
+  "7b571a2394a7658555864d4c5848572f"
  ]
 }
