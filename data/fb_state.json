@@ -14162,6 +14162,9 @@
   ],
   "digital-economy-sbts-dbi-train-nigerians-for-50-000-global-job-opportunities": [
    "2026-12-31T05:42:26.687184+00:00"
+  ],
+  "german-building-collapse-death-toll-rises-to-8": [
+   "2026-12-31T05:52:26.687398+00:00"
   ]
  },
  "days": {
@@ -14206,12 +14209,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3394
+  "2026-12-31": 3395
  },
- "last_ts": "2026-12-31T05:42:26.687184+00:00",
+ "last_ts": "2026-12-31T05:52:26.687398+00:00",
  "nogood": 0,
  "img_hashes": [
-  "92d014cf74a2106991a42dceeba4bf92",
   "1078eab09f9511283bfcecc1b83aba3e",
   "aa84dcf7d20b44dce48cef1657061ca4",
   "8097a89dbedcff0735f78e122c04e20f",
@@ -14270,6 +14272,7 @@
   "8244290bc1840ab452130aab3b78b574",
   "7ced3f0f8ae298e5c20f99a6a47dedee",
   "bc34b63ab786c19b793a4735b39e79c6",
-  "c0f7ab72b3e4d8b5dfece85933dd05fa"
+  "c0f7ab72b3e4d8b5dfece85933dd05fa",
+  "449f108ca59f37cb7df9c063ff4c10c6"
  ]
 }
