@@ -14156,6 +14156,9 @@
   ],
   "over-two-million-katsina-residents-risk-acute-food-insecurity-by-2027-lean-seaso": [
    "2026-12-31T05:22:26.686813+00:00"
+  ],
+  "igp-disu-unveils-cp-waheed-ayilara-command-control-centre-in-uyoby-chizoba-ogbec": [
+   "2026-12-31T05:32:26.687017+00:00"
   ]
  },
  "days": {
@@ -14200,12 +14203,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3392
+  "2026-12-31": 3393
  },
- "last_ts": "2026-12-31T05:22:26.686813+00:00",
+ "last_ts": "2026-12-31T05:32:26.687017+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1c6ced47130770157e2a880e8305c6c0",
   "92d014cf74a2106991a42dceeba4bf92",
   "1078eab09f9511283bfcecc1b83aba3e",
   "aa84dcf7d20b44dce48cef1657061ca4",
@@ -14264,6 +14266,7 @@
   "18cf70fd15e067ecbad49732d2ef51ef",
   "8244290bc1840ab452130aab3b78b574",
   "7ced3f0f8ae298e5c20f99a6a47dedee",
-  "bc34b63ab786c19b793a4735b39e79c6"
+  "bc34b63ab786c19b793a4735b39e79c6",
+  "c0f7ab72b3e4d8b5dfece85933dd05fa"
  ]
 }
