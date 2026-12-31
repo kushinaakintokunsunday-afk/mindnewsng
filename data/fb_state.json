@@ -14342,6 +14342,9 @@
   ],
   "breaking-only-survivor-of-imo-aircraft-crash-is-dead-minister": [
    "2026-12-31T20:35:44.508125+00:00"
+  ],
+  "adc-predicts-end-of-apc-dominance-in-jigawa-ahead-of-atiku-s-visit": [
+   "2026-12-31T20:45:44.508291+00:00"
   ]
  },
  "days": {
@@ -14386,12 +14389,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3455
+  "2026-12-31": 3456
  },
- "last_ts": "2026-12-31T20:35:44.508125+00:00",
+ "last_ts": "2026-12-31T20:45:44.508291+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d159a0cc791e7025d424bb11fc0415d8",
   "8f3bdaaa781f34e2c7e1cf5898f66808",
   "ce25fb09b71caaffcd81ac30f1929751",
   "11da45e5e9f71cb96017197c5ed8c8d1",
@@ -14450,6 +14452,7 @@
   "76443c94b300c1ba81938f5fe5f22f56",
   "d9297af1d917d4139bf1145d5c8eef1b",
   "c912ae5b0efa8ae70f7ccb9d882a69c9",
-  "0f1a475b46d29d4b9df5adf77248c104"
+  "0f1a475b46d29d4b9df5adf77248c104",
+  "dbab14b8e13dfa6e56a1db7a46fa02c1"
  ]
 }
