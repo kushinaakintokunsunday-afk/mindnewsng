@@ -14231,6 +14231,9 @@
   ],
   "xejet-sowore-mourn-owerri-plane-crash-sole-survivor-benita-ndoms": [
    "2026-12-31T09:32:26.691332+00:00"
+  ],
+  "winhomes-petitions-igp-accuses-lagos-cp-of-seizing-okun-ajah-land": [
+   "2026-12-31T09:42:26.691491+00:00"
   ]
  },
  "days": {
@@ -14275,12 +14278,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3417
+  "2026-12-31": 3418
  },
- "last_ts": "2026-12-31T09:32:26.691332+00:00",
+ "last_ts": "2026-12-31T09:42:26.691491+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b9a13f612f3269a5bea5306b672cdef3",
   "43cb278cc5217256f1c0d654318debf6",
   "5b7f19ff6e77f7af2d654ba84c2cbb55",
   "605043b980fb70995af81fac8e810023",
@@ -14339,6 +14341,7 @@
   "7f99e7d662ba1ebae1e5d6db5fd8896e",
   "180bccb7e1d3ba88f3d140ae736893d8",
   "fa990e90f60e3355ddfeeea6af37d938",
-  "62a38e81b15817e4818f11ea499d2f6e"
+  "62a38e81b15817e4818f11ea499d2f6e",
+  "7014cb661762847868d9e60b9624998a"
  ]
 }
