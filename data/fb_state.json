@@ -14210,6 +14210,9 @@
   ],
   "owerri-plane-crash-naicom-promises-prompt-insurance-payments-to-victims-families": [
    "2026-12-31T08:22:26.690161+00:00"
+  ],
+  "pope-calls-for-constructive-dialogue-between-us-and-cuba": [
+   "2026-12-31T08:32:26.690338+00:00"
   ]
  },
  "days": {
@@ -14254,12 +14257,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3410
+  "2026-12-31": 3411
  },
- "last_ts": "2026-12-31T08:22:26.690161+00:00",
+ "last_ts": "2026-12-31T08:32:26.690338+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c76b251f6679c1f5343e76ed1b72082a",
   "c336832e48af1a217dfc6fd1d0a44caf",
   "6165264ec89a4fd741690dca42ff010d",
   "42eb89f22d445fa35ccf9d04ccc7a720",
@@ -14318,6 +14320,7 @@
   "67d1c89f4bb6943661596c219de8a09b",
   "4f6e1f92a7fbe32fc3ad9794c9c90884",
   "a9fc87df39c668275a7b83ec81231c84",
-  "d2cea386f4f5182b6625f81340634f78"
+  "d2cea386f4f5182b6625f81340634f78",
+  "3c7bb88555be9f7798d5a0ce7d749f5d"
  ]
 }
