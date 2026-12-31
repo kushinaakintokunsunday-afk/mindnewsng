@@ -14366,6 +14366,9 @@
   ],
   "multiple-truck-crashes-trigger-gridlock-on-lagos-ibadan-expressway": [
    "2026-12-31T21:55:44.509574+00:00"
+  ],
+  "german-building-collapse-death-toll-rises-to-eight": [
+   "2026-12-31T22:05:44.509699+00:00"
   ]
  },
  "days": {
@@ -14410,12 +14413,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3463
+  "2026-12-31": 3464
  },
- "last_ts": "2026-12-31T21:55:44.509574+00:00",
+ "last_ts": "2026-12-31T22:05:44.509699+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1e88b837c0e9c17ba77fbfcf45a0c819",
   "ae0c4440b19cce09af96f78f883928fb",
   "f898f167c0ea99d42cb32836ecf5eff2",
   "75a9ae975cd846b5150cf84bcabd15c4",
@@ -14474,6 +14476,7 @@
   "dbab14b8e13dfa6e56a1db7a46fa02c1",
   "ebb3f54aa307ca814e11aab2d5d47cbf",
   "8002da3bfe94a646bb58af4b2641d780",
-  "5263aa48014abcdd49c11dde30d19490"
+  "5263aa48014abcdd49c11dde30d19490",
+  "6d03b4805957d3bb42e2a2c7960beedd"
  ]
 }
