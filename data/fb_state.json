@@ -14093,6 +14093,9 @@
   ],
   "five-truck-crashes-cause-gridlock-on-lagos-ibadan-expressway": [
    "2026-12-31T01:52:26.683234+00:00"
+  ],
+  "big-nigerian-companies-raised-workers-salaries-by-92-in-two-years-finance-minist": [
+   "2026-12-31T02:02:26.683386+00:00"
   ]
  },
  "days": {
@@ -14137,12 +14140,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3371
+  "2026-12-31": 3372
  },
- "last_ts": "2026-12-31T01:52:26.683234+00:00",
+ "last_ts": "2026-12-31T02:02:26.683386+00:00",
  "nogood": 0,
  "img_hashes": [
-  "f65130f66ae44c6fdfd59f79024f4203",
   "12213f5cabc8868e82b6bf0d4eb4ff46",
   "18f11b1e33031136e9c8521b7903458d",
   "ac67c49ee7f8da7cdb04cdfe5b1c915e",
@@ -14201,6 +14203,7 @@
   "af79b3c5adfff00212ba5c85b3eeb494",
   "7b571a2394a7658555864d4c5848572f",
   "8ce7753a1e38e0a767e8042761e8233e",
-  "d159a0cc791e7025d424bb11fc0415d8"
+  "d159a0cc791e7025d424bb11fc0415d8",
+  "8f3bdaaa781f34e2c7e1cf5898f66808"
  ]
 }
