@@ -14132,6 +14132,9 @@
   ],
   "2027-budget-cappa-hails-tinubu-s-health-tax-urges-reps-to-pass-ceta-bill": [
    "2026-12-31T04:02:26.685498+00:00"
+  ],
+  "kebbi-assembly-passes-n813-75bn-2027-budget": [
+   "2026-12-31T04:12:26.685661+00:00"
   ]
  },
  "days": {
@@ -14176,12 +14179,11 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3384
+  "2026-12-31": 3385
  },
- "last_ts": "2026-12-31T04:02:26.685498+00:00",
+ "last_ts": "2026-12-31T04:12:26.685661+00:00",
  "nogood": 0,
  "img_hashes": [
-  "ab5f401a9a08943b5f42f7851b463cdd",
   "067d55fd486ea9ca7abaea210c93234c",
   "3935fdb8ac1713eaead3f633aa272edd",
   "532aedbfaa4996d793810ea38454051c",
@@ -14240,6 +14242,7 @@
   "1e88b837c0e9c17ba77fbfcf45a0c819",
   "ae0c4440b19cce09af96f78f883928fb",
   "f898f167c0ea99d42cb32836ecf5eff2",
-  "75a9ae975cd846b5150cf84bcabd15c4"
+  "75a9ae975cd846b5150cf84bcabd15c4",
+  "18cf70fd15e067ecbad49732d2ef51ef"
  ]
 }
