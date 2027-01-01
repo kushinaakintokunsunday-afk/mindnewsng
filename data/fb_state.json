@@ -14768,6 +14768,9 @@
   ],
   "iran-war-live-trump-says-us-not-fighting-very-much-just-hanging-around": [
    "2027-01-01T20:15:44.532214+00:00"
+  ],
+  "govt-targets-january-completion-of-ibadan-transmission-upgrade": [
+   "2027-01-01T20:25:44.532374+00:00"
   ]
  },
  "days": {
@@ -14813,12 +14816,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3597
+  "2027-01-01": 3598
  },
- "last_ts": "2027-01-01T20:15:44.532214+00:00",
+ "last_ts": "2027-01-01T20:25:44.532374+00:00",
  "nogood": 0,
  "img_hashes": [
-  "b22465027f3eeee94d61b844622413db",
   "37a81ef44049a817d2eee6075914ee18",
   "47bd9a30904c286b242ad74acdfa4adf",
   "fcb898f79e62ea246d229ab901dfb5c6",
@@ -14877,6 +14879,7 @@
   "58447dfcd861838b9a3439e6b08b7105",
   "9659d3d33188922f64a69a8e138463d2",
   "020bf8c5aeab119d428caddda258995e",
-  "d3ccd13f2738e088611f1c7babd61a3f"
+  "d3ccd13f2738e088611f1c7babd61a3f",
+  "30485288895bdfe15aecd8ef0f3e0ec7"
  ]
 }
