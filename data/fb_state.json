@@ -14618,6 +14618,12 @@
   ],
   "xejet-suspends-all-scheduled-flights-after-plane-crash-in-imo": [
    "2027-01-01T11:55:44.523800+00:00"
+  ],
+  "google-confirms-theft-of-code-from-two-gemini-ai-models": [
+   "2027-01-01T12:05:44.523963+00:00"
+  ],
+  "sudan-s-year-of-war-in-numbers-drones-displacement-and-hunger": [
+   "2027-01-01T12:05:44.523963+00:00"
   ]
  },
  "days": {
@@ -14663,12 +14669,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3547
+  "2027-01-01": 3548
  },
- "last_ts": "2027-01-01T11:55:44.523800+00:00",
+ "last_ts": "2027-01-01T12:05:44.523963+00:00",
  "nogood": 0,
  "img_hashes": [
-  "6d03b4805957d3bb42e2a2c7960beedd",
   "bfdf13be1f8d2fa58f20d59606f57955",
   "87e9b6791f8f950401620cb00407e632",
   "e5fc0d345b0e3da91cd9a4141f9ac51e",
@@ -14727,6 +14732,7 @@
   "e740eff19c660f607bbe600f1efd4e98",
   "f23e91e80cb4cbcbd42a966509f25a84",
   "d12fda34a5e2af565a3ddbe4492ea5f3",
-  "c44eb255681c9539363a6017722a772b"
+  "c44eb255681c9539363a6017722a772b",
+  "ee947fef7471ff1bf906e67b039581c6"
  ]
 }
