@@ -14642,6 +14642,9 @@
   ],
   "two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona": [
    "2027-01-01T13:05:44.524974+00:00"
+  ],
+  "rig-and-die-nigeria-s-controversial-social-media-slogan-against-voter-fraud": [
+   "2027-01-01T13:15:44.525160+00:00"
   ]
  },
  "days": {
@@ -14687,12 +14690,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3554
+  "2027-01-01": 3555
  },
- "last_ts": "2027-01-01T13:05:44.524974+00:00",
+ "last_ts": "2027-01-01T13:15:44.525160+00:00",
  "nogood": 0,
  "img_hashes": [
-  "336012ee87faa240df4d91af09f311cd",
   "1db8946a3981715656343ceeb8f209b6",
   "1c7e1ddc5e48250b8f6705e8be48105c",
   "541c2c68ea9a59454af4c68600096da0",
@@ -14751,6 +14753,7 @@
   "d94edc8e8b52085ddbb4523d9557ccbc",
   "d6a8a2e53694c10356fac22c06bed154",
   "1d62afdf10fe08d4de63d18d79883838",
-  "fc05e978c8027332abd72e44eeed2eb1"
+  "fc05e978c8027332abd72e44eeed2eb1",
+  "1dbb3553e52bc0a174848d422cd541c9"
  ]
 }
