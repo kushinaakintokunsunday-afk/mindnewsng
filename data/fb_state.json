@@ -14690,6 +14690,9 @@
   ],
   "tinubu-scraps-4-customs-charge-on-food-drugs-machinery": [
    "2027-01-01T15:45:44.527728+00:00"
+  ],
+  "keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy": [
+   "2027-01-01T15:55:44.527903+00:00"
   ]
  },
  "days": {
@@ -14735,12 +14738,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3570
+  "2027-01-01": 3571
  },
- "last_ts": "2027-01-01T15:45:44.527728+00:00",
+ "last_ts": "2027-01-01T15:55:44.527903+00:00",
  "nogood": 0,
  "img_hashes": [
-  "87fd21918d57f6d2436562ea21936512",
   "e86495c37e28a6aa4864c9cbf22818eb",
   "c5bc7efb03906bcfb89dda70e24a22cd",
   "ff5a9d51be75bcc8d82f3e42d363aa01",
@@ -14799,6 +14801,7 @@
   "f8642248a864ec4587f2d3cc259f72ef",
   "2190a37bc28acbbb8d43015afeaded6d",
   "10c9f0b0000a019df1f5dc2e3ce47a17",
-  "554d299092a7dea855e107444c35d097"
+  "554d299092a7dea855e107444c35d097",
+  "088a3c9e0d2978414eb1e3fce2e579ac"
  ]
 }
