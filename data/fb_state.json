@@ -14792,6 +14792,9 @@
   ],
   "apapa-iganmu-feeds-17-000-households-in-christmas-outreach": [
    "2027-01-01T21:25:44.533466+00:00"
+  ],
+  "diaspora-investors-raise-alarm-over-alleged-police-invasion-of-estate": [
+   "2027-01-01T21:35:44.533677+00:00"
   ]
  },
  "days": {
@@ -14837,12 +14840,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3604
+  "2027-01-01": 3605
  },
- "last_ts": "2027-01-01T21:25:44.533466+00:00",
+ "last_ts": "2027-01-01T21:35:44.533677+00:00",
  "nogood": 0,
  "img_hashes": [
-  "3720b7e2cf4107eeeef0ca87874e88d6",
   "42476ad86cf73fc3522d6a1aa2b554c6",
   "9544e23324610bbe33d2d52edd9f538b",
   "02325cdd8a058d4f67a89624309aba6c",
@@ -14901,6 +14903,7 @@
   "bfb1bd877bd1ef0b0679c074529bb4a4",
   "e7567ffaac61b0a6cbf152dd1a041de0",
   "fb1f66c5584d78ec69c0e692e1a31be3",
-  "f2a5267e76af3b7c382fb1bfc0298037"
+  "f2a5267e76af3b7c382fb1bfc0298037",
+  "8d2c61445250e3a18c6a12de04624551"
  ]
 }
