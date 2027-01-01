@@ -14786,6 +14786,9 @@
   ],
   "kogi-rally-turns-bloody-as-political-clash-leaves-one-dead": [
    "2027-01-01T21:05:44.533075+00:00"
+  ],
+  "manchester-city-draw-at-everton-to-stumble-in-premier-league-title-race": [
+   "2027-01-01T21:15:44.533284+00:00"
   ]
  },
  "days": {
@@ -14831,12 +14834,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3602
+  "2027-01-01": 3603
  },
- "last_ts": "2027-01-01T21:05:44.533075+00:00",
+ "last_ts": "2027-01-01T21:15:44.533284+00:00",
  "nogood": 0,
  "img_hashes": [
-  "0f9143d663b2b957992c121173f87879",
   "d1dd42cb91786c003213f6a41eaea943",
   "3720b7e2cf4107eeeef0ca87874e88d6",
   "42476ad86cf73fc3522d6a1aa2b554c6",
@@ -14895,6 +14897,7 @@
   "8dbaabb1df551fd3a58ebe9e1e5fab73",
   "bbc1cd0b06e2f42ef2a5068ae13037f0",
   "bfb1bd877bd1ef0b0679c074529bb4a4",
-  "e7567ffaac61b0a6cbf152dd1a041de0"
+  "e7567ffaac61b0a6cbf152dd1a041de0",
+  "fb1f66c5584d78ec69c0e692e1a31be3"
  ]
 }
