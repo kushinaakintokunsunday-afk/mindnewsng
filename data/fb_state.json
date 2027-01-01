@@ -14498,6 +14498,9 @@
   ],
   "xejet-suspends-scheduled-flights-after-fatal-owerri-aircraft-crash": [
    "2027-01-01T05:15:44.516895+00:00"
+  ],
+  "breaking-fresh-gunmen-attack-hits-benue-community-several-feared-dead": [
+   "2027-01-01T05:25:44.517094+00:00"
   ]
  },
  "days": {
@@ -14543,9 +14546,9 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3507
+  "2027-01-01": 3508
  },
- "last_ts": "2027-01-01T05:15:44.516895+00:00",
+ "last_ts": "2027-01-01T05:25:44.517094+00:00",
  "nogood": 0,
  "img_hashes": [
   "b64639271f350458fb478c8b946837fb",
