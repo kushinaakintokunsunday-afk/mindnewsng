@@ -14615,6 +14615,9 @@
   ],
   "tinubu-confers-national-honour-on-professor-iya-abubakar-at-92": [
    "2027-01-01T11:45:44.523616+00:00"
+  ],
+  "xejet-suspends-all-scheduled-flights-after-plane-crash-in-imo": [
+   "2027-01-01T11:55:44.523800+00:00"
   ]
  },
  "days": {
@@ -14660,12 +14663,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3546
+  "2027-01-01": 3547
  },
- "last_ts": "2027-01-01T11:45:44.523616+00:00",
+ "last_ts": "2027-01-01T11:55:44.523800+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5263aa48014abcdd49c11dde30d19490",
   "6d03b4805957d3bb42e2a2c7960beedd",
   "bfdf13be1f8d2fa58f20d59606f57955",
   "87e9b6791f8f950401620cb00407e632",
@@ -14724,6 +14726,7 @@
   "1f509968adaec5d70265183654bdc33d",
   "e740eff19c660f607bbe600f1efd4e98",
   "f23e91e80cb4cbcbd42a966509f25a84",
-  "d12fda34a5e2af565a3ddbe4492ea5f3"
+  "d12fda34a5e2af565a3ddbe4492ea5f3",
+  "c44eb255681c9539363a6017722a772b"
  ]
 }
