@@ -14516,6 +14516,9 @@
   ],
   "i-ll-sacrifice-everything-for-a-better-nigeria-obi-speaks-on-fidelity-bank-contr": [
    "2027-01-01T06:15:44.517890+00:00"
+  ],
+  "peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains": [
+   "2027-01-01T06:25:44.518040+00:00"
   ]
  },
  "days": {
@@ -14561,12 +14564,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3513
+  "2027-01-01": 3514
  },
- "last_ts": "2027-01-01T06:15:44.517890+00:00",
+ "last_ts": "2027-01-01T06:25:44.518040+00:00",
  "nogood": 0,
  "img_hashes": [
-  "704c5d01ab183b63b56c12cf97ba5169",
   "3fcaf83bbfd44105bd37bccfd209a657",
   "b2271cd2964d6dac2a3e1014a0639e82",
   "0b726b34a3912287147ac50aecd442e8",
@@ -14625,6 +14627,7 @@
   "9ddc0f890122e03a6ec35dcd88fa9520",
   "ddac99f8ff2c796fc9bd9f2def9ac0a3",
   "d1c85e16dd040a16c15f4b1f55c16f37",
-  "b22465027f3eeee94d61b844622413db"
+  "b22465027f3eeee94d61b844622413db",
+  "37a81ef44049a817d2eee6075914ee18"
  ]
 }
