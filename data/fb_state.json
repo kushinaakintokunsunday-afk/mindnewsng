@@ -14714,6 +14714,9 @@
   ],
   "ogoni-oil-exploration-to-resume-after-2027-polls-nuprc-chair": [
    "2027-01-01T17:15:44.529246+00:00"
+  ],
+  "reps-seek-medical-financial-aid-for-stampede-victims": [
+   "2027-01-01T17:25:44.529423+00:00"
   ]
  },
  "days": {
@@ -14759,12 +14762,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3579
+  "2027-01-01": 3580
  },
- "last_ts": "2027-01-01T17:15:44.529246+00:00",
+ "last_ts": "2027-01-01T17:25:44.529423+00:00",
  "nogood": 0,
  "img_hashes": [
-  "5041f2bcfffe3b92662ab9d648873c15",
   "b74c57d6c1be84ac36a676c3fd7a4f2a",
   "55a807f896cbdf79274ececc46b4cb7f",
   "80e1f488b38214b3cbae4a7b8d38b2dc",
@@ -14823,6 +14825,7 @@
   "82a6fada27e465a80498f0c7c6aaf114",
   "9c97ad7d6a160d3cc6ac2598f07a7cb6",
   "967497079400a2a1c05355d84d60fcce",
-  "ad780d386d9f3b7166c482073d1faeca"
+  "ad780d386d9f3b7166c482073d1faeca",
+  "100edc685a912650fa082d8162388349"
  ]
 }
