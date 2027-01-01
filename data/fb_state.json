@@ -14651,6 +14651,9 @@
   ],
   "trump-says-rubio-holding-daily-talks-with-cuba-after-us-strikes": [
    "2027-01-01T13:35:44.525511+00:00"
+  ],
+  "yemen-s-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports": [
+   "2027-01-01T13:45:44.525686+00:00"
   ]
  },
  "days": {
@@ -14696,12 +14699,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3557
+  "2027-01-01": 3558
  },
- "last_ts": "2027-01-01T13:35:44.525511+00:00",
+ "last_ts": "2027-01-01T13:45:44.525686+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1c7e1ddc5e48250b8f6705e8be48105c",
   "541c2c68ea9a59454af4c68600096da0",
   "753aa83bf8a2def278efb275703dd0ea",
   "87fd21918d57f6d2436562ea21936512",
@@ -14760,6 +14762,7 @@
   "1d62afdf10fe08d4de63d18d79883838",
   "fc05e978c8027332abd72e44eeed2eb1",
   "1dbb3553e52bc0a174848d422cd541c9",
-  "f8642248a864ec4587f2d3cc259f72ef"
+  "f8642248a864ec4587f2d3cc259f72ef",
+  "2190a37bc28acbbb8d43015afeaded6d"
  ]
 }
