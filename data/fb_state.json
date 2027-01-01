@@ -14537,6 +14537,9 @@
   ],
   "tinubu-to-inec-your-loyalty-is-to-constitution-not-me": [
    "2027-01-01T07:25:44.519129+00:00"
+  ],
+  "abia-south-apc-ticket-ikonne-hopeful-heads-to-supreme-court": [
+   "2027-01-01T07:35:44.519297+00:00"
   ]
  },
  "days": {
@@ -14582,12 +14585,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3520
+  "2027-01-01": 3521
  },
- "last_ts": "2027-01-01T07:25:44.519129+00:00",
+ "last_ts": "2027-01-01T07:35:44.519297+00:00",
  "nogood": 0,
  "img_hashes": [
-  "081ea962d1ef19bd3972253fc3c78bdf",
   "e4d27de8e4cec3625426f6611296de1f",
   "04429bd8f8a297ceee673a035dda917e",
   "ec7d242b2706114008d2e5d9013c224b",
@@ -14646,6 +14648,7 @@
   "fcb898f79e62ea246d229ab901dfb5c6",
   "cd6d93f4edcc9bb3cb6fa2048b048fd0",
   "0f9143d663b2b957992c121173f87879",
-  "d1dd42cb91786c003213f6a41eaea943"
+  "d1dd42cb91786c003213f6a41eaea943",
+  "3720b7e2cf4107eeeef0ca87874e88d6"
  ]
 }
