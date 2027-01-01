@@ -14789,6 +14789,9 @@
   ],
   "manchester-city-draw-at-everton-to-stumble-in-premier-league-title-race": [
    "2027-01-01T21:15:44.533284+00:00"
+  ],
+  "apapa-iganmu-feeds-17-000-households-in-christmas-outreach": [
+   "2027-01-01T21:25:44.533466+00:00"
   ]
  },
  "days": {
@@ -14834,12 +14837,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3603
+  "2027-01-01": 3604
  },
- "last_ts": "2027-01-01T21:15:44.533284+00:00",
+ "last_ts": "2027-01-01T21:25:44.533466+00:00",
  "nogood": 0,
  "img_hashes": [
-  "d1dd42cb91786c003213f6a41eaea943",
   "3720b7e2cf4107eeeef0ca87874e88d6",
   "42476ad86cf73fc3522d6a1aa2b554c6",
   "9544e23324610bbe33d2d52edd9f538b",
@@ -14898,6 +14900,7 @@
   "bbc1cd0b06e2f42ef2a5068ae13037f0",
   "bfb1bd877bd1ef0b0679c074529bb4a4",
   "e7567ffaac61b0a6cbf152dd1a041de0",
-  "fb1f66c5584d78ec69c0e692e1a31be3"
+  "fb1f66c5584d78ec69c0e692e1a31be3",
+  "f2a5267e76af3b7c382fb1bfc0298037"
  ]
 }
