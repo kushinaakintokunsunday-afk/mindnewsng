@@ -14402,6 +14402,9 @@
   ],
   "three-die-santos-goalkeeper-di-genes-missing-after-boat-accident-in-brazil": [
    "2026-12-31T23:55:44.511524+00:00"
+  ],
+  "trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes": [
+   "2027-01-01T00:05:44.511692+00:00"
   ]
  },
  "days": {
@@ -14446,12 +14449,12 @@
   "2026-12-28": 3075,
   "2026-12-29": 3215,
   "2026-12-30": 3359,
-  "2026-12-31": 3475
+  "2026-12-31": 3475,
+  "2027-01-01": 3476
  },
- "last_ts": "2026-12-31T23:55:44.511524+00:00",
+ "last_ts": "2027-01-01T00:05:44.511692+00:00",
  "nogood": 0,
  "img_hashes": [
-  "c0f7ab72b3e4d8b5dfece85933dd05fa",
   "449f108ca59f37cb7df9c063ff4c10c6",
   "05fff32dffe663455c0c0871b3c707a2",
   "5bfa6fdbfe804f2997309f2e8f2bce97",
@@ -14510,6 +14513,7 @@
   "67d88435dba1088428ae38cc82c2f895",
   "e893b7e1ebcfca47ff3c580ea6d9e7e8",
   "9b278e35db9a9947a98eb008af510966",
-  "336012ee87faa240df4d91af09f311cd"
+  "336012ee87faa240df4d91af09f311cd",
+  "1db8946a3981715656343ceeb8f209b6"
  ]
 }
