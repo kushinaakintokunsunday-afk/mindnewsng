@@ -14735,6 +14735,9 @@
   ],
   "beyond-enforcement-fighting-drugs-by-fixing-livelihoods": [
    "2027-01-01T18:25:44.530426+00:00"
+  ],
+  "nigeria-lacks-fiscal-discipline-in-budget-preparation-implementation-lawmaker": [
+   "2027-01-01T18:35:44.530600+00:00"
   ]
  },
  "days": {
@@ -14780,12 +14783,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3586
+  "2027-01-01": 3587
  },
- "last_ts": "2027-01-01T18:25:44.530426+00:00",
+ "last_ts": "2027-01-01T18:35:44.530600+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a21181168588c9dc5446f2b2f600ff50",
   "9de3a31190dc877c30763bc6ccf1bce9",
   "5be593a84f947d67bca6d295f8ed626f",
   "2db873540d1b563246def20f63f21004",
@@ -14844,6 +14846,7 @@
   "48ad113ce67d930fd66717344eabb0f4",
   "7603b4d209b011116342cfbcbcf903e2",
   "60828110ec59095c8ae6be4098c9fdfb",
-  "c89b2c3967b75ef801f74080fd822b16"
+  "c89b2c3967b75ef801f74080fd822b16",
+  "621fd3e4d7a45e8d8f8c85e135e45d97"
  ]
 }
