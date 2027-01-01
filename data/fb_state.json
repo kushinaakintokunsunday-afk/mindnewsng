@@ -14429,6 +14429,9 @@
   ],
   "turkiye-says-russian-made-s-400-missile-systems-have-left-the-country": [
    "2027-01-01T01:25:44.513006+00:00"
+  ],
+  "tinubu-returns-to-lagos-hours-after-presenting-2027-budget-to-national-assembly": [
+   "2027-01-01T01:35:44.513180+00:00"
   ]
  },
  "days": {
@@ -14474,12 +14477,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3484
+  "2027-01-01": 3485
  },
- "last_ts": "2027-01-01T01:25:44.513006+00:00",
+ "last_ts": "2027-01-01T01:35:44.513180+00:00",
  "nogood": 0,
  "img_hashes": [
-  "1fb9b098266e79247804bd09d83d5092",
   "d7d601a0c758df2a9677042c175ff925",
   "67d1c89f4bb6943661596c219de8a09b",
   "4f6e1f92a7fbe32fc3ad9794c9c90884",
@@ -14538,6 +14540,7 @@
   "e86495c37e28a6aa4864c9cbf22818eb",
   "c5bc7efb03906bcfb89dda70e24a22cd",
   "ff5a9d51be75bcc8d82f3e42d363aa01",
-  "f1df4123db47d4201fc96e00d2507012"
+  "f1df4123db47d4201fc96e00d2507012",
+  "92e3831bb7d1801667552201c7b698b3"
  ]
 }
