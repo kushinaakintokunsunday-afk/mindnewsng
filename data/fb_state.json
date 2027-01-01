@@ -14453,6 +14453,9 @@
   ],
   "npfl-2026-27-obioma-leads-golden-boot-race-as-baba-dadong-close-in": [
    "2027-01-01T02:45:44.514438+00:00"
+  ],
+  "fg-launches-compendium-in-tertiary-hospitals-to-curb-medical-tourism": [
+   "2027-01-01T02:55:44.514604+00:00"
   ]
  },
  "days": {
@@ -14498,12 +14501,11 @@
   "2026-12-29": 3215,
   "2026-12-30": 3359,
   "2026-12-31": 3475,
-  "2027-01-01": 3492
+  "2027-01-01": 3493
  },
- "last_ts": "2027-01-01T02:45:44.514438+00:00",
+ "last_ts": "2027-01-01T02:55:44.514604+00:00",
  "nogood": 0,
  "img_hashes": [
-  "a95d568005c163d85844e9f37bbf3a12",
   "5204846c1d49d4d0974c27859d5f42d3",
   "7f99e7d662ba1ebae1e5d6db5fd8896e",
   "180bccb7e1d3ba88f3d140ae736893d8",
@@ -14562,6 +14564,7 @@
   "b74c57d6c1be84ac36a676c3fd7a4f2a",
   "55a807f896cbdf79274ececc46b4cb7f",
   "80e1f488b38214b3cbae4a7b8d38b2dc",
-  "04bf908ba37cd2ca03d40ab3265e331b"
+  "04bf908ba37cd2ca03d40ab3265e331b",
+  "bf75bb71d84909856b6337437f0b94b7"
  ]
 }
